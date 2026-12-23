@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# Hermes metadata
+.hermes.md
+.build-manifest.json
+
+# Studio (internal production)
+studio/
+
+# Large assets
+*.safetensors
+*.zip
+data/illustration/
+data/atlas/apercus/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

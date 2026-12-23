@@ -1,0 +1,114 @@
+[
+  {
+    "id": "exode",
+    "titre": "La rue des seuils",
+    "lieu": "01 · Silencium",
+    "texte": "Dans les faubourgs où les familles de Silencium ont trouvé refuge, on enjambe deux seuils. Le premier appartient à la maison. Le second vient de celle qu’il a fallu quitter. À force de déménagements, certains ne sont plus qu’un caillou fiché dans le bois. On les reconnaît au creux qu’y fait le pouce en rentrant.",
+    "image": "planches/exode.webp",
+    "page": "guerres.html"
+  },
+  {
+    "id": "iles",
+    "titre": "Les Îles de Suie",
+    "lieu": "02 · Mer du Sud",
+    "texte": "Sur la dernière péninsule de la chaîne, les pêcheuses tendent un drap blanc avant le départ des barques. Si l’on distingue encore la trame au retour, les citernes restent ouvertes. Sinon, on couvre l’eau et on hisse le drap noirci en haut du mât. Le premier bateau qui le voit doit faire le tour des îlots, même si sa cale est pleine.",
+    "image": "planches/iles.webp",
+    "page": "continent-et-routes.html"
+  },
+  {
+    "id": "fer",
+    "titre": "La chambre des ruptures",
+    "lieu": "03 · Karak-Dûn",
+    "texte": "Une porte sans gonds donne sur les pièces ratées de quinze générations. Avant d’y prononcer le mot « fer », l’apprenti doit raconter une rupture dont son père a eu honte. Les meilleures familles vont chercher leurs témoins chez les clients mécontents.",
+    "image": "planches/fer.webp",
+    "page": "peuple-clans-runiques.html"
+  },
+  {
+    "id": "ecorce",
+    "titre": "Le bois des voix mêlées",
+    "lieu": "04 · Sylvaën",
+    "texte": "Les proches du mort reviennent avec une seule question, préparée en famille. Ils cherchent un souvenir que l’ancêtre n’a jamais partagé avec personne. Quand deux arbres éloignés leur rendent la même sensation, on cesse de porter le deuil. Certains attendent vingt ans.",
+    "image": "planches/ecorce.webp",
+    "page": "peuple-naturels.html"
+  },
+  {
+    "id": "gue",
+    "titre": "Le gué des deux rives",
+    "lieu": "05 · Plaine-Rouge",
+    "texte": "Les cavaliers qui se disputent un troupeau campent une nuit de part et d’autre du gué. Au matin, les deux parties prennent le départ liées par le shaman. Le premier qui a froid aux pieds sait que l’autre est déjà entré dans l’eau. Il faut alors aller à sa rencontre.",
+    "image": "planches/gue.webp",
+    "page": "peuple-nomades-du-sang.html"
+  },
+  {
+    "id": "bazar",
+    "titre": "Le banc des essoufflés",
+    "lieu": "06 · La Citadelle",
+    "texte": "Au marché des parchemins, la démonstration d’un sort s’achève par la montée de cent marches. Le vendeur doit encore pouvoir énoncer son prix sans reprendre haleine. Les anciens ont appris à se méfier des offres en chiffres ronds.",
+    "image": "planches/bazar.webp",
+    "page": "peuple-sorciers-citadelle.html"
+  },
+  {
+    "id": "siege",
+    "titre": "La porte des absents",
+    "lieu": "07 · Cités Libres",
+    "texte": "Au premier jour d’un siège, les familles tracent à la craie les noms de ceux restés dehors. La porte brûle souvent. Le mur d’en face porte les mêmes noms, recopiés chaque soir par les gens qui attendent.",
+    "image": "planches/siege.webp",
+    "page": "peuple-cites-libres.html"
+  },
+  {
+    "id": "famine",
+    "titre": "La maison des bols",
+    "lieu": "08 · Pont-aux-Cendres",
+    "texte": "Au fond de chaque bol, le potier grave le visage du donateur. L’hiver de la disette, les habitants ont pris l’habitude de retourner leur écuelle vide sur le seuil des notables. La coutume a survécu. On l’observe aujourd’hui la veille du vote des greniers.",
+    "image": "planches/famine.webp",
+    "page": "peuple-territoires-frontieres.html"
+  },
+  {
+    "id": "invention",
+    "titre": "L’heure des aveugles",
+    "lieu": "09 · Zahir",
+    "texte": "Le maître cristallier cache les cadrans aux apprentis. Ils doivent retrouver l’heure au bruit des gouttes dans les conduites du dessalement. Un bon élève donne l’heure exacte. Un meilleur signale qu’une conduite fuit.",
+    "image": "planches/invention.webp",
+    "page": "peuple-cites-etats-astrologues.html"
+  },
+  {
+    "id": "chantier",
+    "titre": "Les pierres de relève",
+    "lieu": "10 · Aethelar",
+    "texte": "Sous la nef, les tailleurs ménagent dans chaque pilier une cavité de la taille d’un poing. On y glisse un éclat de la carrière d’origine. Quand vient le temps des réparations, un enfant le rapporte au village et revient avec un compagnon de métier.",
+    "image": "planches/chantier.webp",
+    "page": "peuple-empire-lumineux.html"
+  },
+  {
+    "id": "traite",
+    "titre": "La troisième copie",
+    "lieu": "11 · Provinces assimilées",
+    "texte": "Un exemplaire du traité part à la capitale. Un autre demeure chez le gouverneur. Le troisième, brodé au revers de la nappe des noces, passe de ferme en ferme. Il contient une clause sur le libre passage des troupeaux dont les deux autres n’ont gardé aucune trace.",
+    "image": "planches/traite.webp",
+    "page": "peuple-royaumes-assimilies.html"
+  },
+  {
+    "id": "commerce",
+    "titre": "La part du quai",
+    "lieu": "12 · Le Comptoir",
+    "texte": "Les portefaix ont droit à la première poignée de chaque chargement de sel. Ils en font des tas distincts sur le quai. Quand vient la pluie, les traînées blanches disent à tout le port qui vend du sable.",
+    "image": "planches/commerce.webp",
+    "page": "peuple-commercants-maritimes.html"
+  },
+  {
+    "id": "culte",
+    "titre": "Le banc des mains closes",
+    "lieu": "13 · Solvère",
+    "texte": "Un banc reste réservé à ceux qui ont reçu des soins sans pouvoir assister à la collecte. Ils s’y tiennent les mains fermées. Les uns disent que le conclave leur accorde du repos. Les autres que l’évêque veut pouvoir les compter.",
+    "image": "planches/culte.webp",
+    "page": "art-lumineux.html"
+  },
+  {
+    "id": "ombre",
+    "titre": "La galerie des doublures",
+    "lieu": "14 · Aethelar",
+    "texte": "Un voyageur remarque que dans trois administrations les supérieurs hésitent avant de signer, et que leurs secrétaires portent la main à la gorge au même instant. Il achète un registre vierge et commence à dessiner le plan des bureaux.",
+    "image": "planches/ombre.webp",
+    "page": "peuple-diaspora-tisserrande.html"
+  }
+]

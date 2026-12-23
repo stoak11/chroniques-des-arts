@@ -1,0 +1,241 @@
+{
+  "id": "les-hautes-verges",
+  "titre": "LES HAUTES VERGES",
+  "sous_titre": "Carte de Les Hautes Verges",
+  "figure": "Pl. 91",
+  "seed": 21951,
+  "echelle_denom": 250000,
+  "monde": {
+    "lon": 4.131,
+    "lat": 42.82,
+    "systeme": "coordonnees-monde v1"
+  },
+  "etendue_m": [
+    25951,
+    34317
+  ],
+  "alt_max_m": 2900,
+  "relief": [
+    {
+      "type": "crest",
+      "x": 0.34,
+      "y": 0.62,
+      "h": 2610,
+      "sx": 0.1,
+      "sy": 0.3,
+      "rot": -28
+    },
+    {
+      "type": "crest",
+      "x": 0.62,
+      "y": 0.3,
+      "h": 2378,
+      "sx": 0.09,
+      "sy": 0.26,
+      "rot": 22
+    },
+    {
+      "type": "peak",
+      "x": 0.42,
+      "y": 0.44,
+      "h": 2900,
+      "sx": 0.06,
+      "sy": 0.06
+    },
+    {
+      "type": "peak",
+      "x": 0.2,
+      "y": 0.24,
+      "h": 1972,
+      "sx": 0.07,
+      "sy": 0.07
+    },
+    {
+      "type": "plain",
+      "x": 0.72,
+      "y": 0.82,
+      "h": 260,
+      "sx": 0.16,
+      "sy": 0.1
+    }
+  ],
+  "cols": [
+    {
+      "nom": "Verge des Veilleurs",
+      "x": 0.296,
+      "y": 0.597,
+      "alt": 2003
+    },
+    {
+      "nom": "Col de l'Aube",
+      "x": 0.425,
+      "y": 0.725,
+      "alt": 2830
+    },
+    {
+      "nom": "Col des Veilleurs",
+      "x": 0.344,
+      "y": 0.284,
+      "alt": 2999
+    }
+  ],
+  "cours_eau": [
+    {
+      "nom": "Rivière 1 de Les",
+      "source": [
+        0.466,
+        0.183
+      ],
+      "embouchure": [
+        0.704,
+        0.776
+      ],
+      "delta": false
+    },
+    {
+      "nom": "Rivière 2 de Les",
+      "source": [
+        0.491,
+        0.206
+      ],
+      "embouchure": [
+        0.669,
+        0.789
+      ],
+      "delta": false
+    }
+  ],
+  "bois": [
+    {
+      "nom": "Bois 1 de Les",
+      "x": 0.344,
+      "y": 0.426,
+      "rx": 0.073,
+      "ry": 0.074
+    }
+  ],
+  "lieux": [
+    {
+      "nom": "Bornes De Transhumance",
+      "x": 0.8,
+      "y": 0.9,
+      "type": "texte"
+    },
+    {
+      "nom": "Ravin de l'Orage Clair",
+      "x": 0.31,
+      "y": 0.4,
+      "type": "tour"
+    },
+    {
+      "nom": "Verge des Veilleurs",
+      "x": 0.66,
+      "y": 0.6,
+      "type": "texte"
+    },
+    {
+      "nom": "Les Hautes Verges",
+      "x": 0.72,
+      "y": 0.46,
+      "type": "texte"
+    }
+  ],
+  "toponymes": {
+    "cols": [
+      {
+        "nom": "Verge des Veilleurs",
+        "x": 0.296,
+        "y": 0.597,
+        "alt": 2003,
+        "importance": 9
+      },
+      {
+        "nom": "Col de l'Aube",
+        "x": 0.425,
+        "y": 0.725,
+        "alt": 2830,
+        "importance": 9
+      },
+      {
+        "nom": "Col des Veilleurs",
+        "x": 0.344,
+        "y": 0.284,
+        "alt": 2999,
+        "importance": 9
+      }
+    ],
+    "bois": [
+      {
+        "nom": "Bois 1 de Les",
+        "x": 0.344,
+        "y": 0.426,
+        "rx": 0.073,
+        "ry": 0.074,
+        "importance": 8
+      }
+    ],
+    "cours_eau": [
+      {
+        "nom": "Rivière 1 de Les",
+        "source": [
+          0.466,
+          0.183
+        ],
+        "embouchure": [
+          0.704,
+          0.776
+        ],
+        "delta": false,
+        "importance": 7
+      },
+      {
+        "nom": "Rivière 2 de Les",
+        "source": [
+          0.491,
+          0.206
+        ],
+        "embouchure": [
+          0.669,
+          0.789
+        ],
+        "delta": false,
+        "importance": 7
+      }
+    ],
+    "lieux": [
+      {
+        "nom": "Bornes De Transhumance",
+        "x": 0.8,
+        "y": 0.9,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Ravin de l'Orage Clair",
+        "x": 0.31,
+        "y": 0.4,
+        "type": "tour",
+        "importance": 6
+      },
+      {
+        "nom": "Verge des Veilleurs",
+        "x": 0.66,
+        "y": 0.6,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Les Hautes Verges",
+        "x": 0.72,
+        "y": 0.46,
+        "type": "texte",
+        "importance": 6
+      }
+    ]
+  },
+  "profil_region": {
+    "stabilite": 0.74,
+    "militarisme": 0.72,
+    "ouverture": 0.82
+  }
+}

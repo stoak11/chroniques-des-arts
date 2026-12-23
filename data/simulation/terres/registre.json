@@ -1,0 +1,550 @@
+{
+  "statut": "Hypothèses de simulation · cycle des empreintes",
+  "seed": 1729,
+  "step": 8,
+  "yield": 39500,
+  "growth": 0.00145,
+  "scarYear": -4200,
+  "hub": "citadelle",
+  "ruin": "silencium",
+  "wild": "forets",
+  "volcano": "thalmes-cendres",
+  "centres": [
+    [
+      "empire",
+      626,
+      303,
+      "Aethelar",
+      "Plateau lumineux",
+      -4900
+    ],
+    [
+      "citadelle",
+      213,
+      274,
+      "La Citadelle",
+      "Domaine des Onze",
+      -3700
+    ],
+    [
+      "runiques",
+      440,
+      129,
+      "Karak-Dûn",
+      "Mines du Nord",
+      -4880
+    ],
+    [
+      "clans-runiques",
+      329,
+      153,
+      "Hall-des-Pères",
+      "Clans libres",
+      -4000
+    ],
+    [
+      "forets",
+      730,
+      185,
+      "Sylvaën",
+      "Forêts anciennes",
+      -4810
+    ],
+    [
+      "desert",
+      278,
+      412,
+      "Zahir",
+      "Oasis du Sud",
+      -4050
+    ],
+    [
+      "condors",
+      354,
+      493,
+      "Les Perchoirs",
+      "Haut désert",
+      -3800
+    ],
+    [
+      "cites-califat",
+      230,
+      516,
+      "Port-Salé",
+      "Cités astrologues",
+      -3620
+    ],
+    [
+      "ports",
+      842,
+      285,
+      "Le Comptoir",
+      "Comptoirs du Levant",
+      -3150
+    ],
+    [
+      "ordres-frontiere",
+      775,
+      362,
+      "Vauriac",
+      "Marches orientales",
+      -2980
+    ],
+    [
+      "plaines",
+      480,
+      402,
+      "Pont-aux-Cendres",
+      "Cités libres",
+      -3170
+    ],
+    [
+      "silencium",
+      367,
+      317,
+      "Silencium",
+      "Plaine des Poètes",
+      -5300
+    ],
+    [
+      "diaspora",
+      496,
+      250,
+      "Le Nœud",
+      "Défilés du Centre",
+      -2000
+    ],
+    [
+      "ligue-fluviale",
+      291,
+      222,
+      "Trois-Piles",
+      "Ligue des bateliers",
+      -3350
+    ],
+    [
+      "confederation-cavaliere",
+      696,
+      478,
+      "Gué des Crins",
+      "Remonte des plaines",
+      -1220
+    ],
+    [
+      "federation-monastique",
+      162,
+      198,
+      "L’Encrier",
+      "Maisons du parchemin",
+      -3650
+    ],
+    [
+      "royaume-riviere",
+      235,
+      330,
+      "Le Grand Van",
+      "Terres noires",
+      -3890
+    ],
+    [
+      "archipel-brulant",
+      465,
+      600,
+      "La Ponce",
+      "Archipel brûlant",
+      -2300
+    ],
+    [
+      "thalmes-cendres",
+      530,
+      555,
+      "Thermes des Soufres",
+      "Thalmes des Cendres",
+      -2200
+    ],
+    [
+      "pentes-vermeilles",
+      605,
+      610,
+      "Les Chais hauts",
+      "Pentes vermeilles",
+      -2190
+    ],
+    [
+      "hauts-cols",
+      193,
+      241,
+      "Sept-Lacets",
+      "Vallées franches",
+      -3480
+    ],
+    [
+      "compagnies",
+      130,
+      300,
+      "La Solde",
+      "Compagnies libres",
+      -2860
+    ]
+  ],
+  "heritage": {
+    "hauts-cols": "clans-runiques",
+    "compagnies": "plaines"
+  },
+  "origins": [
+    "empire",
+    "citadelle",
+    "runiques",
+    "forets",
+    "confederation-cavaliere",
+    "desert",
+    "silencium",
+    "diaspora"
+  ],
+  "seas": [
+    [
+      "archipel-brulant",
+      "cites-califat"
+    ],
+    [
+      "archipel-brulant",
+      "thalmes-cendres"
+    ],
+    [
+      "thalmes-cendres",
+      "pentes-vermeilles"
+    ],
+    [
+      "pentes-vermeilles",
+      "confederation-cavaliere"
+    ],
+    [
+      "thalmes-cendres",
+      "plaines"
+    ],
+    [
+      "ports",
+      "cites-califat"
+    ]
+  ],
+  "veins": [
+    [
+      [
+        130,
+        203
+      ],
+      [
+        213,
+        274
+      ],
+      [
+        367,
+        317
+      ],
+      [
+        496,
+        250
+      ],
+      [
+        680,
+        225
+      ],
+      [
+        740,
+        180
+      ],
+      [
+        832,
+        120
+      ]
+    ],
+    [
+      [
+        431,
+        128
+      ],
+      [
+        496,
+        250
+      ],
+      [
+        518,
+        380
+      ],
+      [
+        530,
+        555
+      ],
+      [
+        605,
+        610
+      ]
+    ],
+    [
+      [
+        226,
+        508
+      ],
+      [
+        318,
+        415
+      ],
+      [
+        367,
+        317
+      ],
+      [
+        451,
+        221
+      ],
+      [
+        431,
+        128
+      ]
+    ],
+    [
+      [
+        700,
+        483
+      ],
+      [
+        626,
+        303
+      ],
+      [
+        680,
+        225
+      ],
+      [
+        745,
+        248
+      ]
+    ]
+  ],
+  "scars": [
+    [
+      "Le Verger des lendemains",
+      322,
+      268,
+      1.54,
+      "Les Hâtifs",
+      "À la dernière strophe, les fruits du verger ont mûri en une nuit. Ils le font encore. Les familles du gué se relaient pour veiller les branches : au lever du jour, les poires ont déjà tourné. On y paie la dot en chaudrons de cuivre."
+    ],
+    [
+      "La Plaine des pas perdus",
+      435,
+      327,
+      0.62,
+      "Les Échassiers",
+      "Chaque empreinte dans la glaise se remplit de la même glaise, un pied plus bas. Les pistes deviennent des tranchées. Les bergers avancent sur des claies de saule ; leurs enfants jouent à retrouver les toits des anciennes auberges."
+    ],
+    [
+      "La Cascade renversée",
+      276,
+      412,
+      0.55,
+      "Les Gens de la Remontée",
+      "La Cascade remontait déjà la falaise quand son eau était douce. Ce que les Guerres de l’Éloquence ont laissé dans le fleuve, c’est le sel. Les cités se regroupent autour des centrales ; leurs opérateurs recueillent le sel et condensent la vapeur."
+    ],
+    [
+      "La Rive sourde",
+      621,
+      241,
+      0.53,
+      "Les Tailleurs de gestes",
+      "La Rive sourde garde la trace d’un ancien sort de défense. Lui seul donne ici à l’eau courante le pouvoir d’atténuer la magie. Sur la rive nord, la voix ne porte pas plus loin que le bout des doigts. Les bateliers y ont inventé une langue de manches et de poignets. Les enfants l’apprennent avant de savoir nager. La communion franchit difficilement la rivière. Sur les îles, l’eau courante qui les entoure atténue fortement toute magie. On y trouve la Guinguette muette et des salons privés de négociation."
+    ],
+    [
+      "La Forêt haute",
+      703,
+      205,
+      1.35,
+      "Les Cueilleurs de brume",
+      "La terre flotte par plaques au-dessus de la canopée. Des racines pendent dans le vide. Les Naturels tirent sur les plus longues pour rapprocher les jardins et échanger des boutures. Quand deux îlots se soudent, les familles mêlent leurs ancêtres."
+    ],
+    [
+      "Le plateau des Famines",
+      738,
+      450,
+      0.38,
+      "Les Veilleurs de sel",
+      "Le pain se couvre de sel dans la bouche de qui le partage. Chaque cavalier garde une poignée de farine pour l’étranger : la malédiction oublie ce qui n’a pas encore levé."
+    ],
+    [
+      "Le Glacier des moissons",
+      436,
+      132,
+      1.23,
+      "Les Faucheurs blancs",
+      "Sous trois brasses de glace limpide, le blé mûrit au soleil. Chaque été le glacier livre, au front de la vallée, une tranche de champ vieille de plusieurs siècles. Les clans partagent la récolte suivant les bornes qui ressortent avec elle."
+    ],
+    [
+      "La Baie debout",
+      836,
+      284,
+      0.78,
+      "Les Calfats du ciel",
+      "Au jusant, la mer se dresse en une muraille verte au large du port. On distingue les épaves dans son épaisseur. Sur le fond découvert, les familles courent ramasser les huîtres au son d’un tambour qui ralentit à mesure que la marée revient."
+    ],
+    [
+      "Les Mille Moulins",
+      292,
+      220,
+      1.32,
+      "Les Meuniers sans meule",
+      "Le vent broie tout grain mûr qui quitte son épi. Au battage, la vallée devient blanche. Des voiles de lin tendues entre les maisons recueillent la farine. Pour les semailles, on enterre des épis entiers."
+    ],
+    [
+      "Le Col du dégel",
+      196,
+      244,
+      0.75,
+      "Les Passeurs de juin",
+      "Toute neige tombée au col reste suspendue à la hauteur où elle a rencontré le premier rayon du jour. Au solstice, elle tombe tout entière. Sous le plafond blanc, les passeurs vendent les dernières places dans les galeries."
+    ],
+    [
+      "La Plaine des chevaux de pierre",
+      692,
+      476,
+      0.73,
+      "Les Gardiens du galop",
+      "À la nuit tombée, les chevaux de la plaine deviennent de pierre jusqu’à l’aube. Les cavaliers les couchent avant le dernier rayon. Dans les prés, des poulains de granit portent au cou des rubans pour que chacun retrouve le sien."
+    ],
+    [
+      "Les Vignes de braise",
+      604,
+      612,
+      1.22,
+      "Les Vendangeurs de nuit",
+      "La vigne prend feu à midi et reverdit au couchant. Les grains qui ont passé cent feux donnent un vin clair au goût de poire rôtie. On compte les jours en nouant des fils de cuivre aux ceps."
+    ]
+  ],
+  "notes": {
+    "citadelle": "Les Onze disposent de la tour, de sa ville basse et de ses jardins d’essai. On monte y confronter deux versions d’un sort. Le marché s’est installé le long de la file de ceux qui attendent leur tour.",
+    "hauts-cols": "À Sept-Lacets, chaque famille entretient un lacet de la voie. Celle dont le mur s’effondre perd sa voix à l’assemblée jusqu’à la fin des travaux. Les Onze louent le passage comme tout le monde.",
+    "compagnies": "À La Solde, les compagnies déposent une part des gages avant chaque départ. Une veuve peut se faire payer sur le témoignage de deux porteurs. Les capitaines ont longtemps refusé de leur apprendre à écrire.",
+    "royaume-riviere": "Le sac de grain du roi passe le dernier au van. Si les grains y sont plus gros que ceux des fermiers, le meunier doit rouvrir le grenier pour une seconde distribution.",
+    "ligue-fluviale": "À Trois-Piles, les ponts appartiennent aux bateliers. Ils lèvent le tablier pour les barges de blé ; même le convoi du Conseil attend au soleil.",
+    "federation-monastique": "Les Maisons gardent les brouillons que les sorciers jettent. Un jour par an on ouvre aux apprentis la salle des erreurs. C’est ce jour-là que les chambres se louent le plus cher.",
+    "forets": "La nuit, les cerfs à verrières viennent brouter sous le courant. Dans leurs bois translucides, les mycologues suivent le trajet des racines profondes.",
+    "thalmes-cendres": "Les escarbilles de roche quittent leurs fentes avant que la caldeira ne travaille. Les enfants savent qu’il faut prévenir les barques lorsqu’ils voient ces petits crabes noirs grimper aux cordages.",
+    "silencium": "Après la guerre, les recensements désignent les hameaux des alentours. Dans la ville morte, les hirondelles de chaux nichent dans les bouches des statues et ne chantent qu’en hiver.",
+    "confederation-cavaliere": "Le gué accueille une foire de remonte. Les bandes du Sang ne lui doivent aucune allégeance : leurs troupeaux passent aussi bien dans les vallées de l’ouest que dans les hautes plaines."
+  },
+  "scenarios": {
+    "temoin": "Les Cendres de Silencium",
+    "muet": "Sans balafres",
+    "sec": "Sécheresse des cols",
+    "sansflux": "Courants éteints",
+    "isolat": "La tour isolée",
+    "calme": "Sans la grande éruption",
+    "sanscollege": "Sans les rencontres des Onze"
+  },
+  "drought": [
+    -1200,
+    -1160,
+    [
+      "hauts-cols",
+      "royaume-riviere",
+      "ligue-fluviale",
+      "citadelle"
+    ]
+  ],
+  "blockade": [
+    -1200,
+    -1160
+  ],
+  "eruption": -640,
+  "after": {
+    "sécheresse": [
+      0.8,
+      0.93
+    ],
+    "crue": [
+      1.13,
+      1.07
+    ],
+    "éruption": [
+      0.29,
+      0.53,
+      0.77,
+      0.94,
+      1.02,
+      1.09,
+      1.11,
+      1.08,
+      1.06,
+      1.03
+    ],
+    "séisme": [
+      0.92
+    ]
+  },
+  "legends": {
+    "éruption": "À la première pluie, les escarbilles de roche montent sur les toits. On ignore si elles fuient la chaleur du sol ou si elles entendent, sous la pierre, la mer qui bout. Les pilotes leur ont réservé le premier barreau des échelles de quai.",
+    "crue": "Quand les eaux se retirent, le premier sillon appartient à ceux qui ont prêté leur toit. Les voisins reconnaissent la limite de la crue aux coquilles restées dans les haies.",
+    "sécheresse": "Les enfants de la Remonte apprennent à chercher les cloches de glaise. Ces minuscules bêtes se ferment autour des dernières gouttes d’eau. Tant qu’on les entend tinter sous le sabot, il reste une source à creuser.",
+    "séisme": "Le lendemain, les maçons dorment dans les cours. Ils ont tendu entre les maisons des fils de soie dont ils viennent mesurer le jeu à l’aube."
+  },
+  "wars": [
+    [
+      -4200,
+      "silencium",
+      "Les Guerres de l’Éloquence"
+    ],
+    [
+      -2000,
+      "plaines",
+      "Premières Guerres Tisserrandes"
+    ],
+    [
+      -10,
+      "empire",
+      "Secondes Guerres Tisserrandes"
+    ]
+  ],
+  "jeux": [
+    "Les chaudrons ont disparu. Trouver de quoi cuire les poires avant l’aube ou laisser les Hâtifs vendre le verger.",
+    "Une trace descend sous une maison fermée. Suivez-la sur des claies ou demandez aux bergers quelle cave se trouve dessous.",
+    "Un saumon porte une bague de sondeur. La veuve réclame le poisson intact ; un prince a déjà payé pour la Plume.",
+    "Le témoin a les mains dans le plâtre. Il reconnaît la coupable sur le bac. Comment lui faire désigner la bonne passagère ?",
+    "Un jardin dérive vers une forêt brûlée. Faut-il couper ses racines pour sauver les vivants qui le retiennent ?",
+    "Le pain d’un inconnu reste doux. Il a partagé sa pâte avant de la cuire : qui lui a appris la coutume ?",
+    "Une borne ressort avec deux sceaux de clans ennemis. Au dégel les inscriptions peintes disparaîtront.",
+    "Le tambour se tait. Les crabes gagnent déjà les hauteurs et une famille manque encore.",
+    "Une bourse de grain battu intact accuse le prévôt de faire venir du blé étranger. Qui nourrit-il en cachette ?",
+    "Il manque une place dans la galerie. Le registre compte deux fois le même guide, mais les deux répondent.",
+    "Un poulain a été transporté dans un cellier. Au matin il faudra le sortir par une porte trop étroite.",
+    "On a déplacé les fils de cuivre. La seule personne qui connaît le compte exact est une vendangeuse bannie."
+  ],
+  "petites": {
+    "empire": "La cour garde les ombres jusqu’à midi. Une silhouette manque à la relève.",
+    "citadelle": "Sur ce pupitre, la dernière rature ressort à la rosée. Le prix du contrat a changé.",
+    "runiques": "Ici le fer tinte quand il neige sous terre. Un puits muré vient de sonner.",
+    "clans-runiques": "La dalle devient molle à pieds nus. Une empreinte y porte six orteils.",
+    "forets": "Les champignons prennent la couleur des yeux qui les regardent. Les bleus trahissent un guetteur.",
+    "desert": "La poussière tombe vers le dernier puits ouvert. Ce soir elle file vers une tente.",
+    "condors": "Les plumes tombées tournent vers leur nid. Celle du doyen pointe au large.",
+    "cites-califat": "Le sel fleurit sur les récipients vides. Une citerne scellée blanchit.",
+    "ports": "Cette flaque reflète le quai à marée basse. Une barque repose sous le ponton.",
+    "ordres-frontiere": "Les chiens aboient une heure avant qu’on frappe. Ils viennent tous de se taire au premier coup.",
+    "plaines": "Une marche rend le poids du dernier passant. Elle enfonce la charrette d’un enfant.",
+    "silencium": "Les lettres gravées se détachent comme des écailles. Une fille en vend une poignée qui épelle votre nom.",
+    "diaspora": "Les miroirs de l’auberge montrent les portes ouvertes. Derrière la vôtre, une seconde chambre.",
+    "ligue-fluviale": "Les bouchons remontent vers le tonneau d’origine. Le vin du juge vient du bac des pauvres.",
+    "confederation-cavaliere": "La rosée ne mouille que les traces de juments. Une piste traverse le pré clos.",
+    "federation-monastique": "L’encre refuse la peau du veau dont vient le parchemin. Le faux registre est resté blanc.",
+    "royaume-riviere": "Le four sent le pain un jour avant la cuisson. On le croyait abandonné.",
+    "archipel-brulant": "Les bulles de la crique durcissent en verre. Un nom flotte dans une bouteille sans goulot.",
+    "thalmes-cendres": "Les sources sifflent la dernière mélodie entendue. La même berceuse sort de deux puits éloignés.",
+    "pentes-vermeilles": "Ici, le vin remonte le bois de la table. La tache dessine un ancien assemblage secret.",
+    "hauts-cols": "L’écho revient par le tunnel le plus court. Il sort du mur de l’octroi.",
+    "compagnies": "Les dés de cette table retombent comme au lancer précédent. Un joueur vient pourtant de gagner."
+  },
+  "pacte": {
+    "annees": 40,
+    "oubli": 60,
+    "gain": 1.2,
+    "grain": 4000
+  }
+}

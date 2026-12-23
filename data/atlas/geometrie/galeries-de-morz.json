@@ -1,0 +1,203 @@
+{
+  "id": "galeries-de-morz",
+  "titre": "GALERIES DE MORZ",
+  "sous_titre": "Carte de Galeries de Morz",
+  "figure": "Pl. 18",
+  "seed": 88118,
+  "echelle_denom": 250000,
+  "monde": {
+    "lon": 2.618,
+    "lat": 42.67,
+    "systeme": "coordonnees-monde v1"
+  },
+  "etendue_m": [
+    24118,
+    36372
+  ],
+  "alt_max_m": 2100,
+  "relief": [
+    {
+      "type": "crest",
+      "x": 0.34,
+      "y": 0.62,
+      "h": 1890,
+      "sx": 0.1,
+      "sy": 0.3,
+      "rot": -28
+    },
+    {
+      "type": "crest",
+      "x": 0.62,
+      "y": 0.3,
+      "h": 1722,
+      "sx": 0.09,
+      "sy": 0.26,
+      "rot": 22
+    },
+    {
+      "type": "peak",
+      "x": 0.42,
+      "y": 0.44,
+      "h": 2100,
+      "sx": 0.06,
+      "sy": 0.06
+    },
+    {
+      "type": "peak",
+      "x": 0.2,
+      "y": 0.24,
+      "h": 1428,
+      "sx": 0.07,
+      "sy": 0.07
+    },
+    {
+      "type": "plain",
+      "x": 0.72,
+      "y": 0.82,
+      "h": 120,
+      "sx": 0.16,
+      "sy": 0.1
+    }
+  ],
+  "cols": [
+    {
+      "nom": "Faille de Korr",
+      "x": 0.539,
+      "y": 0.743,
+      "alt": 2247
+    },
+    {
+      "nom": "Col des Veilleurs",
+      "x": 0.609,
+      "y": 0.256,
+      "alt": 2164
+    }
+  ],
+  "cours_eau": [
+    {
+      "nom": "Rivière 1 de Galeries",
+      "source": [
+        0.356,
+        0.379
+      ],
+      "embouchure": [
+        0.92,
+        0.733
+      ],
+      "delta": false
+    }
+  ],
+  "bois": [
+    {
+      "nom": "Bois 1 de Galeries",
+      "x": 0.717,
+      "y": 0.6,
+      "rx": 0.108,
+      "ry": 0.051
+    }
+  ],
+  "lieux": [
+    {
+      "nom": "Faille de Korr",
+      "x": 0.8,
+      "y": 0.9,
+      "type": "texte"
+    },
+    {
+      "nom": "Camp de Route",
+      "x": 0.31,
+      "y": 0.4,
+      "type": "tour"
+    },
+    {
+      "nom": "Galeries de Morz",
+      "x": 0.66,
+      "y": 0.6,
+      "type": "texte"
+    },
+    {
+      "nom": "Archives De Paroi",
+      "x": 0.72,
+      "y": 0.46,
+      "type": "texte"
+    }
+  ],
+  "toponymes": {
+    "cols": [
+      {
+        "nom": "Faille de Korr",
+        "x": 0.539,
+        "y": 0.743,
+        "alt": 2247,
+        "importance": 9
+      },
+      {
+        "nom": "Col des Veilleurs",
+        "x": 0.609,
+        "y": 0.256,
+        "alt": 2164,
+        "importance": 9
+      }
+    ],
+    "bois": [
+      {
+        "nom": "Bois 1 de Galeries",
+        "x": 0.717,
+        "y": 0.6,
+        "rx": 0.108,
+        "ry": 0.051,
+        "importance": 8
+      }
+    ],
+    "cours_eau": [
+      {
+        "nom": "Rivière 1 de Galeries",
+        "source": [
+          0.356,
+          0.379
+        ],
+        "embouchure": [
+          0.92,
+          0.733
+        ],
+        "delta": false,
+        "importance": 7
+      }
+    ],
+    "lieux": [
+      {
+        "nom": "Faille de Korr",
+        "x": 0.8,
+        "y": 0.9,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Camp de Route",
+        "x": 0.31,
+        "y": 0.4,
+        "type": "tour",
+        "importance": 6
+      },
+      {
+        "nom": "Galeries de Morz",
+        "x": 0.66,
+        "y": 0.6,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Archives De Paroi",
+        "x": 0.72,
+        "y": 0.46,
+        "type": "texte",
+        "importance": 6
+      }
+    ]
+  },
+  "profil_region": {
+    "stabilite": 0.62,
+    "militarisme": 0.74,
+    "ouverture": 0.59
+  }
+}

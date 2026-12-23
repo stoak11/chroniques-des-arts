@@ -1,0 +1,37 @@
+{
+  "id": "cols-de-varech",
+  "titre": "COLS DE VARECH",
+  "sous_titre": "Chaine de cols, vallees et marais salants",
+  "figure": "Pl. VII",
+  "seed": 42,
+  "echelle_denom": 250000,
+  "monde": {"lon": 4.812, "lat": 45.221, "systeme": "coordonnees-monde v1"},
+  "etendue_m": [24000, 34000],
+  "alt_max_m": 2600,
+  "relief": [
+    {"type": "crest", "x": 0.34, "y": 0.62, "h": 2400, "sx": 0.10, "sy": 0.30, "rot": -28},
+    {"type": "crest", "x": 0.62, "y": 0.30, "h": 2100, "sx": 0.09, "sy": 0.26, "rot": 22},
+    {"type": "peak", "x": 0.42, "y": 0.44, "h": 2600, "sx": 0.06, "sy": 0.06},
+    {"type": "peak", "x": 0.20, "y": 0.24, "h": 1700, "sx": 0.07, "sy": 0.07},
+    {"type": "plain", "x": 0.72, "y": 0.82, "h": 120, "sx": 0.16, "sy": 0.10}
+  ],
+  "cols": [
+    {"nom": "Col de Varech", "x": 0.44, "y": 0.55, "alt": 1740},
+    {"nom": "Pas de la Meule", "x": 0.30, "y": 0.33, "alt": 1490},
+    {"nom": "Col des Gryphes", "x": 0.58, "y": 0.38, "alt": 2010}
+  ],
+  "cours_eau": [
+    {"nom": "le Varech", "source": [0.40, 0.50], "embouchure": [0.80, 0.94], "delta": true},
+    {"nom": "l'Aigue", "source": [0.26, 0.30], "embouchure": [0.90, 0.80], "delta": false}
+  ],
+  "bois": [
+    {"nom": "Foret de Haut-Val", "x": 0.22, "y": 0.70, "rx": 0.11, "ry": 0.09},
+    {"nom": "Bois de la Meule", "x": 0.36, "y": 0.24, "rx": 0.07, "ry": 0.06}
+  ],
+  "lieux": [
+    {"nom": "Saline de Bas-Varech", "x": 0.80, "y": 0.90, "type": "ville"},
+    {"nom": "Guet de Meule", "x": 0.30, "y": 0.41, "type": "tour"},
+    {"nom": "Vallee des Filons", "x": 0.66, "y": 0.60, "type": "texte"},
+    {"nom": "Desert de Filons", "x": 0.74, "y": 0.50, "type": "texte"}
+  ]
+}

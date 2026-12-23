@@ -1,0 +1,68 @@
+/* ===== Illustrations charbon/crayon — style Warhammer RPG 1ère édition ===== */
+
+.illustration {
+  text-align: center;
+  margin: 30px auto;
+  max-width: 600px;
+}
+
+.illustration svg {
+  width: 100%;
+  height: auto;
+  filter: contrast(1.2) brightness(0.9);
+}
+
+.illustration .caption {
+  font-family: 'IM Fell English', serif;
+  font-style: italic;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* === Art emblems === */
+.art-emblem {
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  vertical-align: middle;
+  margin-right: 12px;
+  opacity: 0.8;
+}
+
+.art-emblem svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* === Section dividers with ornaments === */
+.section-divider {
+  text-align: center;
+  margin: 40px 0;
+  position: relative;
+}
+
+.section-divider::before,
+.section-divider::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 35%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+}
+
+.section-divider::before { left: 0; }
+.section-divider::after { right: 0; }
+
+.section-divider .symbol {
+  display: inline-block;
+  font-size: 24px;
+  color: var(--accent-gold);
+  opacity: 0.6;
+  padding: 0 16px;
+  background: var(--bg-dark);
+  position: relative;
+  z-index: 1;
+}

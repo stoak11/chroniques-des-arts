@@ -1,0 +1,41 @@
+[
+  {
+    "id": "S17_1",
+    "place": "Un moulin de berge",
+    "kind": "Écho de séance",
+    "title": "Le pommier",
+    "text": "Depuis l’enfance, la meunière déjeune sous le vieux pommier. Elle lui raconte les affaires du moulin, les bêtises de ses fils et ses doutes sur la fidélité de son mari. Un Mycologue qui cherche un voyageur disparu depuis quarante-six ans passe deux jours sous les branches. Le troisième, il demande à la meunière de continuer à venir.\n— Il ne veut pas rentrer chez lui ?\n— Il voudrait d’abord savoir si votre mari vous trompe.",
+    "tags": "Naturels · Solitaire",
+    "who": "La meunière, un ramasseur de morts",
+    "era": "Époque à préciser",
+    "source": "Proposition · discussion 10254",
+    "state": "À lire",
+    "rev": 0
+  },
+  {
+    "id": "S17_2",
+    "place": "Une ville des anciennes campagnes",
+    "kind": "Écho de séance",
+    "title": "La colline",
+    "text": "Le gouverneur fit fouetter le premier messager qui lui annonça que la forêt approchait. Il emprisonna le second. Le troisième était son fils. Il l’accompagna sur les remparts et lui demanda de lui montrer ce qu’il avait vu.\n— Tu te souviens de la colline où nous avons chassé le cerf, père ?\n— Oui.\n— On la voit, maintenant.",
+    "tags": "Légende · Ronces",
+    "who": "Le gouverneur et son fils",
+    "era": "Époque à préciser",
+    "source": "Proposition · discussion 10269",
+    "state": "À lire",
+    "rev": 0
+  },
+  {
+    "id": "S17_3",
+    "place": "Hautes Marches",
+    "kind": "Écho de séance",
+    "title": "Le jour sans marché",
+    "text": "Le greffier refusa de payer à la sonneuse le salaire du jeudi. Il n’y avait jamais eu de marché le jeudi. Le jeudi suivant, une femme déposa devant lui deux paniers de prunes gâtées. Elle était restée sur la place jusqu’à la nuit. Qui donc, demanda-t-elle, avait annoncé la fermeture ?",
+    "tags": "Runiques · Cloche",
+    "who": "Une marchande, le greffier",
+    "era": "Époque à préciser",
+    "source": "Proposition · discussion 9915",
+    "state": "À lire",
+    "rev": 0
+  }
+]

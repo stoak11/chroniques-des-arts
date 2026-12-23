@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "retours": [
+    {"id": "chroniques.releve.diffusion", "revision": 1, "source": {"session": "20261220_112031_05061fc6", "date": "2026-12-20T16:08:02Z", "auteur": "Stan Bana"}, "texte": "La relève · version corrigée, dialogue de Louis", "version_lue": "5ff295e587546b6d04f576be522e567063716085bd94cf941a5a1269c05003b5", "vote_texte": "garder", "relations": [{"sujet": "La relève", "relation": "diffuser après correction", "objet": "— Vous êtes un des onze qu’il a rachetés ?", "portee": "Codex, Carnets de cendre · d01fdff9b1cec1396d3c21702b7f3c32cdf02bb1fe0524305fcb5b8da825f48c", "extrait": "oui parfait change moi ça, et publie sur le codex avec les autres"}]},
+    {"id": "chroniques.releve.onze", "revision": 1, "source": {"session": "20261220_112031_05061fc6", "date": "2026-12-20T15:46:39Z", "auteur": "Stan Bana"}, "texte": "La relève · épreuve de lecture", "version_lue": "5ff295e587546b6d04f576be522e567063716085bd94cf941a5a1269c05003b5", "vote_texte": "non tranché", "relations": [{"sujet": "La relève · « un des onze »", "relation": "évoque à tort", "objet": "le Conseil des Onze", "portee": "réplique finale d’Alix, pas le récit du sauvetage", "extrait": "j etaks confus avec les Onzes, le conseil des sorciers."}]},
+    {"id": "chroniques.releve.lecture", "revision": 1, "source": {"session": "20261220_112031_05061fc6", "date": "2026-12-20T15:44:33Z", "auteur": "Stan Bana"}, "texte": "La relève · épreuve de lecture", "version_lue": "5ff295e587546b6d04f576be522e567063716085bd94cf941a5a1269c05003b5", "vote_texte": "non tranché", "relations": [{"sujet": "Florent de Vaux", "relation": "apprécié dans", "objet": "La relève", "portee": "personnage", "extrait": "Très stylé, il est bien notre Tisserand."}, {"sujet": "Louis", "relation": "à clarifier", "objet": "identité du prisonnier sauvé", "portee": "chute", "extrait": "Le douzieme a la fin ? Comment ça ?"}]},
+{
+    "id": "chroniques.huit.astrologie",
+    "revision": 1,
+    "source": {
+      "session": "20261220_112031_05061fc6",
+      "date": "2026-12-20T14:51:29Z",
+      "auteur": "Stan Bana"
+    },
+    "texte": "Les petits · huit-v1",
+    "version_lue": "909fa94a54d5ee0ecdc5043a8b45c958fb261df49ef873a25a90c01a1fd4ecdf",
+    "vote_texte": "garder",
+    "relations": [
+      {
+        "sujet": "Les petits",
+        "relation": "publier",
+        "objet": "version du recueil",
+        "portee": "jugement global du recueil, sans motif individuel",
+        "extrait": "c'est hétérogène, publie sur le codex les petits, les places au soleil et les autres on va reprendre."
+      }
+    ]
+  },
+  {
+    "id": "chroniques.huit.lumineux",
+    "revision": 1,
+    "source": {
+      "session": "20261220_112031_05061fc6",
+      "date": "2026-12-20T14:51:29Z",
+      "auteur": "Stan Bana"
+    },
+    "texte": "La voix d’Élie · huit-v1",
+    "version_lue": "8882b5924f203758f2f5b53a98e783887a3c88f8642c5fe5b145e88d8c38d62a",
+    "vote_texte": "retoucher",
+    "relations": [
+      {
+        "sujet": "La voix d’Élie",
+        "relation": "reprendre",
+        "objet": "version du recueil",
+        "portee": "jugement global du recueil, sans motif individuel",
+        "extrait": "c'est hétérogène, publie sur le codex les petits, les places au soleil et les autres on va reprendre."
+      }
+    ]
+  },
+  {
+    "id": "chroniques.huit.runique",
+    "revision": 1,
+    "source": {
+      "session": "20261220_112031_05061fc6",
+      "date": "2026-12-20T14:51:29Z",
+      "auteur": "Stan Bana"
+    },
+    "texte": "Les deux faces de la mariée · huit-v1",
+    "version_lue": "f1803866d303b4cbdcc1041bcd2c3d44d3838882f5fd0c682b6ebe573313bdc0",
+    "vote_texte": "retoucher",
+    "relations": [
+      {
+        "sujet": "Les deux faces de la mariée",
+        "relation": "reprendre",
+        "objet": "version du recueil",
+        "portee": "jugement global du recueil, sans motif individuel",
+        "extrait": "c'est hétérogène, publie sur le codex les petits, les places au soleil et les autres on va reprendre."
+      }
+    ]
+  },
+  {
+    "id": "chroniques.huit.naturel",
+    "revision": 1,
+    "source": {
+      "session": "20261220_112031_05061fc6",
+      "date": "2026-12-20T14:51:29Z",
+      "auteur": "Stan Bana"
+    },
+    "texte": "Les baigneuses · huit-v1",
+    "version_lue": "3b17b66df1a4fd0248bea02f9bb67e02f8a4de25e7312e446dbe85c22210f233",
+    "vote_texte": "retoucher",
+    "relations": [
+      {
+        "sujet": "Les baigneuses",
+        "relation": "reprendre",
+        "objet": "version du recueil",
+        "portee": "jugement global du recueil, sans motif individuel",
+        "extrait": "c'est hétérogène, publie sur le codex les petits, les places au soleil et les autres on va reprendre."
+      }
+    ]
+  },
+  {
+    "id": "chroniques.huit.sang",
+    "revision": 1,
+    "source": {
+      "session": "20261220_112031_05061fc6",
+      "date": "2026-12-20T14:51:29Z",
+      "auteur": "Stan Bana"
+    },
+    "texte": "La bouche de mon frère · huit-v1",
+    "version_lue": "1a668216eaac88f0b2f450c46afea4db2878c3ac11a763151a10207a91291c8c",
+    "vote_texte": "retoucher",
+    "relations": [
+      {
+        "sujet": "La bouche de mon frère",
+        "relation": "reprendre",
+        "objet": "version du recueil",
+        "portee": "jugement global du recueil, sans motif individuel",
+        "extrait": "c'est hétérogène, publie sur le codex les petits, les places au soleil et les autres on va reprendre."
+      }
+    ]
+  },
+  {
+    "id": "chroniques.huit.sorcellerie",
+    "revision": 1,
+    "source": {
+      "session": "20261220_112031_05061fc6",
+      "date": "2026-12-20T14:51:29Z",
+      "auteur": "Stan Bana"
+    },
+    "texte": "Les places au soleil · huit-v1",
+    "version_lue": "f19c0ba5e6897b7945fa7db18845b53cb20c91e4f063ad791a8e631ea34f8676",
+    "vote_texte": "garder",
+    "relations": [
+      {
+        "sujet": "Les places au soleil",
+        "relation": "publier",
+        "objet": "version du recueil",
+        "portee": "jugement global du recueil, sans motif individuel",
+        "extrait": "c'est hétérogène, publie sur le codex les petits, les places au soleil et les autres on va reprendre."
+      }
+    ]
+  },
+  {
+    "id": "chroniques.huit.tisserrands",
+    "revision": 1,
+    "source": {
+      "session": "20261220_112031_05061fc6",
+      "date": "2026-12-20T14:51:29Z",
+      "auteur": "Stan Bana"
+    },
+    "texte": "La voix de Madame · huit-v1",
+    "version_lue": "52de21119097106bf9ddf31d9b9b5dec52ec8c9c50e384f784fb59d16279ec01",
+    "vote_texte": "retoucher",
+    "relations": [
+      {
+        "sujet": "La voix de Madame",
+        "relation": "reprendre",
+        "objet": "version du recueil",
+        "portee": "jugement global du recueil, sans motif individuel",
+        "extrait": "c'est hétérogène, publie sur le codex les petits, les places au soleil et les autres on va reprendre."
+      }
+    ]
+  },
+  {
+    "id": "chroniques.huit.eloquence",
+    "revision": 1,
+    "source": {
+      "session": "20261220_112031_05061fc6",
+      "date": "2026-12-20T14:51:29Z",
+      "auteur": "Stan Bana"
+    },
+    "texte": "La nuit des grandes aloses · huit-v1",
+    "version_lue": "f96b499094dc28fd953c008d249e5bea9eb92d2a0affa0456396ee61bd9daa9c",
+    "vote_texte": "retoucher",
+    "relations": [
+      {
+        "sujet": "La nuit des grandes aloses",
+        "relation": "reprendre",
+        "objet": "version du recueil",
+        "portee": "jugement global du recueil, sans motif individuel",
+        "extrait": "c'est hétérogène, publie sur le codex les petits, les places au soleil et les autres on va reprendre."
+      }
+    ]
+  },
+    {
+      "id": "chroniques.terre.lecture-01",
+      "revision": 1,
+      "source": {"session": "local-6601a9832005871ccc961645789ff66ea9650a320dab760f4b48b13b9904ddd7", "date": "2026-12-18T02:06:18Z", "auteur": "Stan Bana"},
+      "texte": "Le prix de la terre · Tève · version 1",
+      "version_lue": "04c7c6cb62afe09a81ad6a815aba18b04e832ccb69573a31d3a5e322efee2988",
+      "vote_texte": "non tranché",
+      "relations": [
+        {"sujet":"Petites Chroniques", "relation":"décliner en", "objet":"chroniques longues", "portee":"format à reproduire", "extrait":"Sortres de petites chroniques mais en plus long c'est très cool"},
+        {"sujet":"chroniques longues", "relation":"soumettre à", "objet":"validation, modification ou retrait motivé par Stan", "portee":"méthode de coécriture", "extrait":"toi qui me soumet un truc et je valide modifie ou retire en t'expliquant pourquoi, ce qui alimente l'ontologie auteur en plus de l'ontologie univers"},
+        {"sujet":"rythme et description", "relation":"critique de", "objet":"prose saccadée et manque de description", "portee":"cette première version", "extrait":"C'est un peu cheap en écriture très haché, peu descriptif"},
+        {"sujet":"intrigue", "relation":"mal comprise", "objet":"motif de la terre et identité des personnes en jeu", "portee":"cette première version", "extrait":"J'ai pas compris l'enjeu de la terre pour les deux réfugiées tisserandes ?"}
+      ],
+      "piste_de_travail": "Faire comprendre tôt qui veut quoi et ce qui se perd, puis laisser le lecteur découvrir ce que coûte le choix. Situer les gestes dans un lieu sensible. Ne pas ériger la lecture de deux réfugiées en fait du monde."
+    },
+    {
+      "id": "chroniques.cinema.direction-01",
+      "revision": 1,
+      "source": {"session": "local-6601a9832005871ccc961645789ff66ea9650a320dab760f4b48b13b9904ddd7", "date": "2026-12-18T14:18:19Z", "auteur": "Stan Bana", "message": 13147},
+      "texte": "Animation de Tève · Le prix de la terre · essai 01 de 20261218_130617_83d77d93, studio/ad-astra/sources/essai-01.mp4",
+      "version_lue": "b319ea29ed2d9204a698b3e5f6af25522e203eb551e564f3edf311f3746867a4",
+      "vote_texte": "non tranché",
+      "relations": [
+        {"sujet":"Animation des Chroniques", "relation":"partir de", "objet":"premier essai Kling, à styliser et enrichir", "portee":"direction artistique, non validation de la copie finale", "extrait":"J'ai adoré le style de la première vidéo par rapport aux deux autres, donc celle ci est ta DA de base à styliser et enrichir pour la suite"},
+        {"sujet":"Dessin animé", "relation":"privilégier", "objet":"années 1980 plutôt que 1990", "portee":"films, pas les gravures du codex", "extrait":"vraiment l'animation dessin à la 80's style plus que 90\"s d'ailleurs"},
+        {"sujet":"Chroniques", "relation":"mettre au centre", "objet":"l’univers, entre récits, animation et autres médias", "portee":"ambition artistique", "extrait":"l'univers comme pièce centrale d'un art média total autour"}
+      ]
+    },
+    {
+      "id": "chroniques.cinema.quai-02",
+      "revision": 1,
+      "source": {"session":"local-6601a9832005871ccc961645789ff66ea9650a320dab760f4b48b13b9904ddd7","date":"2026-12-18T16:30:57Z","auteur":"Stan Bana","message":14789},
+      "texte":"Tève · Le prix de la terre · retour après les trois MP4, dont la première coupe doublée de 48,75 s. Référence de montage : studio/ad-astra/voix/livraison/Le-prix-de-la-terre-voix.mp4. Le retour ne distingue pas formellement les deux pistes de Tève.",
+      "version_lue":"3c3cf8bb921fc1bf5df77349256d99c2498253ed76440099426e022d0d1e3983",
+      "vote_texte":"non tranché",
+      "relations":[
+        {"sujet":"Tève · voix","relation":"retirer","objet":"voix de narration, conserver la direction du jeu de Tève comme piste","portee":"cette ouverture ; distribution non verrouillée","extrait":"Pas besoin d'une voix de narration, et la voix de Tève était pas si mal, tu as l'idée et l'esprit."},
+        {"sujet":"Marché","relation":"montrer avant le gros plan","objet":"ce que Tève remarque sur l’étal","portee":"clarté de l’action, pas décision d’un achat","extrait":"ou qu'elle remarque sur l'étal avant de revenir au plan actuel où elle regarde de près"},
+        {"sujet":"Arts · animation","relation":"différencier par","objet":"nuances chromatiques discrètes, expérience physique des matières","portee":"cinéma des Chroniques, sans fixer une teinte canonique","extrait":"J'ai adoré ton idée de chromatiser discrètement chaque art, que les choses soient sensorielles, physiques à travers l'image."},
+        {"sujet":"Villes et Arts","relation":"faire découvrir par","objet":"paysages, vues et détails culturels montrés sans explication immédiate","portee":"mise en scène et découverte du monde","extrait":"plans de paysages vues etc important, des petits détails culturels montrés mais jamais expliqués ou bien plus tard feront les identités des villes et arts"},
+        {"sujet":"Remise des films","relation":"préférer","objet":"MP4 direct, pas le lecteur interne ni le dossier HTML pour partager","portee":"support de lecture","extrait":"ton lecteur iterne ne fonctionne pas, mais merci pour les formats mp4 l'html de projection est cool mais bizarre pour partager."}
+      ]
+    },
+    {
+      "id": "chroniques.cinema.integrite-03",
+      "revision": 1,
+      "source": {"session":"local-6601a9832005871ccc961645789ff66ea9650a320dab760f4b48b13b9904ddd7","date":"2026-12-18T17:35:18Z","auteur":"Stan Bana"},
+      "texte":"Le prix de la terre · retour sur le montage II après présentation de la variante de flashback. Demande de remontage, pas un avis sur la coupe III.",
+      "version_lue":"186566ff2f3a3b9ebe8c947ae47987be69fce7f21160c48740cb2fbf9060678f",
+      "vote_texte":"non tranché",
+      "relations":[
+        {"sujet":"Tève · jeu vocal","relation":"reprendre","objet":"Écarter le doublage jugé trop robotique ; comparer à la première épreuve","portee":"cinéma · casting à éprouver","extrait":"très robotique il faut trouver mieux"},
+        {"sujet":"Tève et Nelle · continuité","relation":"exiger","objet":"Reconnaître les personnages au dessin et à la voix d’une séquence à l’autre","portee":"productions longues","extrait":"Il va falloir raisonner à l'échelle de productions assez longues, les identités visuelles et auditives seront capitales"},
+        {"sujet":"Nelle · interprétation","relation":"rétablir","objet":"Tresse et réveil sur la natte ; travailler caractère et profondeur","portee":"mise en scène du quai","extrait":"on a perdu la tresse et le réveil qu'elle a dans la nouvelle etc, il faut plus de charisme et de profondeur"},
+        {"sujet":"Ouverture du quai","relation":"intégrer","objet":"Souvenir du père, des oignons et de l’assiette ; raccord sur la main de Tève","portee":"nouvelle coupe de travail","extrait":"intègre le flashback, refait le montage au complet"}
+      ]
+    },
+    {
+      "id": "chroniques.cinema.continuite-04",
+      "revision": 1,
+      "source": {"session":"local-6601a9832005871ccc961645789ff66ea9650a320dab760f4b48b13b9904ddd7","date":"2026-12-18T19:01:34Z","auteur":"Stan Bana"},
+      "texte": "Le prix de la terre · retour de projection de la coupe III. Tester l’intégralité de la scène, augmenter la qualité et construire la distribution dans la durée. Aucun montant ni diffusion validés par ce message.",
+      "version_lue":"018e9d8ca3c437f6cf43619f5badc15162b5ea37a0de40d5111fbf0fb9a18234",
+      "vote_texte":"non tranché",
+      "relations":[
+        {"sujet":"Tève et Nelle · dessin","relation":"rapprocher","objet":"Un même dessin, la même lumière et le même degré de finition dans les deux axes","portee":"épreuve du quai","extrait":"il y a un petit écart de style / qualité entre tève et nelle"},
+        {"sujet":"Nelle · jeu vocal","relation":"corriger","objet":"Contrôler les mouvements de bouche sur les sons et conserver l’âge du timbre à travers ses changements d’intention","portee":"distribution et jeu","extrait":"la voix de nelle raccorde parfoirs pas en labial et elle passe de vieille à jeune à vieille il y a un moment bizarre en voix"},
+        {"sujet":"Quai · raccords","relation":"écarter","objet":"Marque et agrafe rajoutées qui paraissent décollées du dessin","portee":"jeu des matières, non suppression des motifs dans le récit","extrait":"le clou et la marque de la tresse sur la joue en surimposé qui font bizarre aussi"},
+        {"sujet":"Scène du quai","relation":"éprouver","objet":"Viser la scène entière et amorcer la distribution pérenne, quitte à tourner par tranches","portee":"essai privé, pas de plafond chiffré dans ce retour","extrait":"On peut tester la scène entière (quitte à ce que ce soit prompté en tranches, va à la meilleure qualité), avec un budget plus haut et reprenant notre travail et notamment le début de constitution des voix pérennes ?"}
+      ]
+    }
+  ]
+}

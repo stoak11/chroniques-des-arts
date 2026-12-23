@@ -1,0 +1,878 @@
+[
+ {
+  "annee": -6000,
+  "titre": "Les premières tribus",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -5999,
+  "titre": "Les feux du plateau",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -5998,
+  "titre": "Les premières pierres",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -5800,
+  "titre": "Les clans des Dents du Nord",
+  "lieu": "Karak-Dûn",
+  "vers": null
+ },
+ {
+  "annee": -5799,
+  "titre": "Les herbes des steppes",
+  "lieu": "Karak-Dûn",
+  "vers": null
+ },
+ {
+  "annee": -5798,
+  "titre": "Les racines de Sylvaën",
+  "lieu": "Karak-Dûn",
+  "vers": null
+ },
+ {
+  "annee": -5600,
+  "titre": "Les semeurs",
+  "lieu": "Sylvaën",
+  "vers": "Camp-du-Sang"
+ },
+ {
+  "annee": -5599,
+  "titre": "Les peuples du sel",
+  "lieu": "Sylvaën",
+  "vers": "Camp-du-Sang"
+ },
+ {
+  "annee": -5598,
+  "titre": "Les pêcheurs du rivage",
+  "lieu": "Sylvaën",
+  "vers": "Camp-du-Sang"
+ },
+ {
+  "annee": -5400,
+  "titre": "Les pêcheurs du Comptoir",
+  "lieu": "Port-Salé",
+  "vers": "Le Comptoir"
+ },
+ {
+  "annee": -5399,
+  "titre": "Les salines de Port-Salé",
+  "lieu": "Port-Salé",
+  "vers": "Le Comptoir"
+ },
+ {
+  "annee": -5398,
+  "titre": "Les caravanes de Zahir",
+  "lieu": "Port-Salé",
+  "vers": "Le Comptoir"
+ },
+ {
+  "annee": -5000,
+  "titre": "Le Parricide Fondateur",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -4999,
+  "titre": "L'Instruction des Sept",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -4998,
+  "titre": "Symphonie",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -4900,
+  "titre": "Les bâtisseurs d'Aethelar",
+  "lieu": "Aethelar",
+  "vers": "La Citadelle"
+ },
+ {
+  "annee": -4900,
+  "titre": "Les pierres du refuge",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -4899,
+  "titre": "Le vœu de Solvère",
+  "lieu": "Aethelar",
+  "vers": "La Citadelle"
+ },
+ {
+  "annee": -4898,
+  "titre": "La première nef",
+  "lieu": "Aethelar",
+  "vers": "La Citadelle"
+ },
+ {
+  "annee": -4800,
+  "titre": "Le mot du fer",
+  "lieu": "Aethelar",
+  "vers": "Karak-Dûn"
+ },
+ {
+  "annee": -4800,
+  "titre": "La clairière commune",
+  "lieu": "Sylvaën",
+  "vers": null
+ },
+ {
+  "annee": -4799,
+  "titre": "La veine de Karak-Dûn",
+  "lieu": "Aethelar",
+  "vers": "Karak-Dûn"
+ },
+ {
+  "annee": -4798,
+  "titre": "La pesée des Pères",
+  "lieu": "Aethelar",
+  "vers": "Karak-Dûn"
+ },
+ {
+  "annee": -4700,
+  "titre": "La shamane des steppes",
+  "lieu": "Aethelar",
+  "vers": "Camp-du-Sang"
+ },
+ {
+  "annee": -4699,
+  "titre": "Les herbes de Camp-du-Sang",
+  "lieu": "Aethelar",
+  "vers": "Camp-du-Sang"
+ },
+ {
+  "annee": -4698,
+  "titre": "Les colosses",
+  "lieu": "Aethelar",
+  "vers": "Camp-du-Sang"
+ },
+ {
+  "annee": -4680,
+  "titre": "Les premières haltes",
+  "lieu": "Camp-du-Sang",
+  "vers": null
+ },
+ {
+  "annee": -4600,
+  "titre": "Le semeur de Sylvaën",
+  "lieu": "Aethelar",
+  "vers": "Sylvaën"
+ },
+ {
+  "annee": -4599,
+  "titre": "Les racines parlantes",
+  "lieu": "Aethelar",
+  "vers": "Sylvaën"
+ },
+ {
+  "annee": -4598,
+  "titre": "La sève",
+  "lieu": "Aethelar",
+  "vers": "Sylvaën"
+ },
+ {
+  "annee": -4520,
+  "titre": "Les fours de Solvère",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -4500,
+  "titre": "Le sorcier errant",
+  "lieu": "Aethelar",
+  "vers": "La Citadelle"
+ },
+ {
+  "annee": -4499,
+  "titre": "La tour des errants",
+  "lieu": "Aethelar",
+  "vers": "La Citadelle"
+ },
+ {
+  "annee": -4498,
+  "titre": "Le livre des contrats",
+  "lieu": "Aethelar",
+  "vers": "La Citadelle"
+ },
+ {
+  "annee": -4400,
+  "titre": "L'astrologue de Zahir",
+  "lieu": "Aethelar",
+  "vers": "Oasis de Zahir"
+ },
+ {
+  "annee": -4399,
+  "titre": "Le cristal blanc",
+  "lieu": "Aethelar",
+  "vers": "Oasis de Zahir"
+ },
+ {
+  "annee": -4398,
+  "titre": "Le temple de Zahir",
+  "lieu": "Aethelar",
+  "vers": "Oasis de Zahir"
+ },
+ {
+  "annee": -4370,
+  "titre": "Les deux sièges",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -4210,
+  "titre": "Une foire sur le gué",
+  "lieu": "Pont-aux-Cendres",
+  "vers": null
+ },
+ {
+  "annee": -4200,
+  "titre": "Les prophètes s'entretuent",
+  "lieu": "Silencium",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -4199,
+  "titre": "La ruse d’Isandre",
+  "lieu": "Silencium",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -4198,
+  "titre": "Le grand effondrement",
+  "lieu": "Aethelar",
+  "vers": "Silencium"
+ },
+ {
+  "annee": -4100,
+  "titre": "La chute de Symphonie",
+  "lieu": "Aethelar",
+  "vers": "Silencium"
+ },
+ {
+  "annee": -4099,
+  "titre": "Le silence",
+  "lieu": "Aethelar",
+  "vers": "Silencium"
+ },
+ {
+  "annee": -4098,
+  "titre": "Les vents",
+  "lieu": "Silencium",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -4010,
+  "titre": "La criée du Comptoir",
+  "lieu": "Le Comptoir",
+  "vers": null
+ },
+ {
+  "annee": -4000,
+  "titre": "Le grand exode",
+  "lieu": "Aethelar",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -3999,
+  "titre": "La diaspora",
+  "lieu": "Aethelar",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -3998,
+  "titre": "L'âge sombre",
+  "lieu": "Pont-aux-Cendres",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -3900,
+  "titre": "L'Empire Lumineux",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -3899,
+  "titre": "La Cathédrale de la Lumière",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -3898,
+  "titre": "La dîme",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -3850,
+  "titre": "Le droit de copie",
+  "lieu": "La Citadelle",
+  "vers": null
+ },
+ {
+  "annee": -3730,
+  "titre": "La place des témoins",
+  "lieu": "La Citadelle",
+  "vers": null
+ },
+ {
+  "annee": -3700,
+  "titre": "La fondation de la Citadelle",
+  "lieu": "Aethelar",
+  "vers": "La Citadelle"
+ },
+ {
+  "annee": -3699,
+  "titre": "Le Conseil des Onze",
+  "lieu": "Aethelar",
+  "vers": "La Citadelle"
+ },
+ {
+  "annee": -3698,
+  "titre": "Le livre des contrats",
+  "lieu": "Aethelar",
+  "vers": "La Citadelle"
+ },
+ {
+  "annee": -3610,
+  "titre": "La margelle de Zahir",
+  "lieu": "Oasis de Zahir",
+  "vers": null
+ },
+ {
+  "annee": -3500,
+  "titre": "La veine de Karak-Dûn",
+  "lieu": "Aethelar",
+  "vers": "Karak-Dûn"
+ },
+ {
+  "annee": -3499,
+  "titre": "Le mot du fer",
+  "lieu": "Aethelar",
+  "vers": "Karak-Dûn"
+ },
+ {
+  "annee": -3498,
+  "titre": "Les golems",
+  "lieu": "Aethelar",
+  "vers": "Karak-Dûn"
+ },
+ {
+  "annee": -3480,
+  "titre": "Le débarcadère blanc",
+  "lieu": "Port-Salé",
+  "vers": null
+ },
+ {
+  "annee": -3340,
+  "titre": "La galerie d’hiver",
+  "lieu": "Karak-Dûn",
+  "vers": null
+ },
+ {
+  "annee": -3300,
+  "titre": "La réserve de Sylvaën",
+  "lieu": "Aethelar",
+  "vers": "Sylvaën"
+ },
+ {
+  "annee": -3299,
+  "titre": "Le bornage des racines",
+  "lieu": "Aethelar",
+  "vers": "Sylvaën"
+ },
+ {
+  "annee": -3298,
+  "titre": "La trêve des lisières",
+  "lieu": "Aethelar",
+  "vers": "Sylvaën"
+ },
+ {
+  "annee": -3240,
+  "titre": "Les cols de feutre",
+  "lieu": "Camp-du-Sang",
+  "vers": null
+ },
+ {
+  "annee": -3110,
+  "titre": "La loi des galeries",
+  "lieu": "Karak-Dûn",
+  "vers": null
+ },
+ {
+  "annee": -3100,
+  "titre": "Le temple des marées",
+  "lieu": "Oasis de Zahir",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -3099,
+  "titre": "Le cristal blanc",
+  "lieu": "Oasis de Zahir",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -3098,
+  "titre": "Les caravanes",
+  "lieu": "Oasis de Zahir",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -3070,
+  "titre": "Les enclos de Vauriac",
+  "lieu": "Vauriac",
+  "vers": null
+ },
+ {
+  "annee": -3040,
+  "titre": "Les chartes des gués",
+  "lieu": "Pont-aux-Cendres",
+  "vers": null
+ },
+ {
+  "annee": -3000,
+  "titre": "Les maîtres des eaux",
+  "lieu": "Oasis de Zahir",
+  "vers": null
+ },
+ {
+  "annee": -2950,
+  "titre": "La table des capitaines",
+  "lieu": "Le Comptoir",
+  "vers": null
+ },
+ {
+  "annee": -2900,
+  "titre": "La marche des pénitents",
+  "lieu": "Aethelar",
+  "vers": "Vauriac"
+ },
+ {
+  "annee": -2899,
+  "titre": "La prise de Vauriac",
+  "lieu": "Aethelar",
+  "vers": "Vauriac"
+ },
+ {
+  "annee": -2898,
+  "titre": "La prière obligatoire",
+  "lieu": "Vauriac",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -2870,
+  "titre": "Le registre des foyers",
+  "lieu": "Vauriac",
+  "vers": null
+ },
+ {
+  "annee": -2700,
+  "titre": "La forêt des souches",
+  "lieu": "Sylvaën",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -2700,
+  "titre": "Les coupes du plateau",
+  "lieu": "Sylvaën",
+  "vers": null
+ },
+ {
+  "annee": -2699,
+  "titre": "L'exil des semeurs",
+  "lieu": "Sylvaën",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -2698,
+  "titre": "Les jardins libres",
+  "lieu": "Sylvaën",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -2500,
+  "titre": "La réserve de Sylvaën",
+  "lieu": "Sylvaën",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -2499,
+  "titre": "Le bornage des racines",
+  "lieu": "Sylvaën",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -2498,
+  "titre": "La trêve des lisières",
+  "lieu": "Sylvaën",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -2400,
+  "titre": "La route des semences",
+  "lieu": "Camp-du-Sang",
+  "vers": null
+ },
+ {
+  "annee": -2300,
+  "titre": "Le Comptoir maritime",
+  "lieu": "Pont-aux-Cendres",
+  "vers": "Le Comptoir"
+ },
+ {
+  "annee": -2299,
+  "titre": "Les chevaucheurs de tritons",
+  "lieu": "Pont-aux-Cendres",
+  "vers": "Le Comptoir"
+ },
+ {
+  "annee": -2298,
+  "titre": "Le sel et le cristal",
+  "lieu": "Pont-aux-Cendres",
+  "vers": "Le Comptoir"
+ },
+ {
+  "annee": -2120,
+  "titre": "Les bornes vivantes",
+  "lieu": "Sylvaën",
+  "vers": null
+ },
+ {
+  "annee": -2100,
+  "titre": "Les fermes désertées",
+  "lieu": "Camp-du-Sang",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -2099,
+  "titre": "Le partage des troupeaux",
+  "lieu": "Camp-du-Sang",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -2098,
+  "titre": "La saison des raids",
+  "lieu": "Camp-du-Sang",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -2010,
+  "titre": "Le courrier sans sceau",
+  "lieu": "Le Nœud",
+  "vers": null
+ },
+ {
+  "annee": -2000,
+  "titre": "Le royaume d’Isandre",
+  "lieu": "Le Nœud",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -1999,
+  "titre": "Les clefs de Pont-aux-Cendres",
+  "lieu": "Le Nœud",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -1998,
+  "titre": "Les Cités Libres en deuil",
+  "lieu": "Pont-aux-Cendres",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -1996,
+  "titre": "Le dernier conseil",
+  "lieu": "Pont-aux-Cendres",
+  "vers": null
+ },
+ {
+  "annee": -1993,
+  "titre": "Le serment de Maëlle",
+  "lieu": "Aethelar",
+  "vers": "Karak-Dûn"
+ },
+ {
+  "annee": -1992,
+  "titre": "Le pacte du fer",
+  "lieu": "Aethelar",
+  "vers": "Karak-Dûn"
+ },
+ {
+  "annee": -1991,
+  "titre": "La chaise vide",
+  "lieu": "Karak-Dûn",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -1989,
+  "titre": "Les bandes dispersées",
+  "lieu": "Camp-du-Sang",
+  "vers": null
+ },
+ {
+  "annee": -1986,
+  "titre": "La rupture de la Toile",
+  "lieu": "Aethelar",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -1985,
+  "titre": "La chute du Nœud",
+  "lieu": "Aethelar",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -1984,
+  "titre": "Le sceau brisé",
+  "lieu": "Le Nœud",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -1910,
+  "titre": "Les quais de la diaspora",
+  "lieu": "Le Comptoir",
+  "vers": null
+ },
+ {
+  "annee": -1800,
+  "titre": "Les barques sans nom",
+  "lieu": "Le Nœud",
+  "vers": "Le Comptoir"
+ },
+ {
+  "annee": -1799,
+  "titre": "La diaspora des Tisserrands",
+  "lieu": "Le Nœud",
+  "vers": "Le Comptoir"
+ },
+ {
+  "annee": -1798,
+  "titre": "La guilde des absents",
+  "lieu": "Le Nœud",
+  "vers": "Le Comptoir"
+ },
+ {
+  "annee": -1600,
+  "titre": "La dîme des vainqueurs",
+  "lieu": "Aethelar",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -1599,
+  "titre": "La fin des conseils",
+  "lieu": "Aethelar",
+  "vers": "Pont-aux-Cendres"
+ },
+ {
+  "annee": -1598,
+  "titre": "Les coffres scellés",
+  "lieu": "Pont-aux-Cendres",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -1460,
+  "titre": "Le pain de la dîme",
+  "lieu": "Pont-aux-Cendres",
+  "vers": null
+ },
+ {
+  "annee": -1400,
+  "titre": "Les fermes désertées",
+  "lieu": "Camp-du-Sang",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -1399,
+  "titre": "Le partage des troupeaux",
+  "lieu": "Camp-du-Sang",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -1398,
+  "titre": "La saison des raids",
+  "lieu": "Camp-du-Sang",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -1100,
+  "titre": "La mer potable",
+  "lieu": "Oasis de Zahir",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -1099,
+  "titre": "Le temple des marées",
+  "lieu": "Oasis de Zahir",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -1098,
+  "titre": "Le cristal blanc",
+  "lieu": "Oasis de Zahir",
+  "vers": "Port-Salé"
+ },
+ {
+  "annee": -1080,
+  "titre": "Les marchés de selle",
+  "lieu": "Camp-du-Sang",
+  "vers": null
+ },
+ {
+  "annee": -800,
+  "titre": "Le prix des astres",
+  "lieu": "La Citadelle",
+  "vers": "Oasis de Zahir"
+ },
+ {
+  "annee": -799,
+  "titre": "La bourse de Zahir",
+  "lieu": "La Citadelle",
+  "vers": "Oasis de Zahir"
+ },
+ {
+  "annee": -798,
+  "titre": "Les lettres de verre",
+  "lieu": "La Citadelle",
+  "vers": "Oasis de Zahir"
+ },
+ {
+  "annee": -760,
+  "titre": "Les rues des bassins",
+  "lieu": "Port-Salé",
+  "vers": null
+ },
+ {
+  "annee": -500,
+  "titre": "Les comptables du silence",
+  "lieu": "Le Comptoir",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -499,
+  "titre": "La chancellerie ouverte",
+  "lieu": "Le Comptoir",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -498,
+  "titre": "Le fil du trésor",
+  "lieu": "Le Comptoir",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -360,
+  "titre": "La cour du cristal",
+  "lieu": "La Citadelle",
+  "vers": null
+ },
+ {
+  "annee": -300,
+  "titre": "L'infiltration",
+  "lieu": "Le Nœud",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -299,
+  "titre": "Les soldeurs fantômes",
+  "lieu": "Le Nœud",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -298,
+  "titre": "Les registres de nuit",
+  "lieu": "Le Nœud",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -200,
+  "titre": "Les ruines hantées",
+  "lieu": "Silencium",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -199,
+  "titre": "Les voix",
+  "lieu": "Silencium",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -198,
+  "titre": "Le repaire",
+  "lieu": "Silencium",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -100,
+  "titre": "La solde fantôme",
+  "lieu": "Aethelar",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -99,
+  "titre": "Le registre de nuit",
+  "lieu": "Aethelar",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -98,
+  "titre": "La dernière audience",
+  "lieu": "Aethelar",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -85,
+  "titre": "Les doubles de Solvère",
+  "lieu": "Aethelar",
+  "vers": null
+ },
+ {
+  "annee": -24,
+  "titre": "Le registre de nuit",
+  "lieu": "Aethelar",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -23,
+  "titre": "La traque",
+  "lieu": "Aethelar",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -22,
+  "titre": "L'interception",
+  "lieu": "Aethelar",
+  "vers": "Le Nœud"
+ },
+ {
+  "annee": -12,
+  "titre": "Les relais endormis",
+  "lieu": "Le Nœud",
+  "vers": null
+ },
+ {
+  "annee": -2,
+  "titre": "La cloche muette",
+  "lieu": "Le Nœud",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": -1,
+  "titre": "La chute d'Aethelar",
+  "lieu": "Le Nœud",
+  "vers": "Aethelar"
+ },
+ {
+  "annee": 0,
+  "titre": "Secondes Guerres Tisserrandes",
+  "lieu": "Aethelar",
+  "vers": "Le Nœud"
+ }
+]

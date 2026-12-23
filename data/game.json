@@ -1,0 +1,418 @@
+{
+ "rules": "## Les dettes du voyageur\nExtension hors canon. Pour trois à cinq joueurs et une meneuse. Prenez un profil au niveau 1, ses pratiques sans niveau requis et ses outils de métier et trois provisions chacun. Nommez la personne qui vous a appris le métier et celle à qui vous refusez de le transmettre. Un autre héros sait pourquoi.\n\n### Lire la fiche\nForce, Agilité, Endurance, Intellect, Volonté, Charisme (1 à 10), puis Réserve énergétique (RE), Affinité tellurique et Sensibilité énergétique (1 à 20 ; zéro structurel chez le Tisserrand pour l’Affinité). La RE est une jauge initialement pleine. Pour suivre un courant ou percevoir un fil, utilisez respectivement la moitié de l’Affinité ou de la Sensibilité, arrondie au supérieur. Un zéro interdit ce test.\n\n**PV max = 10 + 2 × Endurance + niveau. Défense = 10 + Agilité.** Un bonus temporaire d’Endurance donne aussi les PV correspondants ; retirez-les à expiration sans descendre sous 1 si conscient.\n\n### Quand lancer les dés\nAnnoncez l’enjeu et le prix d’un échec. Sans risque, pas de jet. Test : d20 + attribut, atteindre 12 sous pression, 16 pour un exploit, 20 pour une prouesse. Avantage : meilleur de deux d20 ; désavantage : pire. Ils s’annulent sans cumul. Une aide précise coûte une action et donne avantage. Un indice indispensable reste acquis même en cas d’échec : faites avancer le danger à la place.\n\nPour une traversée ou une audience, obtenez trois réussites avant deux échecs, en changeant d’acteur ou de méthode à chaque jet. En cas de revers, proposez le passage contre une dette ou un détour. Chaque journée consomme une provision par tête ; sans elle, pas de récupération nocturne.\n\n### Une passe de six secondes\nAgilité 12 : ceux qui réussissent agissent avant les adversaires, les autres après. Gardez cet ordre. À chaque tour : 10 m et une action. Courir double la distance ; se couvrir donne +2 Défense jusqu’au prochain tour. Une monture partage le tour du cavalier, remplace son déplacement et ne fournit aucune action supplémentaire.\n\n- Attaque ordinaire : Force au contact ou Agilité à 20 m contre Défense ; succès : 1d6 + 2 dégâts. Dès les niveaux 6, 12 et 18, ajoutez chaque fois 1d6.\n- Pratique : une action, une cible visible à 10 m, durée d’une scène sauf précision. Payez avant le jet. Contre un adversaire, attribut de classe contre Défense, ou 10 + Volonté pour l’esprit. Sinon réussite automatique hors pression, seuil 12 sous pression. Un seul jet par zone, comparez à chacun. Sur échec, aucun effet. Réaction : une par ronde, hors tour, au déclencheur indiqué.\n- Un tour d’effet prend fin au début du prochain tour de la source. Les liens tisserrands durent jusqu’à rupture ou libération par le maître. Effets identiques non cumulables. Entravé : immobile ; une action et Force 12 libèrent. À terre : se relever coûte le déplacement. Une scène se termine quand l’enjeu est tranché.\n\n### Le prix du retour\nÀ 0 PV, inconscience. À la fin de chaque tour suivant, Endurance 14 ; au troisième échec, mort. Une action au contact et Intellect 12 stabilisent jusqu’au prochain soin. Tout soin positif réveille et efface les échecs. Une halte de dix minutes par jour rend 1d6 PV ; une nuit sûre et nourrie restaure PV, RE et ressources quotidiennes, sans dépasser les maxima. À 0 RE, désavantage aux tests physiques.\n\n### Du niveau 1 au niveau 20\nGagnez un niveau par aventure résolue, même par compromis. Recalculez les PV. Aux niveaux pairs, augmentez un attribut de base de 1 ou énergétique de 2 dans les limites. Aux niveaux 3, 7, 11, 15 et 19, prenez un talent inédit, dont celui de votre métier si souhaité. Au niveau 20, fondez un refuge : vos anciens adversaires peuvent y demander asile ; chaque accueil vous vaut un service de leur faction.\n\n- **Veilleur** : rejouez une initiative ratée par scène.\n- **Secouriste** : stabiliser réussit sans jet et rend 1 PV une fois par patient et par jour.\n- **Interprète** : une fois par audience, connaissez le prix minimal de l’accord.\n- **Porteur** : chaque provision nourrit deux voyageurs.\n- **Entêté** : après un échec, perdez 3 PV pour relancer, une fois par scène.\n- **Solidaire** : quand votre aide aboutit, déplacez-vous ensemble de 5 m gratuitement.",
+ "bestiary": "## Carnet des rencontres\nChaque ligne donne PV, Défense, bonus au d20, dégâts au contact et déplacement en mètres. Utilisez le bonus pour tout attribut non précisé, 8 RE pour un vivant ordinaire. À mi-PV, un animal cherche une issue. Laissez le groupe découvrir son comportement avant le premier jet.\n\n### Pistes, cols et ports\n- **Condor géant** · 24 / 17 / +6 / 1d6 / 40 en vol. Refuse de survoler un géant mourant.\n- **Triton** · 30 / 15 / +7 / 2d6 / 30 à la nage. Ramène spontanément les naufragés qui flottent.\n- **Lézard de traîneau** · 16 / 15 / +4 / 1d6 / 25. Immobile sur sable brûlant, perd 2 PV par tour.\n- **Banc de poissons sableux** · 14 / 14 / +4 / 1d6 / 20. Un jet contre tous dans un rayon de 3 m ; fuit la roche nue.\n- **Raie des dunes** · 48 / 13 / +7 / 3d6 / 15. Le sable bombe un tour avant le bond ; attaque tout ce qui reste dans les 5 m puis s’enfouit un tour.\n- **Géant cristallin** · 75 / 16 / +9 / 4d6 / 15. À l’alignement, marche droit vers le cimetière, même à travers les murs.\n- **Ratopied** · 19 / 12 / +5 / 1d6 / 10. Creuse 3 m par tour ; s’arrête avant une poche d’eau.\n- **Hippogriffe** · 28 / 16 / +6 / 2d6 / 25. Guide les voyageurs qui rendent un objet aux ancêtres.\n- **Griffon** · 32 / 16 / +7 / 2d6 / 30. Garde son pic ; poursuit rarement en vallée.\n- **Wyverne** · 38 / 15 / +7 / 2d6 / 30. Un cri de son éleveur la rappelle.\n- **Dragon** · 140 / 20 / +10 / 5d6 / 50. Comprend les gestes, ne parle pas. Une dette honorée l’intéresse plus qu’un trésor.\n\n### Créatures liées\n- **Chèvre de guerre** · 25 / 13 / +6 / 2d6 / 15. Après 10 m en ligne droite, une touche renverse.\n- **Centaure** · 22 / 14 / +5 / 1d6+2 / 20. Répète le dernier ordre entendu jusqu’au rappel du shaman.\n- **Golem** · 31 / 13 / +8 / 2d6 / 5. Sans RE ; suit son dernier ordre à la lettre.\n- **Zombie** · 27 / 12 / +6 / 1d6+2 / 10. Ne récupère pas de RE sous emprise ; incapable de résister au maître.\n- **Empoisonneur** · 26 / 15 / +7 / 1d6 / 10. 12 RE ; alterne Empoisonnement mental et Drain vital. Fuit dès que deux témoins identifient son fil.",
+ "adventures": "## I. La cloche sous terre · niveau 1\n### Le mandat\nÀ Karak-Dûn, une cloche sonne sous la mine condamnée. Le forum vous accorde trois heures pour retrouver Ina, apprentie disparue, avant de noyer la galerie. Chaque lieu coûte une heure ; une halte aussi.\n\n### Deux voies vers le fond\n- **Étable.** Un ratopied refuse le tunnel humide. Intellect 12 révèle son ancien passage sec ; échec : passage trouvé, mais chacun perd 1d6 PV dans la boue.\n- **Hall des Pères.** À la place, obtenez du père d’Ina le registre des consignes (Charisme 12 ou promettre de lire sa faute au forum). Un monte-charge rejoint le fond. Sur échec, il accompagne le groupe et exige le silence.\n\n### La chambre\nIna sonne depuis une niche. Un golem obéit à « garde le dernier mineur ici ». Il bloque le départ et ne frappe que si on force le passage. Le registre ou l’inscription sur son dos donne l’ordre exact. Donner au golem le titre de mineur suffit ; sinon extraire Ina par le plafond demande deux actions réussies de Force 14. À l’échéance, le ratopied sauve les retardataires mais les archives sont perdues. Ina offre un support de Fer utilisable une fois par quiconque ; témoigner rétablit son droit de vote contre celui du père.\n\n## II. Le sel des paupières · niveau 2\n### Trois jours d’eau\nÀ Port-Salé, la centrale s’arrête. L’architecte Zim promet un passage maritime contre le cristal indiqué sur sa carte. Sâ, chevaucheuse, réclame qu’on laisse le géant finir sa marche. Chaque détour coûte un jour ; au quatrième, le quartier pauvre est évacué.\n\n### La route\nPremier jour : traversée à 12 en traîneau. Lire les rides du sable, ménager les lézards ou guider aux étoiles. Revers : détour ou rencontre avec un banc de poissons sableux. Deuxième jour : le sol bombe sous le chargement. Donnez un tour pour gagner la roche à 15 m avant le bond de la raie. Sauver aussi les caisses demande Force 16 ou une monture.\n\n### L’alignement\nLe cristal pousse encore sur la paupière du géant. Sâ montre une écaille tombée, trop faible pour la centrale entière. Au troisième jour, Zim accepte de fermer les bains des riches sur Charisme 16, automatiquement si les caisses de pièces sont intactes. Sinon, abandonnez le quartier ou cédez à Zim la carte des tombes contre un cristal ancien. L’eau revenue vaut le passage ; préserver le secret vaut en plus l’aide de Sâ pour une traversée future.\n\n## III. Ceux qui disent oui · niveau 3\n### Une audience à Aethelar\nChaque patient du dispensaire remercie le greffier Orel dans les mêmes termes. Sœur Vèle vous demande de démontrer la fraude avant la quatrième sonnerie. Une sonnerie par piste, plus une par échec. Orel, Empoisonneur, veut faire ratifier le transfert des malades.\n\n### Pistes libres\n- **Dortoir.** Le premier malade parle en dormant avec la voix d’Orel. Sensibilité 14 : localisez le fil ; sinon perdez aussi 2 RE.\n- **Tribune.** Intellect 12 : les réponses sont imprimées avant les demandes. Même en cas d’échec, emportez le feuillet daté.\n- **Parvis.** Charisme 14 ou lecture du feuillet : deux porteurs acceptent de témoigner. Sinon seul le plus jeune vient.\n\n### Le vote\nOuvrez l’audience quand vous voulez. Deux preuves parmi fil, feuillet et témoignage suffisent à suspendre le transfert. Sinon jouez une audience à 16. Démasqué, Orel commande un Zombie pour couvrir sa fuite ; il doit choisir chaque tour entre le déplacer et agir lui-même. Offrez-lui l’exil contre la libération du patient ou obtenez sa reddition à mi-PV. Si la quatrième sonnerie précède le vote ou sur revers, le convoi part : Vèle procure des laissez-passer pour le suivre. Si le patient revient libre, il révèle le nom du prochain dispensaire et offre au groupe un refuge permanent.",
+ "classes": [
+  {
+   "name": "Prêtre Lumineux",
+   "role": "Soins et arbitrage",
+   "stats": [
+    4,
+    4,
+    6,
+    6,
+    7,
+    8,
+    9,
+    6,
+    12
+   ],
+   "intro": "À qui réserver le dernier miracle quand deux paroisses prient ensemble ?",
+   "body": "## À la table\nCharisme. Deux autres prêtres répondent à distance par le conclave : quatre appels quotidiens, un par sort sauf Veillée. Un second conclave peut répondre depuis un grand phare. Sans leur accord, le puits reste fermé.\n\n### Talent de métier\nIntercession : obtenez un appel supplémentaire en promettant publiquement une audience à un exclu, une fois par jour.",
+   "spells": [
+    {
+     "name": "Guérison",
+     "effect": "Au chevet du passeur, rendez 2d6 PV."
+    },
+    {
+     "name": "Guérison collective",
+     "effect": "Après la crue, tous les alliés à 10 m récupèrent 1d6 PV."
+    },
+    {
+     "name": "Bouclier de lumière",
+     "effect": "Réaction à une attaque annoncée : +2 Défense au témoin pour un tour par conclave mobilisé (un appel chacun)."
+    },
+    {
+     "name": "Purification",
+     "effect": "Le greffier retrouve son humeur propre ; le fil mineur sans drain est rompu."
+    },
+    {
+     "name": "Veillée collective",
+     "effect": "Une heure avec les fidèles ; +1 appel à chaque prêtre de la région pour 24 h, une fois par jour."
+    },
+    {
+     "name": "Angélisation",
+     "effect": "Niveau 20. À Aethelar, capitale réunie et hauts dignitaires présents, révélez un chevalier pur. Ange irréversible, incapable de mentir, il devient personnage de la meneuse."
+    }
+   ]
+  },
+  {
+   "name": "Sorcier",
+   "role": "Puissance et improvisation",
+   "stats": [
+    7,
+    6,
+    8,
+    7,
+    4,
+    3,
+    18,
+    4,
+    9
+   ],
+   "intro": "Chaque parchemin acheté à la Citadelle vous épargne un peu de souffle.",
+   "body": "## À la table\nIntellect. Les coûts indiqués sont en RE, protocoles connus. Sans parchemin, doublez. Chaque point manquant coûte 2 PV ; atteindre zéro ainsi tue après résolution.\n\n### Talent de métier\nCopiste : à chaque halte, confiez un protocole à un autre sorcier pour la journée sans perdre le vôtre.",
+   "spells": [
+    {
+     "name": "Boule de feu",
+     "effect": "Version optimisée : contre le golem, jusqu’à 1d6 + 1d6 par niveau ; 1 RE par dé choisi."
+    },
+    {
+     "name": "Bouclier d'énergie",
+     "effect": "2 RE, réaction aux dégâts : absorbez-en 2d6."
+    },
+    {
+     "name": "Manifestation d'objet",
+     "effect": "1 RE pour une cale, 2 pour une échelle, 3 pour une serrure ; matière éphémère."
+    },
+    {
+     "name": "Drain d'artefact",
+     "effect": "Videz une relique chargée au contact ; récupérez ses charges en RE, 1d6 si inconnues."
+    },
+    {
+     "name": "Foudre",
+     "effect": "5 RE, 3d6 dégâts à la sentinelle à 30 m."
+    },
+    {
+     "name": "Vol",
+     "effect": "2 RE par tour pour franchir 20 m de vide."
+    },
+    {
+     "name": "Superposition",
+     "effect": "3 RE, +2 Force un tour ; soulevez immédiatement la herse avec un test gratuit."
+    },
+    {
+     "name": "Téléportation courte",
+     "effect": "4 RE, rejoignez le balcon visible à 10 m."
+    }
+   ]
+  },
+  {
+   "name": "Druidon / Naturel",
+   "role": "Mémoire et terrain",
+   "stats": [
+    4,
+    7,
+    5,
+    6,
+    8,
+    5,
+    8,
+    19,
+    18
+   ],
+   "intro": "Une souche garde parfois un meilleur souvenir du procès que le juge.",
+   "body": "## À la table\nVolonté. Art gratuit sur sol vivant consentant. La meneuse nomme ce qui menace le lieu ; le trahir ferme ses dons jusqu’à réparation.\n\n### Talent de métier\nMycologue : à la halte, sentez par le réseau combien de groupes ont traversé le bois depuis l’aube.",
+   "spells": [
+    {
+     "name": "Croissance végétale",
+     "effect": "Les racines entravent le fuyard."
+    },
+    {
+     "name": "Transfert de conscience",
+     "effect": "Explorez le ravin dans un animal consentant, 1 h par niveau ; corps inerte, retour à volonté ou au premier dégât subi."
+    },
+    {
+     "name": "Mur de ronces",
+     "effect": "Barrez 10 m de sentier ; chaque traversée coûte 2d6 PV."
+    },
+    {
+     "name": "Flèches empoisonnées",
+     "effect": "Un épineux pousse ; les trois prochaines attaques à distance réussies ajoutent 1d6 dégâts chacune."
+    },
+    {
+     "name": "Communication avec la forêt",
+     "effect": "Demandez où a dormi le fugitif ; réponse limitée aux perceptions du bois."
+    },
+    {
+     "name": "Mémoire de la terre",
+     "effect": "Niveau 5. Revivez une sensation ancienne du lieu : le goût du sel sous la mine, par exemple."
+    },
+    {
+     "name": "Régénération forestière",
+     "effect": "La forêt choisit un protecteur blessé et lui rend 2d6 PV, une fois par scène."
+    }
+   ]
+  },
+  {
+   "name": "Maître Runique",
+   "role": "Protection et ouvrages",
+   "stats": [
+    8,
+    3,
+    8,
+    7,
+    6,
+    3,
+    10,
+    10,
+    6
+   ],
+   "intro": "Votre clan connaît le mot Fer par quinze générations de récits de mine.",
+   "body": "## À la table\nIntellect. Choisissez un mot parmi les cinq runes, puis un autre aux niveaux 5 et 12. Chaque matin préparez quatre supports à usage unique avec vos mots ou ceux d’un clan présent. Animation demande un support quelconque ; une phrase consomme les deux mots.\n\n### Talent de métier\nHéritier : racontez la première erreur d’un aïeul pour sauver un support après un échec par scène.",
+   "spells": [
+    {
+     "name": "Rune de Fer",
+     "effect": "Armure du messager : +3 Défense."
+    },
+    {
+     "name": "Rune de Chaleur",
+     "effect": "Sur l’arme du gardien, la prochaine touche ajoute 2d6 de feu."
+    },
+    {
+     "name": "Rune de Croissance",
+     "effect": "Amulette du blessé : +1d6 PV au début de ses trois prochains tours."
+    },
+    {
+     "name": "Animation de golem",
+     "effect": "Un porteur de Force 8, Endurance 10 dégage la galerie ; vos actions commandent les siennes."
+    },
+    {
+     "name": "Rune de Vent",
+     "effect": "Le souffle entrave les poursuivants dans un rayon de 3 m."
+    },
+    {
+     "name": "Rune de Sang",
+     "effect": "Inscription corporelle : +2 Endurance au nageur."
+    },
+    {
+     "name": "Phrase runique « Fer et Chaleur »",
+     "effect": "Maîtrisez les deux mots : +3 au prochain jet d’attaque et +3d6 de feu si réussi."
+    },
+    {
+     "name": "Phrase runique « Vent et Croissance »",
+     "effect": "Deux clans réunis : mur végétal infranchissable de 10 m et 1d6 PV à chaque allié proche."
+    }
+   ]
+  },
+  {
+   "name": "Shaman",
+   "role": "Soutien sensoriel",
+   "stats": [
+    8,
+    4,
+    8,
+    4,
+    6,
+    5,
+    17,
+    7,
+    12
+   ],
+   "intro": "Au camp, vous reconnaissez les cavaliers à la fatigue de leurs chevaux.",
+   "body": "## À la table\nEndurance. Cinq préparations par jour, une par effet ; exige un lien rituel au sang du sujet. Aucun lien entre héros sans accord des joueurs.\n\n### Talent de métier\nÉcho : une fois par scène, faites bénéficier un second volontaire lié du même effet sans dépense.",
+   "spells": [
+    {
+     "name": "Rage berserk",
+     "effect": "Pour tenir le gué : +4 Force, +2 Endurance, −2 Volonté pour le combat."
+    },
+    {
+     "name": "Peinture de guerre",
+     "effect": "Au champion du camp : +2 Force et +1 Défense pour le combat."
+    },
+    {
+     "name": "Potion de douleur",
+     "effect": "Douleur décuplée d’une blessure existante : la cible délire et perd sa prochaine action, une fois par cible et par scène."
+    },
+    {
+     "name": "Hypersensibilité",
+     "effect": "Sens décuplés : avantage pour repérer une présence, désavantage contre bruit ou éclat soudain."
+    },
+    {
+     "name": "Lien de sang",
+     "effect": "Partagez les perceptions de l’éclaireur et répartissez également vos dégâts, surplus au blessé initial."
+    },
+    {
+     "name": "Extase",
+     "effect": "Joie partagée avec un volontaire : avantage au prochain échange diplomatique, sans promesse forcée."
+    },
+    {
+     "name": "Poison de sang",
+     "effect": "Maléfice latent, imperceptible avant le premier de trois tours à 1d6 dégâts chacun."
+    }
+   ]
+  },
+  {
+   "name": "Astrologue",
+   "role": "Prévision et énergie",
+   "stats": [
+    3,
+    5,
+    5,
+    9,
+    7,
+    6,
+    12,
+    16,
+    3
+   ],
+   "intro": "Vous mesurez au grain de sel près ce que coûte une heure de soleil.",
+   "body": "## À la table\nIntellect. Cristal de géant : six charges à l’aube après exposition au ciel, capacité dix. Une charge par effet sauf Stockage. Une fenêtre dure deux tours.\n\n### Talent de métier\nÉphémérides : une fois par jour, annoncez une fenêtre une scène à l’avance pour doubler sa durée.",
+   "spells": [
+    {
+     "name": "Rayon cristal",
+     "effect": "Percez la brume du port : 1d6 dégâts par niveau."
+    },
+    {
+     "name": "Alignement",
+     "effect": "Une fenêtre par jour ; tous les sorts, adverses compris, gagnent 50 % sur les dégâts et soins, arrondis en bas."
+    },
+    {
+     "name": "Stockage d'énergie",
+     "effect": "Au bivouac, convertissez jusqu’à 4 RE en autant de charges."
+    },
+    {
+     "name": "Dessalinisation",
+     "effect": "Sur la grève, produisez dix rations d’eau douce en une heure."
+    },
+    {
+     "name": "Calcul d'optimum",
+     "effect": "Pour franchir les récifs, +2 aux tests de toute l’équipe pendant une fenêtre, une fois par scène."
+    },
+    {
+     "name": "Loupe astrale",
+     "effect": "Depuis un temple, 5d6 dégâts sur un point en vue, même au large."
+    },
+    {
+     "name": "Vision cristalline",
+     "effect": "Observez le quai par un cristal accordé au vôtre au dernier repos."
+    }
+   ]
+  },
+  {
+   "name": "Chevaucheur de Condors",
+   "role": "Éclaireur aérien",
+   "stats": [
+    5,
+    9,
+    8,
+    5,
+    5,
+    3,
+    7,
+    4,
+    4
+   ],
+   "intro": "Sur votre carte, les cimetières de géants restent blancs par serment.",
+   "body": "## À la table\nAgilité. Techniques sans magie. Votre condor géant a trois élans par jour, un par technique en vol. Au sol, lecture du paysage gratuite.\n\n### Talent de métier\nMigration : un repos sur une crête rend un élan par jour.",
+   "spells": [
+    {
+     "name": "Lecture des dunes",
+     "effect": "Depuis un promontoire, repérez les cristaux et le prochain danger de la route."
+    },
+    {
+     "name": "Ascendance",
+     "effect": "Portez un passager au-dessus de la faille, 60 m sans escale."
+    },
+    {
+     "name": "Rattrapage",
+     "effect": "Réaction : sauvez un allié en chute à 20 m et posez-le près de vous."
+    },
+    {
+     "name": "Grand cercle",
+     "effect": "Guidez la caravane ; une réussite automatique de traversée, une fois par trajet."
+    }
+   ]
+  },
+  {
+   "name": "Commerçant Maritime / Chevaucheur de Tritons",
+   "role": "Négoce et sauvetage",
+   "stats": [
+    4,
+    5,
+    6,
+    8,
+    4,
+    8,
+    8,
+    3,
+    5
+   ],
+   "intro": "Votre triton reconnaît les ports au bruit des chaînes. Vous, aux dettes qui vous y attendent.",
+   "body": "## À la table\nCharisme. Techniques sans magie. Trois faveurs quotidiennes de votre équipage ou triton, une par technique. À terre, seuls les accords restent accessibles.\n\n### Talent de métier\nCorrespondant : dans tout port, nommez un ancien associé ; il vous héberge contre une nouvelle du large.",
+   "spells": [
+    {
+     "name": "Lettre de change",
+     "effect": "Obtenez six provisions à crédit ; remboursez-en huit avant un nouvel emprunt."
+    },
+    {
+     "name": "Route franche",
+     "effect": "Négociez un passage pour le groupe en échange du transport d’un pli scellé."
+    },
+    {
+     "name": "Relais sous-marin",
+     "effect": "Le triton vous mène à l’épave et vous ramène avec une personne en trois tours, jusqu’à 30 m de fond."
+    },
+    {
+     "name": "Remorque",
+     "effect": "Dégagez une barque du ressac et déplacez ses occupants de 30 m."
+    }
+   ]
+  }
+ ],
+ "voies_cachees": {
+  "eloquence": {
+   "nature": "École de sorts de haut niveau, jamais une classe de départ.",
+   "plage_de_rang": "Rang III et plus uniquement.",
+   "conditions_cumulatives": [
+    "Avoir trouvé un scriptorium survivant ou un manuscrit intact d'Éloquence.",
+    "Avoir un transcripteur vivant, ou un texte encore déchiffrable qui tient la cadence des rites.",
+    "Atteindre Intellect 6+ et Volonté 6+ avant toute tentative.",
+    "Avoir réglé la dette culturelle de sa lignée avec l'histoire des purges (réconciliation explicite en fiction)."
+   ],
+   "couts": [
+    "Chaque effet coûte le double de la réserve énergétique normale.",
+    "Aucun apprentissage autorisé en campagne courte."
+   ],
+   "risques": [
+    "Chaque usage laisse une trace lisible par les Tisserrands.",
+    "La montée en puissance attire une chasse ciblée."
+   ],
+   "cadre_campagne": "Réservée aux campagnes longues."
+  },
+  "tisserrand": {
+   "nature": "Système séparé, hors liste des classes jouables.",
+   "jauge_rang": {
+    "minimum": 0,
+    "maximum": 20,
+    "depart": 3,
+    "alimentation": "Vol de rang au monde (serments extorqués, dettes converties, noms usurpés)."
+   },
+   "sorts": "Sorts volés à la classe dont le rang a été pris, jamais appris par progression.",
+   "detection": [
+    "Sensibilité énergétique sur un fil noir.",
+    "Morts-vivants visibles et traçables en jeu."
+   ],
+   "mode_secret": {
+    "autorise": true,
+    "regle": "Rien n'est annoncé à la table au départ ; les indices sont découverts dans la fiction.",
+    "consequence_decouverte": "Si le Tisserrand survit à la confrontation avec ses compagnons et réussit à leur échapper, il quitte le groupe mais reste jouable. Le joueur conserve sa fiche séparément et peut poursuivre sa propre dynastie avec d’autres personnages. Aucun bonus ne passe du Tisserrand à la dynastie de son joueur, ni de celle-ci au Tisserrand. Le drain lui rapporte de l’XP en plus des compétences assimilées. Les personnages ordinaires qui démasquent un Tisserrand reçoivent une récompense majeure en XP et en influence."
+   }
+  },
+  "tisserrand_repenti": {
+   "decision": "A + C",
+   "fil": "Le fil est coupé : plus aucun vol de rang possible.",
+   "entretien": "Perd 1 point de réserve énergétique par jour sans rang volé.",
+   "pression_reseau": "Le réseau le chasse une fois par arc.",
+   "conservation": "Garde seulement les sorts déjà volés avant la coupure.",
+   "dette_reparation": {
+    "format": "Dette chiffrée et suivie en campagne.",
+    "exemples": [
+     "Restituer X serments extorqués.",
+     "Libérer Y personnes maintenues en dette forcée."
+    ],
+    "fonction_narrative": "Fil directeur de rédemption, public et vérifiable."
+   }
+  }
+ }
+}

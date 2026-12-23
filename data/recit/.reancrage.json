@@ -1,0 +1,6 @@
+{
+ "date": "2026-12-18",
+ "grille": "an 0 = fin des Premières Guerres Tisserrandes ; chute de Symphonie −5000 ; Secondes en l’an 100",
+ "outil": "tools/reancrer_evenements.py",
+ "note": "Ne pas relancer le script : le bloc final a déjà été décalé de +100 ans."
+}

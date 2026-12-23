@@ -1,0 +1,27 @@
+Manuel du MJ|La vanne basse  /  Réservé au meneur
+#Avant de lire la scène
+Distribue Mira et Éloi. À deux, le joueur en choisit un et donne une consigne par passe à l’autre, joué par le MJ. Pose six pièces sur la table pour compter les passes. Vérifie que le groupe accepte une scène de noyade possible ; au besoin, remplace l’enfant par une éclusière adulte. Chaque joueur a une corde de 20 m. Le bac a encore une amarre de secours enroulée sous le banc.
+>« Le bac d’abord ! » crie le passeur. Il a toujours la hache à la main. Un bout de chaîne saute sur le quai. De l’autre côté des barreaux, une fille grimpe sur une chaise. Elle ouvre la bouche mais le bruit de l’eau couvre sa voix.
+#Ce que chacun peut voir
+Les personnages commencent au quai. Le bac dérive à 10 m. Un escalier de 10 m rejoint un palier sec. La chambre est à 3 m derrière la grille. Une corde passe, pas un bras. On rejoint le treuil du toit par une lucarne au-dessus du bac ou en escaladant le mur depuis le palier. Le vieux saule tient la berge.
+!À révéler dès qu’on regarde le treuil · Le câble du treuil peut retenir le bac ou lever la grille. Il ne peut pas faire les deux. Tourner le tambour libère toute amarre fixée dessus. Montre le mouvement avant qu’un joueur s’engage.
+#Pourquoi a-t-il coupé ?
+La chaîne tirait sur la maison des éclusiers. Le passeur a sauvé les murs. Il ignore que sa fille est revenue chercher la caisse des salaires. Elle sait où est l’amarre de secours : elle montre le banc dès qu’on lui fait signe.
+%Six passes pour choisir|Garde cette page ouverte
+#Fais avancer l’eau
+Une fois que chacun a joué, enlève une pièce. Le bac libre dérive de 5 m. Annonce la nouvelle distance et la prochaine échéance. S’il est amarré, sa dérive s’arrête ; les autres échéances restent en jeu.
+!Fin de passe 2 · La chambre se remplit. Sans prise ni poche d’air, la fille du passeur s’agrippe au montant de la lucarne. Il faudra la sortir par le haut.
+!Fin de passe 4 · Le bac libre passe sous l’arche. Quitte le quai pour le poursuivre. S’il était retenu puis se détache, il franchit l’arche lorsqu’il atteint 30 m.
+!Fin de passe 6 · La vanne se coince. Si la grille reste fermée, il faudra démonter le treuil ou passer par le toit. Aucun décès automatique.
+#Une intention, un coût
+Une action suffit pour fixer une amarre accessible, lancer une prise, grimper au toit ou manœuvrer le treuil. Sans risque, pas de jet. Sinon : 12 pour envoyer une corde à portée, 16 pour accrocher un anneau mobile. Pas de jet pour inventer les mètres de corde qui manquent.
+Sur un échec, propose : « Tu réussis, mais tu abandonnes l’outil, ou tu le gardes et tu reprends à la prochaine passe. » N’offre la perte que si elle change la suite. Si la corde doit rester tendue, demande qui la tient. Une aide coûte une action et donne avantage au prochain jet concerné.
+%Quand le bac revient|Arbitrages et lendemain
+#Deux solutions à ne pas imposer
+Mira monte au palier et passe une boucle à la fille. Éloi dévie la proue vers le quai. À la passe suivante, il faut encore amarrer : la poussée n’a rien attaché. Si Mira tient toujours la boucle, qui grimpera au treuil ?
+Autre voie : un passager attache la corde sous le banc sur instruction claire. Un personnage au quai l’amarre au saule. Le second peut alors utiliser le treuil sans perdre le bac. Si la table trouve mieux, suis sa solution.
+#Quand un Art intervient
+Pour cette scène, une poussée brève du Sorcier coûte 2 RE ; maintenir une charge une passe coûte 4 RE. Annonce le prix et la difficulté avant le jet. Une tentative engagée dépense la réserve, même si le jet échoue. À zéro RE, Éloi reste conscient et paie le surplus en PV. Les autres tombent dans le coma à zéro RE. À zéro PV, mets le personnage hors d’action ; un secours au contact le stabilise sur Intellect 12, sans lui rendre de PV.
+#Le lendemain, au bureau des passages
+Si la caisse a disparu, les ouvriers attendent leur paie. Si elle revient, il manque une quittance. Le passeur propose de vendre sa barque pour couvrir la somme. Sa fille affirme que le receveur en détient un double. Demande qui va le trouver, et qui reste pour la traversée.
+!Après la séance · Note une dette, le nom d’un témoin et un geste à retravailler. Demande quelle décision aurait changé sans l’Art et laquelle exigeait le métier de Mira. Ce prologue seul ne vaut pas un arc complet.

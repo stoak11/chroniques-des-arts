@@ -1,0 +1,46 @@
+{
+  "classes": [
+    ["Prêtre Lumineux", "art-lumineux.html"],
+    ["Sorcier", "art-sorcellerie.html"],
+    ["Druidon / Naturel", "art-naturel.html"],
+    ["Maître Runique", "art-runique.html"],
+    ["Shaman", "art-du-sang.html"],
+    ["Astrologue", "art-astrologie.html"],
+    ["Chevaucheur de Condors", "peuple-chevaucheurs-de-condors.html"],
+    ["Commerçant Maritime / Chevaucheur de Tritons", "peuple-commercants-maritimes.html"]
+  ],
+  "voies": {"eloquence":["L’Éloquence","art-eloquence.html"],"tisserrand":["Les Tisserrands","art-tisserrand.html"]},
+  "correspondances": [
+    ["art-lumineux.html", "peuple-empire-lumineux.html"],
+    ["art-sorcellerie.html", "peuple-sorciers-citadelle.html"],
+    ["art-naturel.html", "peuple-naturels.html"],
+    ["art-runique.html", "peuple-clans-runiques.html"],
+    ["art-du-sang.html", "peuple-nomades-du-sang.html"],
+    ["art-astrologie.html", "peuple-cites-etats-astrologues.html"],
+    ["art-tisserrand.html", "peuple-diaspora-tisserrande.html"],
+    ["art-eloquence.html", "peuple-eloquence.html"],
+    ["bestiaire-condors-geants.html", "peuple-chevaucheurs-de-condors.html"],
+    ["bestiaire-tritons.html", "peuple-commercants-maritimes.html"],
+    ["bestiaire-golems.html", "art-runique.html"],
+    ["bestiaire-anges.html", "art-lumineux.html"],
+    ["bestiaire-zombies.html", "art-tisserrand.html"],
+    ["recit-corben.html", "art-sorcellerie.html"],
+    ["recit-corben.html", "continent-et-routes.html"],
+    ["recit-isandre.html", "art-tisserrand.html"],
+    ["recit-isandre.html", "guerres-tisserrandes.html"],
+    ["recit-deux-heros.html", "trilogie.html"],
+    ["recit-le-garcon.html", "art-eloquence.html"],
+    ["recit-la-fille.html", "art-sorcellerie.html"],
+    ["peuple-commercants-maritimes.html", "chapitre-i.html"],
+    ["peuple-diaspora-tisserrande.html", "chapitre-i.html"]
+  ],
+  "carte": {
+    "chronologie.html": ["Parcourir la frise", "an=-6000"],
+    "continent-et-routes.html": ["Explorer les routes", "an=0&vue=routes"],
+    "guerres.html": ["Suivre la chute de Symphonie", "cycle=cendre"],
+    "guerres-tisserrandes.html": ["Suivre les Premières Guerres", "cycle=guerre"],
+    "peuple-diaspora-tisserrande.html": ["Voir les chemins de l’exil", "ev=h104&vue=routes"],
+    "peuple-commercants-maritimes.html": ["Voir les arrivées aux Comptoirs", "ev=h104&vue=routes"],
+    "trilogie.html": ["Voir le monde en 120", "an=120"]
+  }
+}

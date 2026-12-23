@@ -1,0 +1,11 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import sys
+url=sys.argv[1].rstrip('/')+'/rpg.html';out=Path('edition/lectures/regles');out.mkdir(exist_ok=True,parents=True)
+with sync_playwright() as w:
+ b=w.webkit.launch();errors=[]
+ for width in (390,1366,320):
+  p=b.new_page(viewport={'width':width,'height':900});p.set_default_timeout(4000);p.on('pageerror',lambda e:errors.append(str(e)));p.goto(url);assert p.locator('#createur').count()==1
+  p.click('a[href="#createur"]');p.fill('#nomPJ','Éline du Gué');p.select_option('#voie','Astrologue');p.click('#recette');p.fill('#xpPlus','8');p.select_option('#rang','2');p.select_option('#branche','Relais');p.fill('#si','Si le vent tombe');p.fill('#alors','Mira · lancer la ligne');p.click('#prevoir');v=p.inner_text('#reserve');assert 'Mira' in v and p.is_disabled('#prevoir');p.click('#sauver');assert 'enregistré' in p.inner_text('#etat');p.reload();p.click('#charger');assert p.input_value('#nomPJ')=='Éline du Gué' and p.inner_text('#reserve')==v and p.input_value('#branche')=='Relais';p.click('#utiliser');assert p.is_disabled('#utiliser');p.click('#sauver');p.reload();p.click('#charger');assert p.is_disabled('#utiliser');p.click('#apercu');assert 'Éline du Gué' in p.inner_text('#papier') and 'Le témoin' in p.inner_text('#papier');p.emulate_media(media='print');assert p.is_visible('#papier') and not p.is_visible('#nomPJ');p.emulate_media(media='screen');p.click('#apercu');p.fill('#xpPlus','0');assert p.is_disabled('#sauver');p.fill('#xpPlus','8');p.locator('#createur').scroll_into_view_if_needed();p.screenshot(path=out/f'pj{width}.png');p.select_option('#voie','Sans-Art');p.click('#recette');p.fill('#nomPJ','Anse');p.click('#sauver');assert p.locator('#listePJ option').count()==2
+  p.click('a[href="#cartes"]');p.select_option('#discipline','Astrologue');p.select_option('#niveau','1');assert p.locator('#paquet .carte:visible').count()>=2;assert 'Le témoin' not in p.inner_text('#paquet');p.select_option('#niveau','5');assert 'Le témoin' in p.inner_text('#paquet');p.locator('#cartes').scroll_into_view_if_needed();p.screenshot(path=out/f'jeu{width}.png');assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1');print(width,'OK');p.close()
+ assert not errors,errors;b.close()

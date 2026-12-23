@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "version": "1.0",
+    "source": "00-foundations.md + data/sim/scenarios.json"
+  },
+  "lieux": [
+    {
+      "id": "citadelle-des-sorciers",
+      "nom": "La Citadelle des Sorciers",
+      "type": "ville",
+      "region": "citadelle",
+      "carte": {"x": 47.5, "y": 61.2, "echelle": "region"},
+      "population": 130000,
+      "art_dominant": "sorcellerie",
+      "accroche": "Tour-marché où les sortilèges se négocient à voix haute.",
+      "description": "On y voit des terrasses suspendues, des ponts d'acier et des ateliers ouverts jour et nuit. Les halls résonnent de disputes savantes, de cliquetis de fioles et de cris d'enchères. On y vend des parchemins optimisés, des cristaux de géants calibrés et des artefacts runiques volés puis rachetés. Le Conseil des Onze arbitre les litiges de duel et verrouille les accès aux bibliothèques les plus anciennes.",
+      "plan": "plans/citadelle-des-sorciers.svg",
+      "vue": "vues/citadelle-des-sorciers.webp",
+      "particularites": ["marché des sorts", "bibliothèque de parchemins", "duels d'arbitrage"],
+      "lieux_remarquables": [
+        {"nom": "Place des Lanternes", "type": "place"},
+        {"nom": "Quais de Copie", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": -1978, "titre": "Réforme des duels de parchemins"}],
+      "source_codex": "00-foundations.md — Art II, La Citadelle"
+    },
+    {
+      "id": "auris-capitale-lumineuse",
+      "nom": "Auris, Capitale de la Lumière",
+      "type": "ville",
+      "region": "empire-lumineux",
+      "carte": {"x": 58.1, "y": 46.7, "echelle": "region"},
+      "population": 290000,
+      "art_dominant": "lumineux",
+      "accroche": "Cathédrales jumeaux, trône impérial et trône du Porte-Flamme face à face.",
+      "description": "La ville se déploie autour de la Place de la Lumière et de deux axes cérémoniels qui se répondent. Les cloches rythment la vie civile, les processions et les levées d'impôt énergétique. Les étals proposent reliquaires, draps sacrés et icônes votives produites en série. Le conclave supérieur gouverne la redistribution du puits collectif et surveille l'angélisation.",
+      "plan": "plans/auris-capitale-lumineuse.svg",
+      "vue": "vues/auris-capitale-lumineuse.webp",
+      "particularites": ["Grand Phare de la Lumière", "place de l'Angélisation", "archives du conclave"],
+      "lieux_remarquables": [
+        {"nom": "Parvis des Pèlerins", "type": "place"},
+        {"nom": "District des Verriers Sacrés", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": -845, "titre": "Premier rituel d'angélisation publique"}],
+      "source_codex": "00-foundations.md — Art I, Angélisation"
+    },
+    {
+      "id": "ankh-ilyar",
+      "nom": "Ankh-Ilyar",
+      "type": "ville",
+      "region": "ankh-ilyar",
+      "carte": {"x": 73.4, "y": 69.1, "echelle": "region"},
+      "population": 175000,
+      "art_dominant": "astrologie",
+      "accroche": "Cité-État du calif, taillée entre mer salée et plateaux rocheux.",
+      "description": "Les observatoires dominent des canaux de dessalinisation où l'eau douce vaut plus que l'or. On entend les compas de pierre, les sirènes d'alignement et les prières techniques des opérateurs. On y vend du sel purifié, des lentilles astrales et des carnets de trajectoires. Le califat est dirigé par une maison d'architectes qui planifie la ville à cinquante ans.",
+      "plan": "plans/ankh-ilyar.svg",
+      "vue": "vues/ankh-ilyar.webp",
+      "particularites": ["centrale de dessalinisation", "terrasse des alignements", "chantier des lentilles"],
+      "lieux_remarquables": [
+        {"nom": "Bassin du Septième Siphon", "type": "place"},
+        {"nom": "Quartier des Cristalliers", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": -612, "titre": "Concordat des trois classes techniques"}],
+      "source_codex": "00-foundations.md — Art VI, Cités-États astrologues"
+    },
+    {
+      "id": "port-franc-de-la-darse",
+      "nom": "Port franc de la Darse",
+      "type": "ville",
+      "region": "ports-francs",
+      "carte": {"x": 41.8, "y": 52.4, "echelle": "region"},
+      "population": 94000,
+      "art_dominant": "mixte",
+      "accroche": "Carrefour marin des huit arts et des tritons mercenaires.",
+      "description": "Les quais sont couverts de voiles noires, de cages à tritons et de docks à marée variable. Les cris des courtiers couvrent les chants de rame et le choc des grues à contrepoids. On y vend du fret astrologue, des runes importées et des lots de parchemins recopiés à bas prix. Le port est régi par un conseil de maisons marchandes qui change à chaque saison de tempête.",
+      "plan": "plans/port-franc-de-la-darse.svg",
+      "vue": "vues/port-franc-de-la-darse.webp",
+      "particularites": ["bassin des tritons", "halle des courtiers", "arsenal des marées"],
+      "lieux_remarquables": [
+        {"nom": "Jetée des Contrats", "type": "place"},
+        {"nom": "Îlot des Pilotes", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": -410, "titre": "Charte du libre-amarrage"}],
+      "source_codex": "00-foundations.md — Créatures maritimes"
+    },
+    {
+      "id": "kharzun-comptoir-runique",
+      "nom": "Kharzun, Comptoir Runique",
+      "type": "forteresse",
+      "region": "clans-runiques",
+      "carte": {"x": 33.7, "y": 38.6, "echelle": "region"},
+      "population": 68000,
+      "art_dominant": "runique",
+      "accroche": "Porte blindée des clans, entre mine profonde et forum de clans.",
+      "description": "La forteresse est en gradins autour d'une grande forge à ciel couvert. Les marteaux répondent aux voix des hérauts qui récitent les lignées de mots. On y vend des objets monomots, des pièces de golems et des traités de transmission familiale. Le conseil de forum, composé des chefs d'atelier, arbitre toute décision de guerre et de commerce.",
+      "plan": "plans/kharzun-comptoir-runique.svg",
+      "vue": "vues/kharzun-comptoir-runique.webp",
+      "particularites": ["forum des enclumes", "forge des phrases", "grange aux golems"],
+      "lieux_remarquables": [
+        {"nom": "Porte de Fer-Long", "type": "porte"},
+        {"nom": "Rampe des Taupes", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": -1705, "titre": "Serment des Maîtres de Deux Mots"}],
+      "source_codex": "00-foundations.md — Art IV, Clans montagnards"
+    },
+    {
+      "id": "ourda-campement-dhiver",
+      "nom": "Ourda, Campement d'hiver",
+      "type": "ville",
+      "region": "steppes-du-sang",
+      "carte": {"x": 26.4, "y": 57.2, "echelle": "region"},
+      "population": 42000,
+      "art_dominant": "sang",
+      "accroche": "Ville de tentes fixes où les shamans scellent les alliances de saison.",
+      "description": "Les cercles de tentes forment des anneaux concentriques qui se déplacent à peine d'une année sur l'autre. Les tambours couvrent les hurlements des bêtes de guerre et les cris des marchés de peaux. On y vend des plantes de transe, des peintures rituelles et des harnais pour chèvres de charge. Le Haut-Shaman d'hiver tranche les litiges entre tribus jusqu'au dégel.",
+      "plan": "plans/ourda-campement-dhiver.svg",
+      "vue": "vues/ourda-campement-dhiver.webp",
+      "particularites": ["cirque des peintures", "enclos des centaures", "fosse aux serments"],
+      "lieux_remarquables": [
+        {"nom": "Brasier des Huit Tambours", "type": "place"},
+        {"nom": "Anneau des Captifs", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": -275, "titre": "Pacte des steppes gelées"}],
+      "source_codex": "00-foundations.md — Art V, Tribus nomades"
+    },
+    {
+      "id": "aerodrome-des-condors-de-sirr",
+      "nom": "Aérodrome des Condors de Sirr",
+      "type": "forteresse",
+      "region": "califats-astrologues",
+      "carte": {"x": 84.3, "y": 73.5, "echelle": "region"},
+      "population": 11000,
+      "art_dominant": "sans-art",
+      "accroche": "Plate-forme secrète des chevaucheurs, suspendue au-dessus des dunes.",
+      "description": "Des pontons de pierre blanche s'avancent sur des falaises balayées par des vents brûlants. On entend les sifflets de rappel, le battement colossal des ailes et le claquement des bâches de grain. On y vend des viandes séchées, des cartes de thermiques et des sangles de vol tissées à la main. Un cercle de doyens cavaliers gouverne sans bannière, par consensus rituel.",
+      "plan": "plans/aerodrome-des-condors-de-sirr.svg",
+      "vue": "vues/aerodrome-des-condors-de-sirr.webp",
+      "particularites": ["rampe des vents", "grange des harnais", "nid du guet-sud"],
+      "lieux_remarquables": [
+        {"nom": "Promontoire des Trois Plumes", "type": "place"},
+        {"nom": "Couloir des Oiseleurs", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": -130, "titre": "Accord de ravitaillement avec le calif"}],
+      "source_codex": "00-foundations.md — Chevaucheurs de condors"
+    },
+    {
+      "id": "bastion-de-la-clarte",
+      "nom": "Bastion de la Clarté",
+      "type": "forteresse",
+      "region": "empire-lumineux",
+      "carte": {"x": 61.0, "y": 33.2, "echelle": "region"},
+      "population": 37000,
+      "art_dominant": "lumineux",
+      "accroche": "Citadelle frontalière où les anges ne parlent qu'en verdicts.",
+      "description": "Des courtines épaisses protègent les relais de prière et les dortoirs de chevalerie. Les tours sonnent à l'aube, puis le silence militaire remplace les chants. On y vend des onguents de campagne, des plaques votives et des lanternes de veille bénies. Le commandement revient à une triade de chapelains militaires adoubés par le conclave.",
+      "plan": "plans/bastion-de-la-clarte.svg",
+      "vue": "vues/bastion-de-la-clarte.webp",
+      "particularites": ["tour des serments", "caserne des anges", "chapelle de frontière"],
+      "lieux_remarquables": [
+        {"nom": "Porte du Puits-Blanc", "type": "porte"},
+        {"nom": "Cour des Étendards", "type": "place"}
+      ],
+      "evenements_lies": [{"annee": -480, "titre": "Décret des gardes frontaliers"}],
+      "source_codex": "00-foundations.md — Art I, Tension impériale"
+    },
+    {
+      "id": "scriptorium-du-voile",
+      "nom": "Scriptorium du Voile",
+      "type": "forteresse",
+      "region": "terres-eloquence",
+      "carte": {"x": 52.8, "y": 71.4, "echelle": "region"},
+      "population": 9000,
+      "art_dominant": "eloquence",
+      "accroche": "Refuge clandestin où l'on cache les derniers fragments de l'Art perdu.",
+      "description": "Le scriptorium est enterré sous des terrasses de craie et des jardins muets. Les pas y sont feutrés, les voix mesurées et les portes doublées de tissu pour étouffer l'écho. On y vend des copies cryptées, des encres de nuit et des grammaires interdites. Un collège de scribes anonymes se relaie pour gouverner et effacer ses traces.",
+      "plan": "plans/scriptorium-du-voile.svg",
+      "vue": "vues/scriptorium-du-voile.webp",
+      "particularites": ["salle des palimpsestes", "crypte des chants", "atelier des codes"],
+      "lieux_remarquables": [
+        {"nom": "Cour des Plumes Brisées", "type": "place"},
+        {"nom": "Galerie du Silence", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": -42, "titre": "Disparition du dernier chœur public"}],
+      "source_codex": "00-foundations.md — Art VIII, disparition"
+    },
+    {
+      "id": "morz-khar",
+      "nom": "Morz-Khar",
+      "type": "ville",
+      "region": "clans-runiques",
+      "carte": {"x": 29.1, "y": 29.4, "echelle": "region"},
+      "population": 51000,
+      "art_dominant": "runique",
+      "accroche": "Cité minière suspendue au-dessus de galeries habitées par les taupes géantes.",
+      "description": "Les maisons sont bâties sur pilotis de fer au-dessus de puits fumants et d'ascenseurs à chaîne. On entend sans cesse les appels des contremaîtres et les souffles des bêtes de somme souterraines. On y vend minerais triés, goujons runés et golems de portage. La ville dépend d'un pacte entre trois clans dont les voix pèsent selon l'âge des lignées.",
+      "plan": "plans/morz-khar.svg",
+      "vue": "vues/morz-khar.webp",
+      "particularites": ["descente de Khaal", "halle des foreuses", "pont des convoyeurs"],
+      "lieux_remarquables": [
+        {"nom": "Plateau des Contremaîtres", "type": "place"},
+        {"nom": "Cité-Basse des Mineurs", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": -1120, "titre": "Ouverture des galeries profondes"}],
+      "source_codex": "00-foundations.md — Créatures des mines"
+    },
+    {
+      "id": "vigie-du-vent-noir",
+      "nom": "Vigie du Vent Noir",
+      "type": "forteresse",
+      "region": "vent-noir",
+      "carte": {"x": 18.5, "y": 44.9, "echelle": "region"},
+      "population": 14000,
+      "art_dominant": "mixte",
+      "accroche": "Verrou côtier qui surveille les tempêtes tisserrandes venues de l'ouest.",
+      "description": "La forteresse est mince et haute, tendue comme une flèche entre falaise et brume. Les guetteurs y vivent à la lueur de fanaux noirs et de miroirs de signal. On y vend des cartes de rafales, des huiles anti-sel et des harpons de ligne. Le commandement alterne entre capitaines marchands et officiers mercenaires selon la saison.",
+      "plan": "plans/vigie-du-vent-noir.svg",
+      "vue": "vues/vigie-du-vent-noir.webp",
+      "particularites": ["tour d'ombre", "arsenal des fanaux", "quai des tempêtes"],
+      "lieux_remarquables": [
+        {"nom": "Escalier des Brumes", "type": "place"},
+        {"nom": "Barre des Vigiles", "type": "quartier"}
+      ],
+      "evenements_lies": [{"annee": 112, "titre": "Serment des routes d'ouest"}],
+      "source_codex": "00-foundations.md — Guerres tisserrandes"
+    },
+    {
+      "id": "chaine-des-cols-du-milieu",
+      "nom": "Chaîne des Cols du Milieu",
+      "type": "zone",
+      "region": "hautes-verges",
+      "carte": {"x": 45.2, "y": 35.4, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "mixte",
+      "accroche": "Passages suspendus où chaque caravane paie au vent et à la pierre.",
+      "description": "Ce couloir d'altitude relie les plaines aux hauts plateaux par une suite de corniches taillées. Les cloches de gorge préviennent des avalanches et des embuscades. On y échange surtout du sel, des cartes de passage et des serments de protection mutuelle. Aucun pouvoir unique ne tient les cols plus d'une saison.",
+      "particularites": ["cols à péage", "ponts en chaîne", "oratoires de route"],
+      "lieux_remarquables": [
+        {"nom": "Col des Deux Souffles", "type": "col"},
+        {"nom": "Corniche de la Cendre", "type": "chemin"}
+      ],
+      "evenements_lies": [{"annee": -1492, "titre": "Ouverture des marches d'altitude"}],
+      "source_codex": "00-foundations.md — Géographie des routes"
+    },
+    {
+      "id": "filons-sacres-du-desert",
+      "nom": "Filons Sacrés du Désert",
+      "type": "zone",
+      "region": "califats-astrologues",
+      "carte": {"x": 79.6, "y": 66.0, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "astrologie",
+      "accroche": "Lignes de cristaux où les condors voient ce que les cartes ignorent.",
+      "description": "Les filons apparaissent à l'aube comme des éclats bleus sous la peau des dunes. Les équipes d'extraction se déplacent vite pour éviter raies et bancs de poissons sableux. Le commerce porte sur des blocs bruts, des poudres de taille et des droits d'exploitation. Les califats surveillent ces lignes comme des frontières vivantes.",
+      "particularites": ["affleurements cristallins", "camps d'extraction", "balises de chaleur"],
+      "lieux_remarquables": [
+        {"nom": "Filon de Nahr", "type": "filon"},
+        {"nom": "Dune des Éclats Creux", "type": "dune"}
+      ],
+      "evenements_lies": [{"annee": -730, "titre": "Codex des concessions astrales"}],
+      "source_codex": "00-foundations.md — Art VI, cristaux de géants"
+    },
+    {
+      "id": "foret-des-cimes-lianes",
+      "nom": "Forêt des Cimes-Lianes",
+      "type": "zone",
+      "region": "cimes-lianes",
+      "carte": {"x": 39.0, "y": 63.8, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "naturel",
+      "accroche": "Réserve des ancêtres fusionnés, drapée de ponts végétaux.",
+      "description": "Les arbres y montent en plateaux vivants et se relient par des passerelles de racines. Le vent transporte des chants de mycologues et les appels des animalistes perchés. On y troque des baumes, des semences rares et des conseils de piste. Les anciens de la canopée refusent toute coupe sans échange rituel.",
+      "particularites": ["sanctuaires mycologiques", "villages de canopée", "sources de résine"],
+      "lieux_remarquables": [
+        {"nom": "Tronc-Forum d'Aylen", "type": "clairière"},
+        {"nom": "Pont des Lianes Mères", "type": "pont"}
+      ],
+      "evenements_lies": [{"annee": -2200, "titre": "Serment des réserves vivantes"}],
+      "source_codex": "00-foundations.md — Art III, ancêtres fusionnés"
+    },
+    {
+      "id": "galeries-de-morz",
+      "nom": "Galeries de Morz",
+      "type": "zone",
+      "region": "clans-runiques",
+      "carte": {"x": 30.8, "y": 26.7, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "runique",
+      "accroche": "Labyrinthe minier où les mots-runes se transmettent sous terre.",
+      "description": "Ces galeries plongent sous plusieurs montagnes et relient des ateliers séparés de semaines de marche. Les trains de golems y montent les minerais par paliers hydrauliques. On y vend surtout des pièces de structure, des pigments de gravure et des cartes d'éboulement. Chaque galerie est placée sous la garde d'un clan-mot.",
+      "particularites": ["puits scellés", "rails de golems", "archives de paroi"],
+      "lieux_remarquables": [
+        {"nom": "Faille de Korr", "type": "galerie"},
+        {"nom": "Salle des Échos de Fer", "type": "salle"}
+      ],
+      "evenements_lies": [{"annee": -1840, "titre": "Traité des galeries partagées"}],
+      "source_codex": "00-foundations.md — Art IV, vie des clans"
+    },
+    {
+      "id": "la-darse-dargent",
+      "nom": "La Darse d'Argent",
+      "type": "zone",
+      "region": "ports-francs",
+      "carte": {"x": 43.1, "y": 50.8, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "mixte",
+      "accroche": "Baie intérieure où l'on arme les expéditions les plus risquées.",
+      "description": "La rade est protégée par des digues en demi-lune et des balises de marée noire. Les équipages s'y recrutent à la journée et les contrats se signent au marteau. On y vend des cartes de courants, des ancres allégées et des viandes de raie de luxe. Les maisons franches y maintiennent une paix armée très pragmatique.",
+      "particularites": ["digues de lune", "halles d'armement", "entrepôts de sel fin"],
+      "lieux_remarquables": [
+        {"nom": "Banc des Tritons", "type": "banc"},
+        {"nom": "Môle des Courtiers", "type": "quai"}
+      ],
+      "evenements_lies": [{"annee": 0, "titre": "Pacte des ports neutres"}],
+      "source_codex": "00-foundations.md — Culture commerçante maritime"
+    },
+    {
+      "id": "pont-de-sel-de-taar",
+      "nom": "Le Pont de Sel de Taar",
+      "type": "zone",
+      "region": "taar",
+      "carte": {"x": 68.9, "y": 60.3, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "astrologie",
+      "accroche": "Dorsale minérale reliant les convois du désert aux ports de pierre.",
+      "description": "Le pont naturel surgit d'un ancien bassin évaporé et forme une chaussée blanche visible à des lieues. Les convois y roulent en files serrées pour éviter l'effondrement des bords. On y vend surtout de l'eau, des ombrages pliants et des attestations de passage. Une garde mixte de califats et de maisons marchandes en assure la discipline.",
+      "particularites": ["arches salines", "postes d'eau", "miradors de poussière"],
+      "lieux_remarquables": [
+        {"nom": "Arche de Taar", "type": "arche"},
+        {"nom": "Relais des Quatre Outres", "type": "relais"}
+      ],
+      "evenements_lies": [{"annee": -1600, "titre": "Fondation des relais salins"}],
+      "source_codex": "00-foundations.md — Désert astrologue"
+    },
+    {
+      "id": "terres-de-leloquence",
+      "nom": "Terres de l'Éloquence",
+      "type": "zone",
+      "region": "terres-eloquence",
+      "carte": {"x": 54.4, "y": 74.0, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "eloquence",
+      "accroche": "Plaine de ruines poétiques où chaque pierre semble citer une perte.",
+      "description": "Les vestiges alternent amphithéâtres effondrés, routes gravées et stèles muettes. La nuit, certains voyageurs jurent entendre des chœurs sans corps dans le vent. On y vend des relevés d'inscription, des fragments de tablette et des copies douteuses de chants anciens. Le territoire reste sans capitale, gardé par des cercles de scribes concurrents.",
+      "particularites": ["stèles fracturées", "théâtres effondrés", "nécropoles de copistes"],
+      "lieux_remarquables": [
+        {"nom": "Gradin de Selm", "type": "ruine"},
+        {"nom": "Allée des Vers Brisés", "type": "allée"}
+      ],
+      "evenements_lies": [{"annee": -2400, "titre": "Exode des derniers orateurs"}],
+      "source_codex": "00-foundations.md — Art VIII, art perdu"
+    },
+    {
+      "id": "diaspora-tisserrande",
+      "nom": "La Diaspora Tisserrande",
+      "type": "zone",
+      "region": "diaspora-tisserrande",
+      "carte": {"x": 50.3, "y": 43.6, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "tisserrand",
+      "accroche": "Réseau invisible de refuges, de relais et de maisons d'oubli.",
+      "description": "La diaspora n'a pas de frontières nettes mais des routes sûres, codées par rumeur. Les auberges complices y changent d'enseigne à chaque purge politique. On y vend des identités, des passages et des secrets volés au clergé comme aux clans. Les maîtres de nœud commandent par dette et par peur, jamais à visage découvert.",
+      "particularites": ["maisons de nœud", "routes dormantes", "relais sans enseigne"],
+      "lieux_remarquables": [
+        {"nom": "Nœud d'Arkhel", "type": "relais"},
+        {"nom": "Passage des Mains Vides", "type": "route"}
+      ],
+      "evenements_lies": [{"annee": -980, "titre": "Dispersion après les premières guerres tisserrandes"}],
+      "source_codex": "00-foundations.md — Guerres tisserrandes, diaspora"
+    },
+    {
+      "id": "les-hautes-verges",
+      "nom": "Les Hautes Verges",
+      "type": "zone",
+      "region": "hautes-verges",
+      "carte": {"x": 48.6, "y": 28.2, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "mixte",
+      "accroche": "Plateaux coupés de ravines où se croisent éclaireurs, pèlerins et contrebandiers.",
+      "description": "Les herbes hautes cachent des sentes d'altitude et des villages de pierre sèche. Les vents y portent loin les cors d'alerte et les appels de troupeau. On y vend laine, métal léger et cartes de gué saisonnier. Les communautés locales tiennent par assemblées de vallée et alliances temporaires.",
+      "particularites": ["rampes de guet", "vallées sèches", "bornes de transhumance"],
+      "lieux_remarquables": [
+        {"nom": "Ravin de l'Orage Clair", "type": "ravin"},
+        {"nom": "Verge des Veilleurs", "type": "plateau"}
+      ],
+      "evenements_lies": [{"annee": 248, "titre": "Union des vallées de garde"}],
+      "source_codex": "00-foundations.md — Routes, fronts et migrations"
+    },
+    {
+      "id": "le-vent-noir",
+      "nom": "Le Vent Noir",
+      "type": "zone",
+      "region": "vent-noir",
+      "carte": {"x": 15.2, "y": 46.1, "echelle": "continent"},
+      "population": 0,
+      "art_dominant": "tisserrand",
+      "accroche": "Couloir de tempêtes où disparaissent navires, serments et preuves.",
+      "description": "Le Vent Noir est un front marin quasi permanent, chargé de sable froid et de cendres salées. Les capitaines n'y entrent qu'en convoi et sans lanterne vive. On y échange des assurances de perte, des signaux codés et des récits d'épave. Les survivants parlent d'ombres tractant les coques dans la nuit, sans jamais s'accorder sur leur forme.",
+      "particularites": ["front de cendre", "vortex de marée", "routes d'évitement"],
+      "lieux_remarquables": [
+        {"nom": "Bouche de Cendre", "type": "passe"},
+        {"nom": "Couloir des Éteints", "type": "route"}
+      ],
+      "evenements_lies": [{"annee": -1250, "titre": "Perte de la flotte des Six Maisons"}],
+      "source_codex": "00-foundations.md — Trame tisserrande et fronts marins"
+    }
+  ]
+}

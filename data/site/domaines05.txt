@@ -1,0 +1,71 @@
+Prêtre lumineux|Le refuge des Trois Lits
+La dernière charrette transporte des draps. Deux fiévreux attendent dehors. Qui décide de ce qu’on laisse au bord de la route ?
+À la Veillée, répartis trois jetons entre personnes et lieux. Une bénédiction préparée dépense un jeton ; un secours imprévu coûte 2 RE personnelles. À chaque passe, tu as ton action et un ordre collectif. Donne une priorité et une limite. Pendant la méditation, le dernier ordre persiste ; conviens d’un signal de rappel.
+Tu ordonnes « Extrayez les malades, ne franchissez pas le pont ». La suite quitte le seuil, qui reste sans défense. Tu dépenses le jeton du refuge pour stabiliser un blessé avec le linge béni. Pour nourrir le convoi imprévu, coche une des trois cases de dotation de mission, pas un second jeton.
+Le MJ joue le templier. Il peut refuser une réquisition qui viole le mandat et s’interposer. Si passer outre un avertissement cause un tort évitable, perds un degré de prestige et une case à la mission suivante, minimum une. Réparer le tort rétablit le prestige. Dépenser toute la dotation à bon escient ne coûte rien de plus.
+La lingère tient le refuge. Renouvelle son stock de linge pour qu’elle prépare une couche à ton retour : avantage au prochain soin sur place. Elle exige que le premier lit reste ouvert aux étrangers.
+Une ancienne patiente devenue intendante sait à qui adresser une demande. Elle peut rouvrir le refuge avec la lingère, mais ne commande ni le templier ni la part du puits.
+%
+Sorcier|La chambre des essais
+La vanne pèse plus que le bac. La cheville qui la retient tient dans la main.
+Décris le résultat, le procédé et ce que tu épargnes. Le MJ annonce la dépense avant ton engagement. Tu peux renoncer. Paie même en cas d’échec. Note sur le parchemin le procédé réussi, sa cible et sa limite. À la halte, consacre une activité à l’éprouver de nouveau : à résultat identique, réduis son coût de 1 RE, une seule fois, minimum 1.
+Pour passer, tu peux soutenir la vanne une passe pour 4 RE ou pousser brièvement la cheville pour 2. La seconde méthode laisse retomber la vanne dès que le contrepoids revient. Une fois perfectionnée, elle coûte 1 RE sur ce modèle de verrou. Une serrure différente exige un nouvel essai.
+Avec 1 RE restante, soutenir la vanne te prend cette réserve puis 3 PV. Le Sorcier reste conscient à zéro RE tant qu’il lui reste des PV. Copier une formule ne confère pas l’économie de son auteur.
+Une mécanicienne conserve les montages. Rapporte une pièce intacte pour obtenir un essai à l’abri du danger sur son mécanisme. Elle veut en échange le relevé de tes échecs, pas seulement ta belle copie.
+Un apprenti peut consulter les marges et repérer un geste inutile. Même initié à la sorcellerie, il doit éprouver sa propre version pour en réduire le coût.
+%
+Naturel|La berge des saules
+Les racines tiennent la rive. Les branches peuvent porter le brancard. Les jeunes pousses, elles, ont besoin du soleil que le brancard leur prendra.
+Le MJ donne le besoin local sans jet. Formule une demande. Si les deux intérêts concordent, le milieu aide directement. Pour un compromis, annonce ce que tu offres et teste Volonté avec le geste adapté contre 12 sous pression. En cas d’échec, le milieu attend la réparation. Un refus net ne se force pas.
+Une Botaniste propose de dégager les semis avant la nuit. Avec 7 au dé, 3 en Volonté et 2 pour sa branche, elle atteint 12. Les rameaux portent le brancard une traversée. Tant qu’ils le soutiennent, personne ne les emprunte comme passerelle.
+Dans une galerie de pierre nue, une poignée de terre ne reconnecte pas la forêt. Le Mycologue peut montrer où le réseau s’arrête. L’Animaliste a besoin d’une bête présente. Il reste à protéger la retraite à l’arc.
+Les riverains surveillent les rejets. Dégage la lumière promise : ils t’indiquent ensuite un passage sec praticable par le groupe pour cette visite. Si l’ombre revient, il faut rouvrir la clairière.
+Le nouveau venu reconnaît les coupes d’entretien. Il peut honorer la promesse sans être Naturel. Le prochain accord avec les saules reste à négocier sur place.
+%
+Maître runique|L’atelier de la dernière charge
+Un père rapporte une boucle de harnais. Il veut qu’elle tienne encore une fois, le temps de remonter le dernier mineur.
+Un acte vécu ouvre un mot à l’apprentissage. Dépense les XP du palier pour l’apprendre ou l’approfondir, un mot au plus par palier. Note le souvenir, la vocation et le porteur. Pour cet essai, à la halte, un tracé reçoit 1 RE du graveur pour une charge. Le souvenir peut tenir en une phrase.
+Après le sauvetage, tu apprends Tenir. Tu graves la boucle pour retenir une personne suspendue. Son porteur dépense la charge lorsqu’une sangle cède : elle tient une passe de plus. Il faut alors hisser le mineur ou fixer une seconde ligne.
+Marque une maturation si la dernière charge a servi la vocation. À la deuxième marque, élargis l’usage à un second type de harnais, sans charge gratuite. Si l’ouvrage reste plein tout un arc, vide-le sans marque. Le talent de conteur du joueur ne modifie rien.
+La sellière garde les empreintes des pièces. Répare un harnais de secours pour obtenir une copie du tracé d’origine et identifier sans jet une altération de cette boucle.
+Le mineur peut léguer la boucle et son histoire. Son successeur peut en dépenser la charge restante, pas la refaire ni graver le mot sans formation.
+%
+Shaman|La réserve des chasseurs
+Le camp veut échanger la peau contre du grain. Tu sais aussi quelle piste vous pourriez suivre avec l’odorat de la bête.
+À la halte, nomme un trophée ou une cueillette, le trait recherché et le bénéficiaire. Transforme la ressource en une dose : raye le trophée du sac. Consomme la dose pour emprunter ce sens durant une scène. Un grand rite se prépare séparément : note sur le corps le changement durable et sa contrepartie.
+Tu choisis le flair. Le MJ autorise un jet de Pistage dans le noir sur une odeur précise. La piste disparaît sous la pluie : le flair ne crée pas de trace. Si tu sacrifies ce sens pour relancer une Perception contre une embuscade avec L’oreille du chasseur, il cesse aussitôt.
+Un ou deux grands rites sont usuels. Pour essayer le berserker extrême, réduis de 2 tout effet magique chiffré reçu, minimum zéro. Une brûlure de 5 passe à 3 ; un soin de 3 ne rend que 1 PV et un renfort de +2 s’annule. Pas de réduction sur une lame ordinaire.
+La chasseuse surveille le séchoir. Partage le gibier : elle conserve une préparation jusqu’à la prochaine visite, au lieu de la laisser perdre. Elle ne fournit aucun trophée gratuit.
+La recette et la dose conservée peuvent changer de mains. Le rite demeure dans le corps de celui qui l’a subi ; son élève ne reçoit ni sa résistance ni ses mutations.
+%
+Astrologue|La table des marées
+Un reflet court sur la pile du pont. Au troisième retour, la barque sera sous la chaîne. Encore faut-il que le treuil garde son rythme.
+Mesure un phénomène, explique le calcul, inscris une condition, une cible et un jet précis. Lance maintenant le dé de cette action ou de cet effet. Une seule prévision en attente. Si la condition survient, remplace le dé annoncé, même mauvais. Garde les bonus ordinaires. Ni relance, ni transfert, ni cumul avec une autre prévision.
+« Si le treuil garde sa cadence, je prépare le jet de Batellerie de Mira au troisième retour. » Le d20 donne 8. Avec 4 en Dextérité et 1 pour accoster, Mira obtient 13 contre 12. Si le treuil cale, efface le 8. Mira lance normalement. Une intention secrète ne se calcule pas.
+Le cristal, lui, garde de l’énergie. Avec 6 RE, tu en verses 2 dans une pierre vide de capacité 2. Il te reste 4 RE et la pierre en contient 2. Restituer ces 2 RE à un relais vide la pierre. Aucun dé ne voyage avec la charge.
+Le gardien entretient les graduations. Rapporte les mesures d’une marée complète : il te remet le dernier relevé fiable. Tu peux comparer immédiatement deux hauteurs passées ; le vent présent exige une nouvelle mesure.
+Une charpentière peut corriger une lecture grâce à la graduation héritée. Pour préparer un dé, elle doit apprendre la méthode. Elle n’hérite jamais d’une prévision en cours.
+%
+Chevaucheur de condor|Le perchoir du revers
+Depuis la corniche, tu vois la besace et le blessé. Derrière eux, le vent rabat les ailes contre la paroi.
+Trace l’entrée, le passage et la sortie avant le départ. Trois élans par sortie d’expédition, pas par piqué. Le voyage ordinaire n’en coûte aucun. Une manœuvre exceptionnelle coûte un élan, sauf indication contraire. En cas de risque, teste Agilité et le geste. Même sur échec, poursuis ta sortie.
+Tu entres par le ravin, longes la corniche et vises la crête. Voltigeur, tu dépenses un élan pour abandonner la besace et prendre le blessé au passage. Il reste deux élans. Si la crête est fermée, il faut changer l’itinéraire avant de partir ou disposer du geste de Maître pour le modifier en vol.
+Dans une tour, remplace l’approche par une montée au grappin, le passage par la fenêtre et la sortie par le rappel. La corde doit atteindre le sol. Ni le vol stationnaire ni un nouvel élan ne résolvent une corde trop courte.
+Une cordiste inspecte les ancrages. Apporte une ligne neuve : elle équipe une sortie de secours sur la paroi de ton choix dans le secteur. Une fois coupée, la ligne est perdue.
+Le successeur reconnaît la marque d’un perchoir et peut gagner la sortie à pied. Il lui faudra établir sa propre relation avec un condor pour s’en servir en vol.
+%
+Chevaucheur de triton|Le ponton des noyés
+Le matelot ne tient plus la corde. Si tu lui cèdes ta place, qui te ramènera ?
+Le triton prend librement forme d’hippocampe dans l’eau, de cheval à queue de poisson sur terre ou de petit axolotl dans la gourde. La transformation ne déplace personne. Vous partagez une action par passe. Choisis entre combattre à la hampe, ordonner une manœuvre et porter secours.
+À la halte, laisse le triton imprégner deux doses d’eau au maximum. Tant qu’il en reste, réduis de 1 la première perte de RE due à une agression par scène. Boire une dose rend 1 RE sans dépasser le maximum. Un simple contact ne rend rien.
+Tu dépenses une dose en réaction pour réduire de 2 les dégâts d’un projectile avec L’écume au visage. Il en reste une. Si tu la fais boire au rescapé conscient, il récupère 1 RE mais tu perds la protection. Le hisser à ta place demandera encore une action.
+La batelière entretient une ligne flottante. Répare un flotteur : elle la tend pour une traversée. Quand tu cèdes ta place, tu peux rentrer le long de cette ligne si elle tient toujours.
+Une secouriste reconnaît le signal de relève et peut entretenir le ponton. Les ordres appris avec une autre monture ne s’imposent pas à ce triton.
+%
+Sans-Art|Le bac de la corde de gauche
+Mira a raccourci la corde de gauche. Quand le courant tire, le bac se présente de biais et personne n’a besoin de sauter.
+Choisis un métier et ses disciplines. À la création, 24 XP libres permettent six initiations ordinaires à 4 XP. Les paliers et les branches s’achètent ensuite séparément par discipline. Un arc entier joué sans Art ni compagnon magique donne 4 XP de pratique commune, à noter à part des XP libres.
+Mira dépense ces 4 XP pour apprendre Serrurerie. Au prochain arc, elle peut investir dans une autre pratique ou économiser pour approfondir son métier. Elle ne peut pas les déduire des 8 XP libres d’une initiation à un Art. Si elle s’initie en chemin, elle garde ses gestes mais ne reçoit pas la prime de cet arc.
+La chronique suit chaque métier et chaque arme. Une Grand maître à l’épée peut transmettre la riposte à un médecin initié à cette arme. Quand un ennemi le manque, il utilise sa réaction une fois par scène pour frapper avec les dégâts ordinaires, sans le +3 de Maître.
+Le second garde le bac. Consacre une activité à refaire l’amarre : il réserve au groupe une traversée sans péage. Une crue peut encore imposer un jet de Batellerie.
+Le médecin peut reprendre le service du bac avec le second sans savoir le piloter. Il doit trouver une passeuse ou apprendre lui-même. La gratuité du trajet ne lui donne pas la compétence.

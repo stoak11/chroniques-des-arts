@@ -1,0 +1,203 @@
+{
+  "id": "vigie-du-vent-noir",
+  "titre": "VIGIE DU VENT NOIR",
+  "sous_titre": "Plan de Vigie du Vent Noir",
+  "figure": "Pl. 12",
+  "seed": 61022,
+  "echelle_denom": 13000,
+  "monde": {
+    "lon": 1.5725,
+    "lat": 44.49,
+    "systeme": "coordonnees-monde v1"
+  },
+  "rayon_m": 420,
+  "densite_ceintures": [
+    0.64,
+    0.47,
+    0.24
+  ],
+  "riviere": {
+    "azimut_deg": 242,
+    "largeur_m": 72,
+    "nom": "le Courant Noir"
+  },
+  "enceintes": [
+    {
+      "nom": "Noyau",
+      "r": 151,
+      "tours": 17,
+      "portes": [
+        18,
+        102,
+        192,
+        278
+      ],
+      "hachure_mm": 0.82
+    },
+    {
+      "nom": "Ville close",
+      "r": 289,
+      "tours": 23,
+      "portes": [
+        46,
+        134,
+        224,
+        314
+      ],
+      "hachure_mm": 1.08
+    },
+    {
+      "nom": "Faubourgs",
+      "r": 420,
+      "tours": 10,
+      "portes": [
+        8,
+        74,
+        152,
+        236,
+        310
+      ],
+      "hachure_mm": 1.42
+    }
+  ],
+  "toponymes": {
+    "quartiers": [
+      {
+        "nom": "Bastide des Forges",
+        "angle": 357,
+        "r": 199,
+        "importance": 10,
+        "anchor": {
+          "x": 198.73,
+          "y": -10.41,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Marches",
+        "angle": 93,
+        "r": 263,
+        "importance": 9,
+        "anchor": {
+          "x": -13.76,
+          "y": 262.64,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Faubourg des Veilleurs",
+        "angle": 171,
+        "r": 328,
+        "importance": 8,
+        "anchor": {
+          "x": -323.96,
+          "y": 51.31,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Barre des Vigiles",
+        "angle": 263,
+        "r": 393,
+        "importance": 7,
+        "anchor": {
+          "x": -47.89,
+          "y": -390.07,
+          "angle": 0
+        }
+      }
+    ],
+    "remarquables": [
+      {
+        "nom": "Place Haute",
+        "angle": 186,
+        "r": 202,
+        "importance": 9,
+        "anchor": {
+          "x": -200.89,
+          "y": -21.11,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Grand Portique",
+        "angle": 8,
+        "r": 209,
+        "importance": 8,
+        "anchor": {
+          "x": 206.97,
+          "y": 29.09,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Tour D'Ombre",
+        "angle": 190,
+        "r": 176,
+        "importance": 7,
+        "anchor": {
+          "x": -173.33,
+          "y": -30.56,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Temple Civil",
+        "angle": 12,
+        "r": 196,
+        "importance": 6,
+        "anchor": {
+          "x": 191.72,
+          "y": 40.75,
+          "angle": 0
+        }
+      }
+    ],
+    "portes": [
+      {
+        "nom": "Porte de l'Aube",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Étendards",
+        "importance": 5
+      },
+      {
+        "nom": "Porte de la Rivière",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Pont",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Forges",
+        "importance": 5
+      },
+      {
+        "nom": "Porte du Nord",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Couchant",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Pèlerins",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Halles",
+        "importance": 4
+      },
+      {
+        "nom": "Porte Neuve",
+        "importance": 6
+      }
+    ]
+  },
+  "geologie": {
+    "type": "littoral",
+    "accident": "marais"
+  }
+}

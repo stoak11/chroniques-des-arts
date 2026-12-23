@@ -1,0 +1,5 @@
+{
+  "chapitre": {"url": "chapitre-i.html", "titre": "Le prix de la terre", "numero": "Chapitre I", "statut": "Fiction proposée", "lieu": "Les Comptoirs · An 0"},
+  "atlas": {"url": "atlas-vivant.html", "titre": "Atlas vivant", "ancienne_url": "atlas/index.html"},
+  "frontispice": {"src": "assets/illus/peuple-commercants-maritimes.webp", "alt": "Sous une arche de roche, un voilier et un hippocampe dans les embruns."}
+}

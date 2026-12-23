@@ -1,0 +1,202 @@
+<!-- Art Emblems — Warhammer 1st Ed pen-and-ink style SVG -->
+<!-- Each emblem is a 80x80 SVG with gold strokes on transparent background -->
+
+<svg xmlns="http://www.w3.org/2000/svg" class="art-emblem-svg" style="display:none;">
+  <defs>
+    <filter id="ink">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5"/>
+    </filter>
+  </defs>
+</svg>
+
+<!-- Art Lumineux — Sun/Halo -->
+<symbol id="emblem-lumineux" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <circle cx="40" cy="40" r="12"/>
+    <circle cx="40" cy="40" r="22" stroke-width="0.8" opacity="0.5"/>
+    <g stroke-width="2">
+      <line x1="40" y1="8" x2="40" y2="18"/>
+      <line x1="40" y1="62" x2="40" y2="72"/>
+      <line x1="8" y1="40" x2="18" y2="40"/>
+      <line x1="62" y1="40" x2="72" y2="40"/>
+      <line x1="17" y1="17" x2="24" y2="24"/>
+      <line x1="56" y1="56" x2="63" y2="63"/>
+      <line x1="63" y1="17" x2="56" y2="24"/>
+      <line x1="24" y1="56" x2="17" y2="63"/>
+    </g>
+    <circle cx="40" cy="40" r="5" fill="currentColor" opacity="0.8"/>
+  </g>
+</symbol>
+
+<!-- Sorcellerie — Tower/Lightning -->
+<symbol id="emblem-sorcellerie" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M40 10 L40 70" stroke-width="2"/>
+    <path d="M30 20 L40 10 L50 20" stroke-width="2"/>
+    <path d="M25 70 L55 70" stroke-width="2"/>
+    <path d="M32 30 L40 25 L48 30"/>
+    <path d="M32 45 L40 40 L48 45"/>
+    <path d="M32 60 L40 55 L48 60"/>
+    <path d="M15 35 L25 30 L20 45 L30 40" stroke-width="1" opacity="0.6"/>
+    <path d="M55 50 L65 45 L60 60 L50 55" stroke-width="1" opacity="0.6"/>
+  </g>
+</symbol>
+
+<!-- Art Naturel — Tree with roots -->
+<symbol id="emblem-naturel" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M40 15 Q35 25 30 35 Q28 40 25 45" stroke-width="2"/>
+    <path d="M40 15 Q45 25 50 35 Q52 40 55 45" stroke-width="2"/>
+    <path d="M40 15 L40 50" stroke-width="2"/>
+    <path d="M40 50 Q35 55 30 62 Q28 65 28 72" stroke-width="1.5"/>
+    <path d="M40 50 Q45 55 50 62 Q52 65 52 72" stroke-width="1.5"/>
+    <path d="M40 50 L40 72" stroke-width="1.5"/>
+    <path d="M20 35 Q25 30 30 32" stroke-width="1" opacity="0.5"/>
+    <path d="M60 35 Q55 30 50 32" stroke-width="1" opacity="0.5"/>
+    <circle cx="40" cy="12" r="3" fill="currentColor" opacity="0.6"/>
+  </g>
+</symbol>
+
+<!-- Art Runique — Hammer + Rune -->
+<symbol id="emblem-runique" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M25 30 L55 30 L55 25 L25 25 Z" stroke-width="2"/>
+    <path d="M38 30 L42 30 L42 65 L38 65 Z" stroke-width="2"/>
+    <path d="M28 28 L28 20 L52 20 L52 28" stroke-width="1.5"/>
+    <path d="M35 40 L35 55 M40 38 L40 50 M45 40 L45 55" stroke-width="1" opacity="0.7"/>
+    <path d="M35 40 L45 40 M35 50 L45 50" stroke-width="0.8" opacity="0.5"/>
+  </g>
+</symbol>
+
+<!-- Art du Sang — Chalice -->
+<symbol id="emblem-sang" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M28 20 L52 20 L48 38 Q48 45 40 48 Q32 45 32 38 Z" stroke-width="2"/>
+    <path d="M40 48 L40 60" stroke-width="2"/>
+    <path d="M30 65 L50 65 L50 60 L30 60 Z" stroke-width="1.5"/>
+    <path d="M33 25 Q40 28 47 25" stroke-width="0.8" opacity="0.5"/>
+    <path d="M40 22 L40 28" stroke-width="1" opacity="0.6"/>
+    <circle cx="40" cy="30" r="2" fill="currentColor" opacity="0.4"/>
+  </g>
+</symbol>
+
+<!-- Astrologie — Crystal + Stars -->
+<symbol id="emblem-astrologie" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M40 15 L30 35 L35 55 L45 55 L50 35 Z" stroke-width="2"/>
+    <path d="M40 15 L35 55 M40 15 L50 35 M30 35 L50 35 M35 55 L45 55" stroke-width="0.8" opacity="0.5"/>
+    <path d="M15 20 L17 22 L15 24 M65 60 L67 62 L65 64" stroke-width="1"/>
+    <path d="M60 18 L63 22 L66 18" stroke-width="0.8"/>
+    <path d="M12 55 L16 57 L14 61" stroke-width="0.8"/>
+  </g>
+</symbol>
+
+<!-- Tisserrand — Web/Threads -->
+<symbol id="emblem-tisserrand" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+    <circle cx="40" cy="40" r="25" stroke-width="1.5"/>
+    <circle cx="40" cy="40" r="15" stroke-width="1" opacity="0.6"/>
+    <circle cx="40" cy="40" r="5" stroke-width="1" opacity="0.4"/>
+    <line x1="40" y1="15" x2="40" y2="65" stroke-width="0.8"/>
+    <line x1="15" y1="40" x2="65" y2="40" stroke-width="0.8"/>
+    <line x1="22" y1="22" x2="58" y2="58" stroke-width="0.6" opacity="0.6"/>
+    <line x1="58" y1="22" x2="22" y2="58" stroke-width="0.6" opacity="0.6"/>
+    <circle cx="40" cy="40" r="2" fill="currentColor"/>
+  </g>
+</symbol>
+
+<!-- Éloquence — Quill + Rays -->
+<symbol id="emblem-eloquence" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M25 60 L45 20 Q50 15 52 18 Q50 25 45 25 L30 55 Z" stroke-width="2"/>
+    <path d="M45 20 Q48 18 52 18" stroke-width="1"/>
+    <path d="M50 22 L60 12" stroke-width="1"/>
+    <g stroke-width="0.8" opacity="0.4">
+      <path d="M60 30 Q55 35 50 32"/>
+      <path d="M62 45 Q57 48 52 45"/>
+      <path d="M58 58 Q53 60 48 56"/>
+    </g>
+    <path d="M30 55 L35 60" stroke-width="1"/>
+  </g>
+</symbol>
+
+<!-- Bestiaire — Dragon head -->
+<symbol id="emblem-bestiaire" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M20 45 Q15 35 20 28 Q28 20 40 22 Q52 20 58 28 Q63 35 58 45" stroke-width="2"/>
+    <path d="M20 45 Q25 50 40 50 Q55 50 58 45" stroke-width="1.5"/>
+    <path d="M25 35 Q28 32 30 35" stroke-width="1"/>
+    <path d="M50 35 Q53 32 55 35" stroke-width="1"/>
+    <path d="M20 28 Q15 22 18 18" stroke-width="1"/>
+    <path d="M58 28 Q63 22 60 18" stroke-width="1"/>
+    <path d="M40 22 Q38 15 42 12 Q44 15 42 18" stroke-width="1" opacity="0.6"/>
+    <path d="M35 42 L38 45 L35 48" stroke-width="0.8"/>
+    <path d="M45 42 L42 45 L45 48" stroke-width="0.8"/>
+  </g>
+</symbol>
+
+<!-- Carte — Compass rose -->
+<symbol id="emblem-carte" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <circle cx="40" cy="40" r="28" stroke-width="1"/>
+    <path d="M40 12 L44 38 L40 40 L36 38 Z" fill="currentColor" opacity="0.3"/>
+    <path d="M40 68 L44 42 L40 40 L36 42 Z" fill="currentColor" opacity="0.2"/>
+    <path d="M12 40 L38 36 L40 40 L38 44 Z" fill="currentColor" opacity="0.2"/>
+    <path d="M68 40 L42 44 L40 40 L42 36 Z" fill="currentColor" opacity="0.2"/>
+    <circle cx="40" cy="40" r="3" fill="currentColor"/>
+  </g>
+</symbol>
+
+<!-- Chronologie — Hourglass -->
+<symbol id="emblem-chronologie" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M25 20 L55 20" stroke-width="2"/>
+    <path d="M25 60 L55 60" stroke-width="2"/>
+    <path d="M27 22 L53 22 Q45 35 40 40 Q35 35 27 22 Z" stroke-width="1.5"/>
+    <path d="M27 58 L53 58 Q45 45 40 40 Q35 45 27 58 Z" stroke-width="1.5"/>
+    <path d="M40 40 L40 42" stroke-width="0.5"/>
+    <circle cx="40" cy="50" r="1.5" fill="currentColor" opacity="0.5"/>
+  </g>
+</symbol>
+
+<!-- Trilogie — Open book -->
+<symbol id="emblem-trilogie" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M15 25 L40 22 L65 25 L65 55 L40 52 L15 55 Z" stroke-width="2"/>
+    <path d="M40 22 L40 52" stroke-width="1"/>
+    <path d="M20 32 L35 30 M20 38 L35 36 M20 44 L35 42" stroke-width="0.6" opacity="0.5"/>
+    <path d="M45 30 L60 32 M45 36 L60 38 M45 42 L60 44" stroke-width="0.6" opacity="0.5"/>
+  </g>
+</symbol>
+
+<!-- RPG — Dice -->
+<symbol id="emblem-rpg" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M40 12 L60 25 L60 55 L40 68 L20 55 L20 25 Z" stroke-width="2"/>
+    <path d="M40 12 L40 40 L60 25 M40 40 L20 25 M40 40 L40 68" stroke-width="1"/>
+    <circle cx="40" cy="40" r="2" fill="currentColor"/>
+  </g>
+</symbol>
+
+<!-- Cosmogonie — Star/Eye -->
+<symbol id="emblem-cosmogonie" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <ellipse cx="40" cy="40" rx="30" ry="15" stroke-width="1.5"/>
+    <circle cx="40" cy="40" r="10" stroke-width="1.5"/>
+    <circle cx="40" cy="40" r="4" fill="currentColor"/>
+    <path d="M10 40 Q40 55 70 40" stroke-width="0.8" opacity="0.4"/>
+    <path d="M10 40 Q40 25 70 40" stroke-width="0.8" opacity="0.4"/>
+  </g>
+</symbol>
+
+<!-- Guerres — Crossed swords -->
+<symbol id="emblem-guerres" viewBox="0 0 80 80">
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+    <path d="M20 65 L55 25 L60 20 L55 22 L50 28 Z" stroke-width="2"/>
+    <path d="M60 65 L25 25 L20 20 L25 22 L30 28 Z" stroke-width="2"/>
+    <path d="M15 65 L25 65" stroke-width="2"/>
+    <path d="M55 65 L65 65" stroke-width="2"/>
+    <path d="M35 50 L45 50" stroke-width="0.5" opacity="0.3"/>
+  </g>
+</symbol>

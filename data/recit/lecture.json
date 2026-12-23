@@ -1,0 +1,262 @@
+{
+ "titre": "Les Cendres de Silencium",
+ "chapitre": "Le prix de la terre",
+ "lieu": "Les Comptoirs",
+ "entree": "h104",
+ "ruine": "silencium",
+ "vivante": "Symphonie",
+ "chute": -5000,
+ "fondation": -4900,
+ "port": "ports",
+ "exil": "diaspora",
+ "eres": [
+  [
+   -6000,
+   "Les Tribus"
+  ],
+  [
+   -5000,
+   "Les longues Guerres de l’Éloquence"
+  ],
+  [
+   -4200,
+   "L’Âge antique et l’infiltration"
+  ],
+  [
+   -15,
+   "Les Premières Guerres Tisserrandes"
+  ],
+  [
+   0,
+   "L’Entre-Deux-Guerres"
+  ],
+  [
+   120,
+   "Les Secondes Guerres Tisserrandes"
+  ]
+ ],
+ "courts": [
+  "Tribus",
+  "Éloquence",
+  "Antiquité",
+  "Premières",
+  "Entre-deux",
+  "Secondes"
+ ],
+ "types": {
+  "c": "Conquête",
+  "o": "Pouvoir",
+  "local": "Vie locale",
+  "m": "Déplacements",
+  "r": "Fondations"
+ },
+ "cycles": {
+  "quai": [
+   "Le prix de la terre",
+   [
+    "h132",
+    "h133",
+    "h096",
+    "h101",
+    "h102",
+    "h104",
+    "h105",
+    "h103"
+   ]
+  ],
+  "guerre": [
+   "La guerre de quinze ans",
+   [
+    "h132",
+    "h133",
+    "h134",
+    "enclumes",
+    "h095",
+    "ecluse",
+    "etau",
+    "h096",
+    "h097",
+    "h098",
+    "reflux",
+    "h099",
+    "libres",
+    "h100",
+    "h101",
+    "h102"
+   ]
+  ],
+  "cendre": [
+   "La ville perdue",
+   [
+    "h015",
+    "h012",
+    "h014",
+    "h016",
+    "h040",
+    "h043",
+    "h044"
+   ]
+  ],
+  "solde": [
+   "La solde d’un mort",
+   [
+    "h135",
+    "h136",
+    "h137",
+    "h138",
+    "h139",
+    "h140",
+    "h141",
+    "h142",
+    "h143",
+    "h144",
+    "h145"
+   ]
+  ],
+  "astres": [
+   "La fondation des Astrologues",
+   [
+    "astres",
+    "h035",
+    "h036",
+    "h037",
+    "h057"
+   ]
+  ],
+  "lisieres": [
+   "Les guerres des lisières",
+   [
+    "coupes",
+    "souches",
+    "feux",
+    "automne",
+    "chevauchee",
+    "h063",
+    "h064",
+    "h065",
+    "h080",
+    "h081",
+    "h082",
+    "h083",
+    "h084",
+    "h085"
+   ]
+  ],
+  "nouvelles": [
+   "Les nouvelles sur la carte",
+   [
+    "terre",
+    "releve",
+    "petits",
+    "places"
+   ]
+  ]
+ },
+ "alias": {
+  "Camp-du-Sang": "confederation-cavaliere",
+  "Oasis de Zahir": "desert"
+ },
+ "faune": {
+  "cols-du-milieu": "hauts-cols",
+  "plateau-des-airs": "condors",
+  "darse-argent": "ports"
+ },
+ "bestiary": [
+  "bestiaire-dragons",
+  "bestiaire-griffons",
+  "bestiaire-wyvernes",
+  "bestiaire-condors-geants",
+  "bestiaire-tritons",
+  "bestiaire-ratopieds",
+  "bestiaire-golems",
+  "bestiaire-zombies"
+ ],
+ "pages": {
+  "empire": "peuple-empire-lumineux",
+  "citadelle": "peuple-sorciers-citadelle",
+  "runiques": "peuple-clans-runiques",
+  "clans-runiques": "peuple-clans-runiques",
+  "forets": "peuple-naturels",
+  "desert": "peuple-cites-etats-astrologues",
+  "condors": "peuple-chevaucheurs-de-condors",
+  "cites-califat": "peuple-cites-etats-astrologues",
+  "ports": "peuple-commercants-maritimes",
+  "ordres-frontiere": "peuple-territoires-frontieres",
+  "plaines": "peuple-cites-libres",
+  "silencium": "peuple-eloquence",
+  "diaspora": "peuple-diaspora-tisserrande",
+  "ligue-fluviale": "continent-et-routes",
+  "confederation-cavaliere": "peuple-nomades-du-sang",
+  "federation-monastique": "continent-et-routes",
+  "royaume-riviere": "continent-et-routes",
+  "archipel-brulant": "continent-et-routes",
+  "thalmes-cendres": "continent-et-routes",
+  "pentes-vermeilles": "continent-et-routes",
+  "hauts-cols": "continent-et-routes",
+  "compagnies": "continent-et-routes"
+ },
+ "acteurs": [
+  "Lumineux",
+  "Sorciers",
+  "Clans du Nord",
+  "Clans libres",
+  "Naturels",
+  "Astrologues",
+  "Chevaucheurs",
+  "Cités astrologues",
+  "Comptoirs",
+  "Ordres des Marches",
+  "Cités libres",
+  "Éloquents",
+  "Tisserrands",
+  "Bateliers",
+  "Nomades",
+  "Maisons du parchemin",
+  "Royaume du Fleuve",
+  "Insulaires",
+  "Thalmes",
+  "Vignerons",
+  "Gens des cols",
+  "Compagnies"
+ ],
+ "couleurs": [
+  "c89d47",
+  "7468ab",
+  "6686a0",
+  "9cb6b5",
+  "498666",
+  "c77d46",
+  "b9a566",
+  "b15342",
+  "348b8d",
+  "8a6b41",
+  "7a9d62",
+  "77746c",
+  "9a394c",
+  "539aa2",
+  "b57658",
+  "c2a577",
+  "a67c8d",
+  "7b5142",
+  "c59260",
+  "98465b",
+  "888f57",
+  "6b8c8b"
+ ],
+ "lecture": {
+  "h132": "Les garnisons ont pour consigne de défendre les portes. Les hommes qui les gardent ont déjà donné leur parole à un autre.",
+  "h133": "De l’autre côté de la porte, on attend le bruit du premier choc. On entend les clefs de Maëlle.",
+  "h096": "Maëlle peut enfin nommer les maisons tombées. Plusieurs familles n’ont pas encore appris qu’elles ont changé de maître.",
+  "h101": "Les messagers de la coalition entrent par la route qu’avaient prise les compagnies. Cette fois, on ouvre pour voir qui est revenu.",
+  "h102": "Les vainqueurs font repartir le compte des années. Sur les registres des ports, les dettes de la veille restent dues.",
+  "h104": "À bord, on les comptait par bouches. À quai, il faut rendre à chacun son bagage. Tève cherche deux sacs de terre.",
+  "h105": "Les passeurs savent où chaque barque a accosté. Les gens qui cherchent un frère ne connaissent souvent que le nom du grand navire.",
+  "h103": "Les listes qui faisaient si peur aux parents sont devenues le meilleur moyen, pour les petits-enfants, de se retrouver."
+ },
+ "livres": {
+  "terre": "chapitre-i.html",
+  "releve": "la-releve.html",
+  "petits": "les-petits.html",
+  "places": "les-places-au-soleil.html"
+ }
+}

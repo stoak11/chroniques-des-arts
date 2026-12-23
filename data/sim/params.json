@@ -1,0 +1,394 @@
+{
+  "_doc": "Simulation v4: geopolitique vivante, evenements dedupliques, creature-driven history.",
+  "time": {
+    "_doc": "Pas annuel, export tous les 10 ans.",
+    "start_year": -5000,
+    "end_year": 120
+  },
+  "regions": [
+    {
+      "id": "empire",
+      "name": "Empire Lumineux",
+      "dominant_resource": "parchemin",
+      "dominant_art": "Lumineux",
+      "territory_share": 0.15,
+      "population": 370000.0,
+      "wealth": 2900000.0,
+      "stability": 0.74,
+      "influence": 0.82,
+      "carrying_capacity": 860000.0,
+      "militarism": 0.72,
+      "arcana": 0.58,
+      "mobility": 0.42,
+      "production": {
+        "parchemin": 1.0,
+        "bois": 0.46,
+        "betail": 0.38
+      }
+    },
+    {
+      "id": "citadelle",
+      "name": "Citadelle Sorciere",
+      "dominant_resource": "parchemin",
+      "dominant_art": "Sorcellerie",
+      "territory_share": 0.1,
+      "population": 82000.0,
+      "wealth": 1280000.0,
+      "stability": 0.66,
+      "influence": 0.56,
+      "carrying_capacity": 210000.0,
+      "militarism": 0.51,
+      "arcana": 0.88,
+      "mobility": 0.34,
+      "production": {
+        "parchemin": 0.84,
+        "potions": 0.52,
+        "bois": 0.22
+      }
+    },
+    {
+      "id": "runiques",
+      "name": "Mines Runiques du Nord",
+      "dominant_resource": "fer",
+      "dominant_art": "Runique",
+      "territory_share": 0.11,
+      "population": 180000.0,
+      "wealth": 2200000.0,
+      "stability": 0.7,
+      "influence": 0.65,
+      "carrying_capacity": 420000.0,
+      "militarism": 0.78,
+      "arcana": 0.74,
+      "mobility": 0.36,
+      "production": {
+        "fer": 1.0,
+        "bois": 0.24,
+        "parchemin": 0.18
+      }
+    },
+    {
+      "id": "clans-runiques",
+      "name": "Clans Runiques Independants",
+      "dominant_resource": "fer",
+      "dominant_art": "Runique",
+      "territory_share": 0.06,
+      "population": 92000.0,
+      "wealth": 1260000.0,
+      "stability": 0.62,
+      "influence": 0.59,
+      "carrying_capacity": 230000.0,
+      "militarism": 0.74,
+      "arcana": 0.62,
+      "mobility": 0.46,
+      "production": {
+        "fer": 0.86,
+        "bois": 0.22,
+        "parchemin": 0.13
+      }
+    },
+    {
+      "id": "forets",
+      "name": "Forets Naturelles du Nord-Est",
+      "dominant_resource": "bois",
+      "dominant_art": "Naturel",
+      "territory_share": 0.1,
+      "population": 165000.0,
+      "wealth": 1210000.0,
+      "stability": 0.77,
+      "influence": 0.68,
+      "carrying_capacity": 480000.0,
+      "militarism": 0.45,
+      "arcana": 0.76,
+      "mobility": 0.39,
+      "production": {
+        "bois": 1.0,
+        "potions": 0.48,
+        "betail": 0.26
+      }
+    },
+    {
+      "id": "desert",
+      "name": "Desert Astrologue",
+      "dominant_resource": "cristaux",
+      "dominant_art": "Astrologie",
+      "territory_share": 0.09,
+      "population": 140000.0,
+      "wealth": 2100000.0,
+      "stability": 0.64,
+      "influence": 0.7,
+      "carrying_capacity": 320000.0,
+      "militarism": 0.43,
+      "arcana": 0.92,
+      "mobility": 0.41,
+      "production": {
+        "cristaux": 1.0,
+        "sel": 0.71,
+        "parchemin": 0.24
+      }
+    },
+    {
+      "id": "condors",
+      "name": "Chevaucheurs de Condors",
+      "dominant_resource": "cristaux",
+      "dominant_art": "Diplomatie du ciel",
+      "territory_share": 0.03,
+      "population": 43000.0,
+      "wealth": 760000.0,
+      "stability": 0.81,
+      "influence": 0.63,
+      "carrying_capacity": 78000.0,
+      "militarism": 0.34,
+      "arcana": 0.06,
+      "mobility": 0.93,
+      "production": {
+        "cristaux": 0.52,
+        "sel": 0.22,
+        "parchemin": 0.08
+      }
+    },
+    {
+      "id": "cites-califat",
+      "name": "Cites-Etats Astrologues du Calif",
+      "dominant_resource": "cristaux",
+      "dominant_art": "Astrologie civique",
+      "territory_share": 0.08,
+      "population": 132000.0,
+      "wealth": 2350000.0,
+      "stability": 0.68,
+      "influence": 0.74,
+      "carrying_capacity": 290000.0,
+      "militarism": 0.49,
+      "arcana": 0.89,
+      "mobility": 0.45,
+      "production": {
+        "cristaux": 0.82,
+        "sel": 0.43,
+        "parchemin": 0.31
+      }
+    },
+    {
+      "id": "ports",
+      "name": "Ports de la Cote Commercante",
+      "dominant_resource": "sel",
+      "dominant_art": "Commerce maritime",
+      "territory_share": 0.08,
+      "population": 174000.0,
+      "wealth": 2680000.0,
+      "stability": 0.67,
+      "influence": 0.73,
+      "carrying_capacity": 420000.0,
+      "militarism": 0.4,
+      "arcana": 0.32,
+      "mobility": 0.67,
+      "production": {
+        "sel": 1.0,
+        "betail": 0.3,
+        "parchemin": 0.34
+      }
+    },
+    {
+      "id": "ordres-frontiere",
+      "name": "Ordres Lumineux Frontaliers",
+      "dominant_resource": "parchemin",
+      "dominant_art": "Lumineux",
+      "territory_share": 0.07,
+      "population": 102000.0,
+      "wealth": 980000.0,
+      "stability": 0.72,
+      "influence": 0.62,
+      "carrying_capacity": 220000.0,
+      "militarism": 0.77,
+      "arcana": 0.51,
+      "mobility": 0.49,
+      "production": {
+        "parchemin": 0.58,
+        "bois": 0.32,
+        "betail": 0.28
+      }
+    },
+    {
+      "id": "plaines",
+      "name": "Plaines des Cites Libres",
+      "dominant_resource": "betail",
+      "dominant_art": "Marches libres",
+      "territory_share": 0.08,
+      "population": 208000.0,
+      "wealth": 1540000.0,
+      "stability": 0.61,
+      "influence": 0.49,
+      "carrying_capacity": 520000.0,
+      "militarism": 0.5,
+      "arcana": 0.29,
+      "mobility": 0.53,
+      "production": {
+        "betail": 0.74,
+        "bois": 0.31,
+        "parchemin": 0.26
+      }
+    },
+    {
+      "id": "silencium",
+      "name": "Terres de l'Eloquence",
+      "dominant_resource": "parchemin",
+      "dominant_art": "Eloquence",
+      "territory_share": 0.04,
+      "population": 86000.0,
+      "wealth": 890000.0,
+      "stability": 0.57,
+      "influence": 0.73,
+      "carrying_capacity": 190000.0,
+      "militarism": 0.42,
+      "arcana": 0.85,
+      "mobility": 0.31,
+      "production": {
+        "parchemin": 0.72,
+        "bois": 0.2,
+        "potions": 0.19
+      }
+    },
+    {
+      "id": "diaspora",
+      "name": "Diaspora Tisserrande",
+      "dominant_resource": "potions",
+      "dominant_art": "Tisserrand",
+      "territory_share": 0.01,
+      "population": 62000.0,
+      "wealth": 760000.0,
+      "stability": 0.48,
+      "influence": 0.75,
+      "carrying_capacity": 130000.0,
+      "militarism": 0.37,
+      "arcana": 0.82,
+      "mobility": 0.72,
+      "production": {
+        "potions": 0.9,
+        "parchemin": 0.2,
+        "betail": 0.16
+      }
+    }
+  ],
+  "routes": [
+    {
+      "a": "empire",
+      "b": "runiques",
+      "risk": 0.11,
+      "capacity": 18500.0
+    },
+    {
+      "a": "empire",
+      "b": "plaines",
+      "risk": 0.1,
+      "capacity": 15400.0
+    },
+    {
+      "a": "empire",
+      "b": "citadelle",
+      "risk": 0.13,
+      "capacity": 11000.0
+    },
+    {
+      "a": "empire",
+      "b": "silencium",
+      "risk": 0.2,
+      "capacity": 7100.0
+    },
+    {
+      "a": "runiques",
+      "b": "clans-runiques",
+      "risk": 0.16,
+      "capacity": 9000.0
+    },
+    {
+      "a": "runiques",
+      "b": "forets",
+      "risk": 0.15,
+      "capacity": 9800.0
+    },
+    {
+      "a": "plaines",
+      "b": "ports",
+      "risk": 0.12,
+      "capacity": 17300.0
+    },
+    {
+      "a": "ports",
+      "b": "desert",
+      "risk": 0.17,
+      "capacity": 15800.0
+    },
+    {
+      "a": "desert",
+      "b": "cites-califat",
+      "risk": 0.13,
+      "capacity": 14900.0
+    },
+    {
+      "a": "desert",
+      "b": "condors",
+      "risk": 0.27,
+      "capacity": 3600.0
+    },
+    {
+      "a": "cites-califat",
+      "b": "condors",
+      "risk": 0.19,
+      "capacity": 4200.0
+    },
+    {
+      "a": "plaines",
+      "b": "ordres-frontiere",
+      "risk": 0.21,
+      "capacity": 7600.0
+    },
+    {
+      "a": "diaspora",
+      "b": "ports",
+      "risk": 0.3,
+      "capacity": 6900.0
+    },
+    {
+      "a": "diaspora",
+      "b": "empire",
+      "risk": 0.26,
+      "capacity": 8200.0
+    }
+  ],
+  "factions": {
+    "nomades-des-steppes": {
+      "name": "Nomades des steppes",
+      "mobile": true,
+      "mobility": 0.92,
+      "aggression_base": 0.58,
+      "raid_corridors": [
+        "plaines",
+        "empire",
+        "runiques",
+        "forets",
+        "cites-califat",
+        "ports",
+        "ordres-frontiere"
+      ],
+      "_doc": "Les raids transitent par la chaine de cols du milieu puis rayonnent vers les puissances voisines."
+    }
+  },
+  "scenario_modifiers": {
+    "canon": {
+      "growth_bias": 0.0,
+      "infiltration_bias": 1.0,
+      "corruption_drift": 0.0028,
+      "collapse_cap": 2
+    },
+    "sans-parricide": {
+      "growth_bias": 0.0012,
+      "infiltration_bias": 0.76,
+      "corruption_drift": 0.0017,
+      "collapse_cap": 1
+    },
+    "corruption": {
+      "growth_bias": -0.0004,
+      "infiltration_bias": 1.33,
+      "corruption_drift": 0.0041,
+      "collapse_cap": 3
+    }
+  }
+}

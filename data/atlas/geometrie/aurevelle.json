@@ -1,0 +1,35 @@
+{
+  "id": "aurevelle",
+  "titre": "AUREVELLE",
+  "sous_titre": "Plan de la ville close et de ses faubourgs",
+  "figure": "Pl. XII",
+  "seed": 1207,
+  "echelle_denom": 10000,
+  "monde": {"lon": 2.3488, "lat": 47.9029, "systeme": "coordonnees-monde v1"},
+  "rayon_m": 900,
+  "riviere": {"azimut_deg": 248, "largeur_m": 78, "nom": "l'Aure"},
+  "enceintes": [
+    {"nom": "Cité", "r": 330, "tours": 14, "portes": [18, 96, 174, 262], "hachure_mm": 0.85},
+    {"nom": "Ville close", "r": 620, "tours": 22, "portes": [40, 118, 200, 288], "hachure_mm": 1.1},
+    {"nom": "Faubourgs", "r": 900, "tours": 9, "portes": [8, 74, 152, 236, 310], "hachure_mm": 1.5}
+  ],
+  "quartiers": [
+    {"nom": "Le Château", "angle": 88, "r": 150},
+    {"nom": "La Cité marchande", "angle": 25, "r": 300},
+    {"nom": "Quartier des Tanneurs", "angle": 205, "r": 470},
+    {"nom": "Les Halles", "angle": 315, "r": 400},
+    {"nom": "Port de l'Aure", "angle": 258, "r": 690},
+    {"nom": "Faubourg Saint-Gilles", "angle": 46, "r": 830}
+  ],
+  "monuments": [
+    {"nom": "Grand Phare", "angle": 66, "r": 215},
+    {"nom": "Beffroi", "angle": 318, "r": 250},
+    {"nom": "Abbaye", "angle": 150, "r": 470}
+  ],
+  "portes_noms": [
+    "Porte du Nord", "Porte de l'Aure", "Porte Basse", "Porte Saint-Michel",
+    "Porte des Champs", "Porte du Pont", "Porte Neuve", "Porte de la Boucherie",
+    "Porte des Tanneurs", "Porte du Moulin", "Porte Saint-Roch", "Porte du Bourg",
+    "Porte de la Fontaine"
+  ]
+}

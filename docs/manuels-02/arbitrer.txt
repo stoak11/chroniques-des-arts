@@ -1,0 +1,16 @@
+Arbitrer sans bloquer|Écran du MJ · 0.6
+#Ce que tu annonces avant le jet
+« La corde arrive à la grille. À 12, tu la passes à travers. À 16, tu accroches directement l’anneau. Si tu rates, le courant emporte le bout libre. » Demande quel résultat le joueur vise. Fixe ce seuil et ce risque avant de jeter. Un 12 contre 16 ne change pas la cible annoncée.
+#Quand la solution te surprend
+Un personnage glisse sa ceinture dans la chaîne pour bloquer le tambour. Demande ce qu’il veut retenir et combien de temps. Si le cuir peut tenir une passe, accorde-la au prix de la ceinture. Si le geste exige de viser un maillon en mouvement, propose Dextérité 16. Un jet ne donne pas au cuir la résistance du fer.
+#Qui agit quand deux joueurs se coupent ?
+Une parade se décide avant le lancer. Résous d’abord une interruption, puis l’action si elle reste possible. Quand deux intentions se contredisent, demande aux joueurs de choisir un ordre ; sinon l’Agilité la plus haute commence. En cas d’égalité, alterne la priorité. Note qui a dépensé sa réaction.
+!L’indice est visible : le treuil tire sur la même ligne. Donne-le sans jet. La vraie question est de savoir qui va lâcher prise.
+%Le prix du secours|Écran du MJ · 0.6
+#À zéro, que reste-t-il à faire ?
+Un blessé à 0 PV ne joue plus d’action. Un voisin peut le stabiliser au contact avec Intellect 12 sous pression. Stabiliser ne rend aucun PV. Dans l’eau, le danger persiste : demande qui soutient la tête du blessé et comment il regagne la rive.
+#Faire payer un effet sans punir deux fois
+Éloi engage 4 RE pour soutenir une grille. Il lui en reste 2 : il dépense les 2 et perd 2 PV. Il reste conscient car il est Sorcier. Un autre personnage à 0 RE sombre dans le coma, même si ses PV sont intacts. N’invente pas de réveil automatique au changement de passe.
+#Le lendemain
+Reprends une promesse prononcée en jeu. Si le passeur a prêté sa dernière chaîne, qui paie le remplacement ? Si les voyageurs ont sauvé la caisse mais perdu le bac, comment les ouvriers toucheront-ils leur salaire ? Choisis une seule question et fais revenir un témoin.
+!Note la décision qui a engagé le groupe, les 2 XP de séance correspondants et le prochain rendez-vous. Distingue une séance d’un arc : la prime de pratique Sans-Art ne se règle qu’au terme d’un arc complet admissible.

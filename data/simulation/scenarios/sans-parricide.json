@@ -1,0 +1,90 @@
+{
+  "id": "sans-parricide",
+  "nom": "Sans parricide",
+  "description": "L'Eloquence survit, devient un huitieme art vivant avec ses ecoles et son poids politique.",
+  "seed": 1731,
+  "delta": {
+    "arts": {
+      "ajouter": [
+        {"id": "eloquence-vivante", "nom": "Art de l'Eloquence"}
+      ]
+    },
+    "regions": {
+      "silencium": {
+        "art": "eloquence-vivante",
+        "population_initiale": 290000,
+        "richesse_initiale": 1750000,
+        "capacite": 740000,
+        "stabilite": 0.79,
+        "ouverture": 0.87,
+        "militarisme": 0.58,
+        "dominance": 1.36
+      },
+      "empire": {
+        "population_initiale": 290000,
+        "capacite": 700000,
+        "stabilite": 0.67,
+        "dominance": 0.82
+      },
+      "plaines": {
+        "population_initiale": 245000,
+        "ouverture": 0.59
+      }
+    },
+    "factions": {
+      "ajouter": [
+        {
+          "id": "ecoles-eloquentes",
+          "nom": "Ecoles eloquentes confederees",
+          "mobile": false,
+          "territoire": "silencium",
+          "couloirs_de_raid": [],
+          "mobilite": 0.44,
+          "agressivite": 0.18,
+          "regions_visitees": ["silencium", "empire", "plaines", "ports"]
+        }
+      ]
+    },
+    "chronologie_base": {
+      "modifier": {
+        "parricide-eloquence": {
+          "type": "guerre",
+          "titre": "Guerre de Succession des Pupitres",
+          "cause": "La crise dynastique est tranchee par les colleges eloquents armes plutot que par une purge.",
+          "consequence": "Les ecoles restent ouvertes et imposent un partage de succession autour des scriptoria.",
+          "factions": ["ecoles-eloquentes"],
+          "creatures": [],
+          "amplitude": 58
+        }
+      },
+      "ajouter": [
+        {
+          "id": "bourse-copies",
+          "year": -3860,
+          "type": "marche",
+          "titre": "Bourse des Copies Certifiees",
+          "cause": "Les scriptoria standardisent les sceaux de parole et de preuve.",
+          "consequence": "Les litiges commerciaux chutent et les magistratures gagnent en poids.",
+          "region": "ports",
+          "regions": ["ports", "silencium", "empire"],
+          "factions": ["ecoles-eloquentes"],
+          "macro": true,
+          "amplitude": 37
+        },
+        {
+          "id": "pacte-interieur",
+          "year": -4025,
+          "type": "reforme",
+          "titre": "Pacte Interieur des Scriptoria",
+          "cause": "Les colleges imposent une fiscalite commune des archives et des peages d'ecriture.",
+          "consequence": "La richesse migre vers l'interieur et les capitales de plaine perdent leur arbitrage.",
+          "region": "silencium",
+          "regions": ["silencium", "empire", "plaines"],
+          "factions": ["ecoles-eloquentes"],
+          "macro": true,
+          "amplitude": 41
+        }
+      ]
+    }
+  }
+}

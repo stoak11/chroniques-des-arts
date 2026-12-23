@@ -1,0 +1,256 @@
+{
+  "id": "foret-des-cimes-lianes",
+  "titre": "FORÊT DES CIMES-LIANES",
+  "sous_titre": "Carte de Forêt des Cimes-Lianes",
+  "figure": "Pl. 96",
+  "seed": 63356,
+  "echelle_denom": 250000,
+  "monde": {
+    "lon": 3.315,
+    "lat": 46.38,
+    "systeme": "coordonnees-monde v1"
+  },
+  "etendue_m": [
+    27356,
+    33118
+  ],
+  "alt_max_m": 2780,
+  "relief": [
+    {
+      "type": "crest",
+      "x": 0.34,
+      "y": 0.62,
+      "h": 2502,
+      "sx": 0.1,
+      "sy": 0.3,
+      "rot": -28
+    },
+    {
+      "type": "crest",
+      "x": 0.62,
+      "y": 0.3,
+      "h": 2279,
+      "sx": 0.09,
+      "sy": 0.26,
+      "rot": 22
+    },
+    {
+      "type": "peak",
+      "x": 0.42,
+      "y": 0.44,
+      "h": 2780,
+      "sx": 0.06,
+      "sy": 0.06
+    },
+    {
+      "type": "peak",
+      "x": 0.2,
+      "y": 0.24,
+      "h": 1890,
+      "sx": 0.07,
+      "sy": 0.07
+    },
+    {
+      "type": "plain",
+      "x": 0.72,
+      "y": 0.82,
+      "h": 260,
+      "sx": 0.16,
+      "sy": 0.1
+    }
+  ],
+  "cols": [
+    {
+      "nom": "Col des Veilleurs",
+      "x": 0.754,
+      "y": 0.358,
+      "alt": 2286
+    },
+    {
+      "nom": "Col du Guet",
+      "x": 0.221,
+      "y": 0.324,
+      "alt": 2909
+    },
+    {
+      "nom": "Col de l'Aube",
+      "x": 0.797,
+      "y": 0.445,
+      "alt": 2928
+    }
+  ],
+  "cours_eau": [
+    {
+      "nom": "Rivière 1 de Forêt",
+      "source": [
+        0.298,
+        0.284
+      ],
+      "embouchure": [
+        0.699,
+        0.826
+      ],
+      "delta": false
+    },
+    {
+      "nom": "Rivière 2 de Forêt",
+      "source": [
+        0.487,
+        0.271
+      ],
+      "embouchure": [
+        0.662,
+        0.879
+      ],
+      "delta": false
+    }
+  ],
+  "bois": [
+    {
+      "nom": "Bois 1 de Forêt",
+      "x": 0.728,
+      "y": 0.561,
+      "rx": 0.082,
+      "ry": 0.091
+    },
+    {
+      "nom": "Bois 2 de Forêt",
+      "x": 0.817,
+      "y": 0.233,
+      "rx": 0.061,
+      "ry": 0.103
+    }
+  ],
+  "lieux": [
+    {
+      "nom": "Relais Haut",
+      "x": 0.8,
+      "y": 0.9,
+      "type": "texte"
+    },
+    {
+      "nom": "Forêt des Cimes-Lianes",
+      "x": 0.31,
+      "y": 0.4,
+      "type": "tour"
+    },
+    {
+      "nom": "Sources De Résine",
+      "x": 0.66,
+      "y": 0.6,
+      "type": "texte"
+    },
+    {
+      "nom": "Pont des Lianes Mères",
+      "x": 0.72,
+      "y": 0.46,
+      "type": "texte"
+    }
+  ],
+  "toponymes": {
+    "cols": [
+      {
+        "nom": "Col des Veilleurs",
+        "x": 0.754,
+        "y": 0.358,
+        "alt": 2286,
+        "importance": 9
+      },
+      {
+        "nom": "Col du Guet",
+        "x": 0.221,
+        "y": 0.324,
+        "alt": 2909,
+        "importance": 9
+      },
+      {
+        "nom": "Col de l'Aube",
+        "x": 0.797,
+        "y": 0.445,
+        "alt": 2928,
+        "importance": 9
+      }
+    ],
+    "bois": [
+      {
+        "nom": "Bois 1 de Forêt",
+        "x": 0.728,
+        "y": 0.561,
+        "rx": 0.082,
+        "ry": 0.091,
+        "importance": 8
+      },
+      {
+        "nom": "Bois 2 de Forêt",
+        "x": 0.817,
+        "y": 0.233,
+        "rx": 0.061,
+        "ry": 0.103,
+        "importance": 8
+      }
+    ],
+    "cours_eau": [
+      {
+        "nom": "Rivière 1 de Forêt",
+        "source": [
+          0.298,
+          0.284
+        ],
+        "embouchure": [
+          0.699,
+          0.826
+        ],
+        "delta": false,
+        "importance": 7
+      },
+      {
+        "nom": "Rivière 2 de Forêt",
+        "source": [
+          0.487,
+          0.271
+        ],
+        "embouchure": [
+          0.662,
+          0.879
+        ],
+        "delta": false,
+        "importance": 7
+      }
+    ],
+    "lieux": [
+      {
+        "nom": "Relais Haut",
+        "x": 0.8,
+        "y": 0.9,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Forêt des Cimes-Lianes",
+        "x": 0.31,
+        "y": 0.4,
+        "type": "tour",
+        "importance": 6
+      },
+      {
+        "nom": "Sources De Résine",
+        "x": 0.66,
+        "y": 0.6,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Pont des Lianes Mères",
+        "x": 0.72,
+        "y": 0.46,
+        "type": "texte",
+        "importance": 6
+      }
+    ]
+  },
+  "profil_region": {
+    "stabilite": 0.74,
+    "militarisme": 0.72,
+    "ouverture": 0.82
+  }
+}

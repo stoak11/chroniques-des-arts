@@ -1,0 +1,7 @@
+from playwright.sync_api import sync_playwright
+from PIL import Image
+import os,sys
+with sync_playwright() as w:
+ b=w.chromium.launch(executable_path=os.getenv('TMPDIR')+'/chromium');p=b.new_page(viewport={'width':1440,'height':900});errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.set_default_timeout(5000);p.goto(sys.argv[1]+'atlas/');p.wait_for_timeout(600);print(errors,p.inner_text('#total'));assert not errors
+ print(p.evaluate('''()=>{let bad=[],a=new Set(),changes=0,prev=[];for(let n=0;n<54;n++){go(n);borderTick(5000);a.add($('zones').firstElementChild.getAttribute('d'));settlements.forEach((v,j)=>{if(v&&prev[j]&&v.i!==prev[j].i)changes++});prev=settlements;towns.forEach((s,i)=>{if(!$('zones').children[i].isPointInFill(new DOMPoint(s[1],s[2])))bad.push([n,i])})}return [a.size,changes,bad,$('total').textContent]}'''))
+ p.click('#home');p.wait_for_timeout(1500);p.screenshot(path='atlas3.png');Image.open('atlas3.png').resize((960,600)).save('atlas3-sm.png');p.click('#directory');p.fill('#findTown','Solvère');p.click('#listTown button');print(p.inner_text('#info'));p.click('#info button');p.click('#prev');p.wait_for_timeout(200);d=p.get_attribute('#zones path','d');p.wait_for_timeout(750);print('animation',d!=p.get_attribute('#zones path','d'));p.set_viewport_size({'width':375,'height':812});print('mobile',p.evaluate('document.documentElement.scrollWidth'),errors);assert not errors;b.close()

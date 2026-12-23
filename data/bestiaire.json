@@ -1,0 +1,838 @@
+{
+  "bestiaire": {
+    "name": "Codex des Chroniques — Bestiaire",
+    "version": "0.1",
+    "source_file": "00-foundations.md",
+    "system_ref": "rpg_system.json v0.1",
+    "echelle": "attributs 1-10, réserve énergétique 1-20"
+  },
+  "faune_sans_profil": {
+    "Béliers de roche": "Aux confins des terres runiques, le nom de Béliers de roche désigne aussi bien des tribus nomades restées humaines que les énormes mouflons à la laine serrée qui peuplent les hauteurs. Seule une partie des lignées a pris, au fil des générations, les traits et les mœurs de ces bêtes et perdu l’usage de son Art. Certaines familles runiques reconnaissent encore dans un troupeau le clan étranger auquel leurs aïeux ont prêté serment. Elles se tiennent pour liées par la parole donnée. Les Béliers de roche sont aujourd’hui des bêtes familières des hauts pâturages. Les Runiques achètent leur laine et leur confient les charges qui doivent passer les cols.",
+    "Marcheurs des brumes": "Cet oiseau terrestre au plumage gris pâle atteint trois mètres de haut. Ses longs pieds largement étalés lui permettent de traverser les prairies inondées. Dans les vallées humides, on entend son cri grave bien avant de distinguer sa silhouette dans le brouillard."
+  },
+  "creatures": [
+    {
+      "id": "dragon",
+      "nom": "Dragon",
+      "categorie": "créature primordiale",
+      "arts_associes": [
+        "Art Naturel"
+      ],
+      "description": "Les dragons sont parmi les plus anciennes vies du monde, rares comme des astres tombés sur terre. Leur intelligence dépasse celle des bêtes sans atteindre la parole humaine. Ils lisent les intentions, jugent les serments et ne se donnent qu'aux causes qu'ils estiment justes. Quand ils volent en guerre, le ciel change de maître, mais leur petit nombre empêche toute victoire à lui seul.",
+      "attributs": {
+        "force": 10,
+        "agilité": 6,
+        "endurance": 10,
+        "intellect": 9,
+        "volonté": 10,
+        "charisme": 8
+      },
+      "reserve_energetique": 18,
+      "affinite_telurique": 9,
+      "traits": [
+        "intelligent sans parole",
+        "communion possible avec les Naturels",
+        "très ancien et territorial",
+        "mobilisation exceptionnelle en temps de guerre"
+      ],
+      "attaques": [
+        {
+          "nom": "Morsure primordiale",
+          "type": "physique",
+          "degats": "3d10",
+          "portee": "contact"
+        },
+        {
+          "nom": "Souffle draconique",
+          "type": "énergétique",
+          "degats": "3d8",
+          "portee": "zone"
+        }
+      ],
+      "resistance": [
+        "peur",
+        "feu",
+        "contrôle mental mineur"
+      ],
+      "faiblesse": [
+        "armes de siège lourdes",
+        "surcharge de liens Tisserrands"
+      ],
+      "habitat": "Chaînes montagneuses antiques et zones reculées proches de grands courants téluriques.",
+      "comportement": "Observateur, lent à la confiance, violent seulement si son territoire ou un pacte est menacé.",
+      "rareté": "légendaire",
+      "dangerosite": 5,
+      "usage_narratif": "Force d'équilibre que le MJ peut présenter comme arbitre vivant d'un conflit majeur, allié conditionnel ou catastrophe si provoqué.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Les Dragons",
+      "confiance": "inféré"
+    },
+    {
+      "id": "wyverne",
+      "nom": "Wyverne",
+      "categorie": "bête de guerre aérienne",
+      "arts_associes": [
+        "Art Lumineux"
+      ],
+      "description": "La wyverne est une arme vivante de l'Empire, née de l'élevage et de la discipline militaire. Moins sage que le dragon, elle obéit mieux et frappe plus vite sur ordre. Ses escadrons dominent les routes du ciel quand les commandements restent unis. Dans une guerre longue, elle devient le symbole du pouvoir impérial qui tombe d'en haut.",
+      "attributs": {
+        "force": 8,
+        "agilité": 8,
+        "endurance": 7,
+        "intellect": 4,
+        "volonté": 6,
+        "charisme": 4
+      },
+      "reserve_energetique": 10,
+      "affinite_telurique": 3,
+      "traits": [
+        "issue d'élevages impériaux",
+        "adaptée à la cavalerie aérienne",
+        "réactive au dressage militaire"
+      ],
+      "attaques": [
+        {
+          "nom": "Piqué lacérant",
+          "type": "physique",
+          "degats": "2d10",
+          "portee": "contact"
+        },
+        {
+          "nom": "Queue en faux",
+          "type": "physique",
+          "degats": "2d8",
+          "portee": "courte"
+        }
+      ],
+      "resistance": [
+        "froid",
+        "intimidation non magique"
+      ],
+      "faiblesse": [
+        "panique si cavalier tué",
+        "pièges aériens runiques"
+      ],
+      "habitat": "Aires d'élevage de l'Empire Lumineux et garnisons aériennes.",
+      "comportement": "Prédateur dressé, agressif en charge et dépendant de son dresseur.",
+      "rareté": "peu commun",
+      "dangerosite": 4,
+      "usage_narratif": "Excellente menace mobile pour des scènes de siège, de poursuite ou de domination impériale.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Les Wyvernes",
+      "confiance": "inféré"
+    },
+    {
+      "id": "griffon",
+      "nom": "Griffon",
+      "categorie": "prédateur des cimes",
+      "arts_associes": [
+        "Art Naturel",
+        "Sorcellerie"
+      ],
+      "description": "Le griffon règne sur les pics où l'air coupe comme l'acier. Domptable, mais jamais soumis longtemps, il respecte la maîtrise plus que l'autorité. Les troupes d'élite le montent pour frapper là où aucune armée ne passe. Un griffon mal traité redevient aussitôt tempête de serres et de plumes.",
+      "attributs": {
+        "force": 7,
+        "agilité": 9,
+        "endurance": 7,
+        "intellect": 5,
+        "volonté": 7,
+        "charisme": 6
+      },
+      "reserve_energetique": 9,
+      "affinite_telurique": 5,
+      "traits": [
+        "monture d'altitude",
+        "dressage difficile",
+        "instinct territorial puissant"
+      ],
+      "attaques": [
+        {
+          "nom": "Serres en rafale",
+          "type": "physique",
+          "degats": "2d8",
+          "portee": "contact"
+        },
+        {
+          "nom": "Percussion plongeante",
+          "type": "physique",
+          "degats": "2d10",
+          "portee": "courte"
+        }
+      ],
+      "resistance": [
+        "vertige",
+        "vents violents"
+      ],
+      "faiblesse": [
+        "espaces clos",
+        "bruit alchimique strident"
+      ],
+      "habitat": "Crêtes montagneuses et nids accrochés aux falaises.",
+      "comportement": "Fier, nerveux, prédateur opportuniste qui teste sans cesse son cavalier.",
+      "rareté": "rare",
+      "dangerosite": 4,
+      "usage_narratif": "Permet au MJ de proposer une monture prestigieuse, un duel aérien, ou une mission d'apprivoisement risquée.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Les Griffons",
+      "confiance": "inféré"
+    },
+    {
+      "id": "hippogriffe",
+      "nom": "Hippogriffe",
+      "categorie": "esprit des forêts anciennes",
+      "arts_associes": [
+        "Art Naturel"
+      ],
+      "description": "L'hippogriffe des forêts profondes est plus rare encore que le griffon des cimes. Il suit les pulsations des courants téluriques et disparaît dès que la forêt est blessée. Ceux qui l'approchent sans respect ne voient que son ombre fendre les branches. Chez les Naturels, son passage est un présage de mémoire et de dette.",
+      "attributs": {
+        "force": 7,
+        "agilité": 8,
+        "endurance": 6,
+        "intellect": 6,
+        "volonté": 8,
+        "charisme": 7
+      },
+      "reserve_energetique": 11,
+      "affinite_telurique": 8,
+      "traits": [
+        "lié aux forêts anciennes",
+        "sensibilité aux nœuds téluriques",
+        "domptage exceptionnellement rare"
+      ],
+      "attaques": [
+        {
+          "nom": "Charge des sous-bois",
+          "type": "physique",
+          "degats": "2d8",
+          "portee": "contact"
+        },
+        {
+          "nom": "Rafale d'ailes",
+          "type": "physique",
+          "degats": "1d10",
+          "portee": "zone"
+        }
+      ],
+      "resistance": [
+        "désorientation",
+        "sorts de pistage simple"
+      ],
+      "faiblesse": [
+        "zones urbaines",
+        "feu de déforestation"
+      ],
+      "habitat": "Très grandes forêts anciennes habitées par les peuples de l'Art Naturel.",
+      "comportement": "Discret, farouche, protecteur des lisières sacrées et agressif envers les profanateurs.",
+      "rareté": "rare",
+      "dangerosite": 3,
+      "usage_narratif": "Outil narratif pour tester le respect des PJ envers les territoires naturels et accorder une alliance spirituelle.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Les Hippogriffes",
+      "confiance": "inféré"
+    },
+    {
+      "id": "geant_cristallin",
+      "nom": "Géant cristallin",
+      "categorie": "colosse énergétique",
+      "arts_associes": [
+        "Art de l'Astrologie"
+      ],
+      "description": "Né de roche, notamment lors des éruptions volcaniques, le géant se cristallise au fil des siècles. Il entreprend sa migration vers les grands nœuds telluriques quand il peut à peine marcher. S’il s’arrête en chemin, il peut continuer à grandir jusqu’à former une montagne. Sa conscience s’exerce à l’échelle géologique. Les Naturels peuvent lui parler, jamais se transposer en lui.",
+      "attributs": {
+        "force": 10,
+        "agilité": 2,
+        "endurance": 10,
+        "intellect": 3,
+        "volonté": 7,
+        "charisme": 5
+      },
+      "reserve_energetique": 16,
+      "affinite_telurique": 8,
+      "traits": [
+        "source principale de cristaux astrologiques",
+        "cristallisation progressive du corps",
+        "présence en élevage et à l'état sauvage"
+      ],
+      "attaques": [
+        {
+          "nom": "Frappe tectonique",
+          "type": "physique",
+          "degats": "3d10",
+          "portee": "zone"
+        },
+        {
+          "nom": "Éclats de cristal",
+          "type": "énergétique",
+          "degats": "2d10",
+          "portee": "moyenne"
+        }
+      ],
+      "resistance": [
+        "armes légères",
+        "chaleur",
+        "fatigue"
+      ],
+      "faiblesse": [
+        "artillerie lourde",
+        "fissuration runique ciblée"
+      ],
+      "habitat": "Déserts rocheux, montagnes astrologues, élevages cristalliers.",
+      "comportement": "Placide hors menace directe, dévastateur s'il est blessé ou acculé.",
+      "rareté": "peu commun",
+      "dangerosite": 5,
+      "usage_narratif": "Rencontre monumentale, escorte de convoi de cristaux, ou enjeu moral autour de l'élevage en captivité.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Les Géants ; Art VI — Les Géants et les Élevages de Géants",
+      "confiance": "inféré"
+    },
+    {
+      "id": "homme_bete_nomade",
+      "nom": "Homme-bête nomade",
+      "categorie": "hybride de l'Art du Sang",
+      "arts_associes": [
+        "Art du Sang"
+      ],
+      "description": "Né de générations de métissages et de rituels sanguins, l'homme-bête vit entre tribu et meute. Sa parole reste courte, son instinct immense, sa loyauté féroce. Il ne pense pas en lois ni en empires, mais en odeurs, en douleur partagée et en clan. Là où il passe, la guerre sent la peau, le sang et la poussière.",
+      "attributs": {
+        "force": 8,
+        "agilité": 7,
+        "endurance": 8,
+        "intellect": 3,
+        "volonté": 5,
+        "charisme": 3
+      },
+      "reserve_energetique": 12,
+      "affinite_telurique": 2,
+      "traits": [
+        "vocabulaire limité",
+        "forte discipline de meute",
+        "réagit aux peintures et potions de shaman"
+      ],
+      "attaques": [
+        {
+          "nom": "Rage de meute",
+          "type": "physique",
+          "degats": "2d8",
+          "portee": "contact"
+        },
+        {
+          "nom": "Morsure d'arrachement",
+          "type": "physique",
+          "degats": "2d6",
+          "portee": "contact"
+        }
+      ],
+      "resistance": [
+        "douleur",
+        "peur ordinaire"
+      ],
+      "faiblesse": [
+        "stratégies complexes",
+        "terrain naval"
+      ],
+      "habitat": "Steppes nomades et camps shamaniques.",
+      "comportement": "Instinctif, protecteur des siens, brutal en groupe.",
+      "rareté": "peu commun",
+      "dangerosite": 3,
+      "usage_narratif": "Adversaire de mêlée nerveux, éclaireur sauvage ou allié tribal difficile à négocier.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Créatures de l'Art du Sang (Hommes-bêtes)",
+      "confiance": "inféré"
+    },
+    {
+      "id": "chevre_de_guerre",
+      "nom": "Chèvre de guerre",
+      "categorie": "bélier vivant",
+      "arts_associes": [
+        "Art du Sang"
+      ],
+      "description": "Massive et hargneuse, la chèvre de guerre est une enclume lancée au galop. Les centaures la montent pour ouvrir les lignes comme on brise une porte. Elle n'a ni élégance ni peur, seulement l'obsession de la charge. Sur un front étroit, elle transforme une escarmouche en carnage.",
+      "attributs": {
+        "force": 9,
+        "agilité": 5,
+        "endurance": 9,
+        "intellect": 2,
+        "volonté": 7,
+        "charisme": 2
+      },
+      "reserve_energetique": 9,
+      "affinite_telurique": 1,
+      "traits": [
+        "utilisée comme monture d'assaut",
+        "charge destructrice",
+        "tolère les peintures de guerre"
+      ],
+      "attaques": [
+        {
+          "nom": "Charge cornue",
+          "type": "physique",
+          "degats": "2d10",
+          "portee": "courte"
+        }
+      ],
+      "resistance": [
+        "choc frontal",
+        "froid sec"
+      ],
+      "faiblesse": [
+        "terrains marécageux",
+        "attaques de flanc"
+      ],
+      "habitat": "Steppes et plaines de campement nomade.",
+      "comportement": "Impatiente, belliqueuse, quasi ingérable hors présence de son cavalier.",
+      "rareté": "peu commun",
+      "dangerosite": 3,
+      "usage_narratif": "Parfaite pour casser une formation défensive ou imposer une pression immédiate sur les PJ.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Créatures de l'Art du Sang (Chèvres de guerre)",
+      "confiance": "inféré"
+    },
+    {
+      "id": "lezard_de_traineau",
+      "nom": "Lézard de traîneau",
+      "categorie": "bête de trait désertique",
+      "arts_associes": [
+        "Art de l'Astrologie"
+      ],
+      "description": "Le lézard de traîneau est le moteur vivant des caravanes astrologues. Sa foulée alterne pour survivre au sable brûlant, et sa vitesse sauve autant qu'elle transporte. Une canne, un appât, un geste du poignet, et la route s'arrache d'un coup. Rustique, efficace, vital dans un désert qui veut avaler les imprudents.",
+      "attributs": {
+        "force": 6,
+        "agilité": 8,
+        "endurance": 8,
+        "intellect": 2,
+        "volonté": 5,
+        "charisme": 1
+      },
+      "reserve_energetique": 6,
+      "affinite_telurique": 2,
+      "traits": [
+        "traction rapide des caravanes",
+        "pilotage manuel sans magie",
+        "résistance thermique élevée"
+      ],
+      "attaques": [
+        {
+          "nom": "Morsure de panique",
+          "type": "physique",
+          "degats": "1d8",
+          "portee": "contact"
+        }
+      ],
+      "resistance": [
+        "chaleur désertique",
+        "déshydratation courte"
+      ],
+      "faiblesse": [
+        "froid humide",
+        "prédateurs des dunes"
+      ],
+      "habitat": "Désert astrologue et routes caravanieres.",
+      "comportement": "Docile sous conduite, nerveux face aux embuscades de sable.",
+      "rareté": "commun",
+      "dangerosite": 1,
+      "usage_narratif": "Monture utilitaire, course-poursuite dans les dunes, ou enjeu logistique d'expédition.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Les Lézards de Traîneau",
+      "confiance": "inféré"
+    },
+    {
+      "id": "raie_des_dunes",
+      "nom": "Raie des dunes",
+      "categorie": "prédateur colossal du désert",
+      "arts_associes": [
+        "Art de l'Astrologie",
+        "Sorcellerie"
+      ],
+      "description": "La raie des dunes nage sous le sable comme en haute mer. Elle surgit d'un bloc, verticale, pour engloutir traîneau, bêtes et passagers dans un même cri. Rare, mais assez pour hanter toutes les routes. Son ombre sur la dune suffit à vider une caravane de son courage.",
+      "attributs": {
+        "force": 9,
+        "agilité": 7,
+        "endurance": 8,
+        "intellect": 3,
+        "volonté": 6,
+        "charisme": 2
+      },
+      "reserve_energetique": 11,
+      "affinite_telurique": 4,
+      "traits": [
+        "attaque par projection verticale",
+        "cible les convois en mouvement",
+        "viande de grande valeur marchande"
+      ],
+      "attaques": [
+        {
+          "nom": "Jaillissement des dunes",
+          "type": "physique",
+          "degats": "3d8",
+          "portee": "zone"
+        },
+        {
+          "nom": "Gueule d'engloutissement",
+          "type": "physique",
+          "degats": "2d10",
+          "portee": "contact"
+        }
+      ],
+      "resistance": [
+        "camouflage sableux",
+        "projectiles légers"
+      ],
+      "faiblesse": [
+        "terrain rocheux",
+        "harpons lourds"
+      ],
+      "habitat": "Grandes mers de dunes et couloirs caravanier.",
+      "comportement": "Embuscadeuse, opportuniste, attire souvent des chasseurs spécialisés.",
+      "rareté": "rare",
+      "dangerosite": 4,
+      "usage_narratif": "Excellent pivot de scène de survie ou de chasse prestigieuse dans le désert.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Les Raies des Dunes",
+      "confiance": "inféré"
+    },
+    {
+      "id": "poisson_volant_sableux",
+      "nom": "Poisson volant sableux",
+      "categorie": "nuée prédatrice",
+      "arts_associes": [
+        "Art de l'Astrologie"
+      ],
+      "description": "Les poissons volants sableux jaillissent en banc comme un orage de lames. Ils frappent ensemble, vite, et repartent avant qu'on comprenne la direction de l'attaque. Leur férocité est disproportionnée à leur taille individuelle. Dans le désert, une nuée affamée vaut une sentence.",
+      "attributs": {
+        "force": 3,
+        "agilité": 9,
+        "endurance": 4,
+        "intellect": 2,
+        "volonté": 4,
+        "charisme": 1
+      },
+      "reserve_energetique": 4,
+      "affinite_telurique": 2,
+      "traits": [
+        "attaque en nuée",
+        "sortie fulgurante du sable",
+        "agressivité extrême"
+      ],
+      "attaques": [
+        {
+          "nom": "Rafale de banc",
+          "type": "physique",
+          "degats": "2d6",
+          "portee": "zone"
+        }
+      ],
+      "resistance": [
+        "dissémination rapide",
+        "faible signature thermique"
+      ],
+      "faiblesse": [
+        "fumées épaisses",
+        "barrières de toile renforcée"
+      ],
+      "habitat": "Sables profonds du désert astrologue.",
+      "comportement": "Hyperagressif, déclenche des attaques éclair puis se disperse.",
+      "rareté": "peu commun",
+      "dangerosite": 3,
+      "usage_narratif": "Idéal pour user des ressources, imposer des choix tactiques rapides et briser une traversée trop simple.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Les Poissons Volants Sableux",
+      "confiance": "inféré"
+    },
+    {
+      "id": "condor_geant_migrateur",
+      "nom": "Condor géant migrateur",
+      "categorie": "oiseau migrateur colossal",
+      "arts_associes": [
+        "Aucun art magique"
+      ],
+      "description": "Le condor géant traverse les déserts en routes aériennes millénaires que peu d'humains comprennent. Il est immense, rare, et lié à une culture cachée qui le monte sans magie. Les astrologues y voient un allié utile, les chevaucheurs un parent sacré. Quand il apparaît, le ciel désertique devient territoire vivant.",
+      "attributs": {
+        "force": 7,
+        "agilité": 8,
+        "endurance": 8,
+        "intellect": 5,
+        "volonté": 7,
+        "charisme": 6
+      },
+      "reserve_energetique": 8,
+      "affinite_telurique": 4,
+      "traits": [
+        "domptage réservé à une culture secrète",
+        "repérage aérien des filons cristallins",
+        "migration cyclique"
+      ],
+      "attaques": [
+        {
+          "nom": "Piqué brise-os",
+          "type": "physique",
+          "degats": "2d8",
+          "portee": "courte"
+        }
+      ],
+      "resistance": [
+        "haute altitude",
+        "fatigue de longue distance"
+      ],
+      "faiblesse": [
+        "captivité prolongée",
+        "orages de sable denses"
+      ],
+      "habitat": "Routes migratoires aériennes du désert profond.",
+      "comportement": "Majestueux, prudent, coopère durablement seulement avec ses chevaucheurs traditionnels.",
+      "rareté": "rare",
+      "dangerosite": 2,
+      "usage_narratif": "Vecteur d'exploration, de diplomatie avec la culture cachée, ou d'observation stratégique à grande échelle.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Les Oiseaux Migrateurs Géants ; Les Chevaucheurs de Condors",
+      "confiance": "inféré"
+    },
+    {
+      "id": "triton_de_port",
+      "nom": "Triton de port",
+      "categorie": "monture maritime de choc",
+      "arts_associes": [
+        "Aucun art magique"
+      ],
+      "description": "Dans l’eau, le triton de port est un hippocampe géant. Le triton est métamorphe. Sur terre, il prend la forme d’un cheval à quatre jambes dont la queue de poisson remplace la queue de crin. À tout moment, il peut se faire gros têtard aux allures d’axolotl, se glisser dans la gourde de son maître et en ressortir. Le triton imprègne l’eau de sa propre énergie. Porter la gourde protège légèrement son maître des effets énergétiques. Pour refaire ses forces énergétiques, il faut boire cette eau. Le chevaucheur peut aussi dresser un bouclier d’eau ou un écran d’écume : ces défenses restent bien modestes auprès des véritables Arts. Près des quais, il sert autant de prestige que de force militaire. En opération, il devient un bélier amphibie pour commandos et mercenaires. Peu de bêtes incarnent aussi bien la frontière entre commerce civil et violence contractuelle.",
+      "attributs": {
+        "force": 9,
+        "agilité": 6,
+        "endurance": 9,
+        "intellect": 4,
+        "volonté": 7,
+        "charisme": 5
+      },
+      "reserve_energetique": 10,
+      "affinite_telurique": 3,
+      "traits": [
+        "monture de chevaucheurs maritimes",
+        "capable d'assauts amphibies",
+        "très adapté aux eaux côtières"
+      ],
+      "attaques": [
+        {
+          "nom": "Charge de marée",
+          "type": "physique",
+          "degats": "2d10",
+          "portee": "courte"
+        },
+        {
+          "nom": "Morsure de ressac",
+          "type": "physique",
+          "degats": "2d8",
+          "portee": "contact"
+        }
+      ],
+      "resistance": [
+        "pression marine",
+        "fatigue en eau salée"
+      ],
+      "faiblesse": [
+        "terrain sec prolongé",
+        "toxines de port"
+      ],
+      "habitat": "Bassins portuaires, criques protégées et côtes marchandes.",
+      "comportement": "Calme au repos, brutal sur signal de son chevaucheur.",
+      "rareté": "rare",
+      "dangerosite": 4,
+      "usage_narratif": "Parfait pour infiltration littorale, bataille de quai, extraction sous-marine ou menace mercenaire.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Créatures Maritimes ; Les Chevaucheurs de Tritons",
+      "confiance": "inféré"
+    },
+    {
+      "id": "ratopied_taupe_geante",
+      "nom": "Ratopied (taupe géante)",
+      "categorie": "bête des mines",
+      "arts_associes": [
+        "Art Runique"
+      ],
+      "description": "Le ratopied est un géant souterrain, taillé pour la pierre et l'obscurité. Les clans runiques l'emploient en bête de somme ou en monture de galerie. Sa force tranquille tient les mines debout autant que les poutres. Quand il s'affole, les tunnels deviennent pièges mortels.",
+      "attributs": {
+        "force": 8,
+        "agilité": 4,
+        "endurance": 9,
+        "intellect": 2,
+        "volonté": 6,
+        "charisme": 1
+      },
+      "reserve_energetique": 7,
+      "affinite_telurique": 5,
+      "traits": [
+        "locomotion souterraine",
+        "transport minier lourd",
+        "plusieurs lignées d'élevage"
+      ],
+      "attaques": [
+        {
+          "nom": "Éperon fouisseur",
+          "type": "physique",
+          "degats": "2d8",
+          "portee": "contact"
+        }
+      ],
+      "resistance": [
+        "obscurité totale",
+        "éboulements mineurs"
+      ],
+      "faiblesse": [
+        "lumière brutale",
+        "surface ouverte"
+      ],
+      "habitat": "Mines runiques et réseaux de galeries profondes.",
+      "comportement": "Placide en routine, paniqué par les sons aigus et les effondrements brusques.",
+      "rareté": "peu commun",
+      "dangerosite": 2,
+      "usage_narratif": "Pivot logistique souterrain, accident de mine, ou rencontre utilitaire avec les clans runiques.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Créatures des Mines (Runiques)",
+      "confiance": "inféré"
+    },
+    {
+      "id": "golem_runique",
+      "nom": "Golem runique",
+      "categorie": "construct runique",
+      "arts_associes": [
+        "Art Runique"
+      ],
+      "description": "La rencontre reste exceptionnelle, même en pays runique. Presque tous les golems sont des mulets de bât. Le profil de guerre présenté ici est particulièrement rare. Chaque golem exécute les ordres inscrits sur son ardoise protégée. Sa facture, ses matériaux et ses runes déterminent ses moyens. Le Farceur, succès commercial parmi les automates de fantaisie, est inoffensif sauf modification exceptionnelle. Il paraît inventif sans avoir davantage de volonté propre qu’un porteur de pierres.",
+      "attributs": {
+        "force": 8,
+        "agilité": 3,
+        "endurance": 10,
+        "intellect": 2,
+        "volonté": 8,
+        "charisme": 1
+      },
+      "reserve_energetique": 12,
+      "affinite_telurique": 6,
+      "traits": [
+        "animé par gravures runiques",
+        "main-d'œuvre et défense des clans",
+        "modulable selon les mots gravés"
+      ],
+      "attaques": [
+        {
+          "nom": "Marteau d'atelier",
+          "type": "physique",
+          "degats": "2d10",
+          "portee": "contact"
+        },
+        {
+          "nom": "Décharge runique",
+          "type": "énergétique",
+          "degats": "2d6",
+          "portee": "courte"
+        }
+      ],
+      "resistance": [
+        "poison",
+        "saignement",
+        "peur"
+      ],
+      "faiblesse": [
+        "dissipation des runes",
+        "rupture du noyau gravé"
+      ],
+      "habitat": "Forges claniques, fortins runiques, champs de bataille équipés.",
+      "comportement": "Exécute ses consignes, sans émotion, avec une fiabilité implacable.",
+      "rareté": "peu commun",
+      "dangerosite": 4,
+      "usage_narratif": "Garde d'élite, obstacle technique, ou conséquence directe d'un sabotage runique.",
+      "source_codex": "Art IV — Les Golems ; Les Golemistes",
+      "confiance": "inféré"
+    },
+    {
+      "id": "zombie_tisserrand",
+      "nom": "Zombie Tisserrand",
+      "categorie": "marionnette énergétique",
+      "arts_associes": [
+        "Art Tisserrand"
+      ],
+      "description": "Le zombie Tisserrand est un corps vidé puis rallumé par la volonté d'un maître. Il n'est ni mort ni libre, seulement habité par un ordre étranger. Sans douleur ni hésitation, il avance jusqu'à rupture. Chaque zombie rappelle que la victoire tisserrande commence par le vol d'une âme.",
+      "attributs": {
+        "force": 6,
+        "agilité": 3,
+        "endurance": 8,
+        "intellect": 1,
+        "volonté": 1,
+        "charisme": 1
+      },
+      "reserve_energetique": 5,
+      "affinite_telurique": 0,
+      "traits": [
+        "corps vidé et contrôlé",
+        "obéissance absolue",
+        "insensible à la douleur"
+      ],
+      "attaques": [
+        {
+          "nom": "Saisie d'épuisement",
+          "type": "physique",
+          "degats": "1d10",
+          "portee": "contact"
+        }
+      ],
+      "resistance": [
+        "peur",
+        "fatigue",
+        "intimidation"
+      ],
+      "faiblesse": [
+        "rupture du lien au maître",
+        "ciseau anti-lien (cœur, bouche, sexe)"
+      ],
+      "habitat": "Présence nomade au service de Tisserrands, fronts contaminés, souterrains clandestins.",
+      "comportement": "Monotone, implacable, en essaim sous coordination d'un tisseur.",
+      "rareté": "peu commun",
+      "dangerosite": 3,
+      "usage_narratif": "Horreur de masse, indice d'infiltration tisserrande, pression morale sur des PJ qui reconnaissent des victimes.",
+      "source_codex": "Art VII — Les Zombies",
+      "confiance": "inféré"
+    },
+    {
+      "id": "chien_de_guerre_sanguin",
+      "nom": "Chien de guerre sanguin",
+      "categorie": "bête de guerre altérée",
+      "arts_associes": [
+        "Art du Sang"
+      ],
+      "description": "Ce chien fut un animal de chasse avant les potions et les mélanges rituels. L'Art du Sang en a fait un prédateur nerveux, rapide, presque impossible à distraire. Il piste à l'odeur de la peur et se jette en silence avant le cri. En meute, il transforme la fuite en exécution.",
+      "attributs": {
+        "force": 5,
+        "agilité": 9,
+        "endurance": 7,
+        "intellect": 2,
+        "volonté": 6,
+        "charisme": 1
+      },
+      "reserve_energetique": 7,
+      "affinite_telurique": 1,
+      "traits": [
+        "modifié par potions sanguines",
+        "vitesse de chasse élevée",
+        "coordination en meute"
+      ],
+      "attaques": [
+        {
+          "nom": "Morsure hamstring",
+          "type": "physique",
+          "degats": "2d6",
+          "portee": "contact"
+        }
+      ],
+      "resistance": [
+        "douleur",
+        "fatigue courte"
+      ],
+      "faiblesse": [
+        "sons ultrasoniques",
+        "barrières en hauteur"
+      ],
+      "habitat": "Campements de l'Art du Sang et pistes de raid.",
+      "comportement": "Agressif, discipliné par le shaman, instable sans commandement.",
+      "rareté": "commun",
+      "dangerosite": 2,
+      "usage_narratif": "Escarmouches rapides, poursuites nocturnes, ou signal avant l'arrivée d'une tribu du Sang.",
+      "source_codex": "VI. Les Créatures Non-Humaines — Créatures de l'Art du Sang (chiens de guerre convertis)",
+      "confiance": "inféré"
+    }
+  ],
+  "notes": {
+    "lacunes": [
+      "Le codex ne fournit pas de statistiques chiffrées de combat ; toutes les valeurs d'attributs, dégâts, réserves et résistances sont inférées pour le jeu.",
+      "Le codex ne précise pas de taxonomie officielle (espèces, sous-espèces, dimorphismes) pour plusieurs créatures ; certaines entrées regroupent des variantes proches.",
+      "Les capacités exactes des tritons, des golems en version militaire et des zombies Tisserrands selon rang de maître ne sont pas détaillées et demandent une décision de table.",
+      "L'écologie fine (cycle de reproduction, longévité, comportements saisonniers) est absente pour la plupart des créatures.",
+      "Les interactions mécaniques avec les arts (seuils de dressage, bonus/malus par école) ne sont pas définies dans le système v0.1."
+    ],
+    "equilibrage": "Les créatures sont étalonnées sur une échelle de dangerosité 1-5 : 1 nuisance logistique, 3 menace tactique sérieuse, 5 menace de bataille ou existentielle locale. Les créatures associées aux arts majeurs (dragons, géants, golems de guerre, wyvernes d'escadron) sont volontairement placées en haut de courbe ; les montures utilitaires et faunes de soutien servent de pression d'attrition, de mobilité et de contrôle de terrain."
+  }
+}

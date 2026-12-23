@@ -1,0 +1,168 @@
+{
+  "id": "pont-de-sel-de-taar",
+  "titre": "LE PONT DE SEL DE TAAR",
+  "sous_titre": "Carte de Le Pont de Sel de Taar",
+  "figure": "Pl. 66",
+  "seed": 47306,
+  "echelle_denom": 250000,
+  "monde": {
+    "lon": 5.8565,
+    "lat": 46.03,
+    "systeme": "coordonnees-monde v1"
+  },
+  "etendue_m": [
+    27306,
+    32768
+  ],
+  "alt_max_m": 1800,
+  "relief": [
+    {
+      "type": "crest",
+      "x": 0.34,
+      "y": 0.62,
+      "h": 1620,
+      "sx": 0.1,
+      "sy": 0.3,
+      "rot": -28
+    },
+    {
+      "type": "crest",
+      "x": 0.62,
+      "y": 0.3,
+      "h": 1476,
+      "sx": 0.09,
+      "sy": 0.26,
+      "rot": 22
+    },
+    {
+      "type": "peak",
+      "x": 0.42,
+      "y": 0.44,
+      "h": 1800,
+      "sx": 0.06,
+      "sy": 0.06
+    },
+    {
+      "type": "peak",
+      "x": 0.2,
+      "y": 0.24,
+      "h": 1224,
+      "sx": 0.07,
+      "sy": 0.07
+    },
+    {
+      "type": "plain",
+      "x": 0.72,
+      "y": 0.82,
+      "h": 120,
+      "sx": 0.16,
+      "sy": 0.1
+    },
+    {
+      "type": "dune",
+      "x": 0.54,
+      "y": 0.74,
+      "h": 210,
+      "sx": 0.2,
+      "sy": 0.12,
+      "rot": 6
+    }
+  ],
+  "cols": [
+    {
+      "nom": "Pas Haut",
+      "x": 0.662,
+      "y": 0.702,
+      "alt": 1578
+    },
+    {
+      "nom": "Arche de Taar",
+      "x": 0.554,
+      "y": 0.437,
+      "alt": 1989
+    }
+  ],
+  "cours_eau": [],
+  "bois": [],
+  "lieux": [
+    {
+      "nom": "Camp de Route",
+      "x": 0.8,
+      "y": 0.9,
+      "type": "texte"
+    },
+    {
+      "nom": "Relais Haut",
+      "x": 0.31,
+      "y": 0.4,
+      "type": "tour"
+    },
+    {
+      "nom": "Le Pont de Sel de Taar",
+      "x": 0.66,
+      "y": 0.6,
+      "type": "texte"
+    },
+    {
+      "nom": "Arches Salines",
+      "x": 0.72,
+      "y": 0.46,
+      "type": "texte"
+    }
+  ],
+  "toponymes": {
+    "cols": [
+      {
+        "nom": "Pas Haut",
+        "x": 0.662,
+        "y": 0.702,
+        "alt": 1578,
+        "importance": 9
+      },
+      {
+        "nom": "Arche de Taar",
+        "x": 0.554,
+        "y": 0.437,
+        "alt": 1989,
+        "importance": 9
+      }
+    ],
+    "bois": [],
+    "cours_eau": [],
+    "lieux": [
+      {
+        "nom": "Camp de Route",
+        "x": 0.8,
+        "y": 0.9,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Relais Haut",
+        "x": 0.31,
+        "y": 0.4,
+        "type": "tour",
+        "importance": 6
+      },
+      {
+        "nom": "Le Pont de Sel de Taar",
+        "x": 0.66,
+        "y": 0.6,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Arches Salines",
+        "x": 0.72,
+        "y": 0.46,
+        "type": "texte",
+        "importance": 6
+      }
+    ]
+  },
+  "profil_region": {
+    "stabilite": 0.74,
+    "militarisme": 0.72,
+    "ouverture": 0.82
+  }
+}

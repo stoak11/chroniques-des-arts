@@ -1,0 +1,20 @@
+{
+  "_doc": "Bandeaux d'ouverture du livre RPG : une image par chapitre. Le style vient du LoRA (GRV_CDX) ; les prompts décrivent le sujet. Les identifiants sont ceux de data/rpg/illustrations.json.",
+  "scale": 1.2,
+  "width": 2048,
+  "height": 1024,
+  "planches": [
+    {"id": "bandeau-01-monde", "prompt": "a vast continent seen from high above, its ground cracked in long fissures, glowing veins running under the surface, a dead star in the sky, tiny pilgrim figures on a road"},
+    {"id": "bandeau-02-personnage", "prompt": "silhouettes of adventurers standing before a walled city at dusk, a druid, a priest, a smith, a sailor, backs turned, a heavy sky"},
+    {"id": "bandeau-03-regles", "prompt": "a gaming table seen from above, scattered six-sided dice, a hand-drawn map, a quill, a tankard, two hands reaching for the dice, candlelight"},
+    {"id": "bandeau-04-classes", "prompt": "eight figures standing in a line in a stone hall, each carrying the tool of a trade, mace, staff, antler, hammer, drum, astrolabe, lance, ledger, seen from the front"},
+    {"id": "bandeau-05-bestiaire", "prompt": "silhouettes of beasts on a ridge at night, a dragon, a wyvern, a griffon, a giant, a shambling corpse, a condor, all facing away toward a storm"},
+    {"id": "bandeau-06-adversaires", "prompt": "a war council around a table in a tent, armoured knights and hooded envoys arguing over a map, candlelight, pikes stacked outside"},
+    {"id": "bandeau-07-mener", "prompt": "a game master's screen standing on a table, a lantern behind it, dice and notes in front, the shadow of the screen cast large on the wall, players leaning in"},
+    {"id": "bandeau-08-scenarios", "prompt": "a caravan crossing a mountain pass at dusk, mules, wagons, spearmen on the flanks, watchfires below in the valley"},
+    {"id": "bandeau-10-voies-cachees", "prompt": "a dim room where a single black thread runs taut across the space, a hooded figure holding it, a ledger open on a table, a skull-shaped seal in wax"},
+    {"id": "bandeau-09-colophon", "prompt": "a printer's workshop, a hand press, drying sheets of paper hanging on lines, a compositor's tray of type, ink-stained apron"},
+    {"id": "bandeau-annexe-fiches", "prompt": "a spread of blank character sheets on a wooden table, inkwell, quill, a pair of dice, a folded map, warm light"},
+    {"id": "bandeau-annexe-index", "prompt": "an index page of a great book seen at an angle, columns of small entries, a finger tracing a line, a magnifier and a candle"}
+  ]
+}

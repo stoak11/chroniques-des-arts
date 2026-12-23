@@ -1,0 +1,220 @@
+{
+  "id": "la-darse-dargent",
+  "titre": "LA DARSE D'ARGENT",
+  "sous_titre": "Carte de La Darse d'Argent",
+  "figure": "Pl. 18",
+  "seed": 33308,
+  "echelle_denom": 250000,
+  "monde": {
+    "lon": 3.6635,
+    "lat": 45.08,
+    "systeme": "coordonnees-monde v1"
+  },
+  "etendue_m": [
+    25308,
+    33102
+  ],
+  "alt_max_m": 1800,
+  "relief": [
+    {
+      "type": "crest",
+      "x": 0.34,
+      "y": 0.62,
+      "h": 1620,
+      "sx": 0.1,
+      "sy": 0.3,
+      "rot": -28
+    },
+    {
+      "type": "crest",
+      "x": 0.62,
+      "y": 0.3,
+      "h": 1476,
+      "sx": 0.09,
+      "sy": 0.26,
+      "rot": 22
+    },
+    {
+      "type": "peak",
+      "x": 0.42,
+      "y": 0.44,
+      "h": 1800,
+      "sx": 0.06,
+      "sy": 0.06
+    },
+    {
+      "type": "peak",
+      "x": 0.2,
+      "y": 0.24,
+      "h": 1224,
+      "sx": 0.07,
+      "sy": 0.07
+    },
+    {
+      "type": "plain",
+      "x": 0.72,
+      "y": 0.82,
+      "h": 120,
+      "sx": 0.16,
+      "sy": 0.1
+    },
+    {
+      "type": "dune",
+      "x": 0.54,
+      "y": 0.74,
+      "h": 210,
+      "sx": 0.2,
+      "sy": 0.12,
+      "rot": 6
+    }
+  ],
+  "cols": [
+    {
+      "nom": "Banc des Tritons",
+      "x": 0.299,
+      "y": 0.719,
+      "alt": 2430
+    },
+    {
+      "nom": "Pas Haut",
+      "x": 0.342,
+      "y": 0.624,
+      "alt": 2315
+    }
+  ],
+  "cours_eau": [
+    {
+      "nom": "Rivière 1 de La",
+      "source": [
+        0.352,
+        0.287
+      ],
+      "embouchure": [
+        0.66,
+        0.773
+      ],
+      "delta": true
+    },
+    {
+      "nom": "Rivière 2 de La",
+      "source": [
+        0.357,
+        0.387
+      ],
+      "embouchure": [
+        0.728,
+        0.88
+      ],
+      "delta": false
+    }
+  ],
+  "bois": [],
+  "lieux": [
+    {
+      "nom": "Digues De Lune",
+      "x": 0.8,
+      "y": 0.9,
+      "type": "texte"
+    },
+    {
+      "nom": "Môle des Courtiers",
+      "x": 0.31,
+      "y": 0.4,
+      "type": "tour"
+    },
+    {
+      "nom": "Camp de Route",
+      "x": 0.66,
+      "y": 0.6,
+      "type": "texte"
+    },
+    {
+      "nom": "La Darse d'Argent",
+      "x": 0.72,
+      "y": 0.46,
+      "type": "ville"
+    }
+  ],
+  "toponymes": {
+    "cols": [
+      {
+        "nom": "Banc des Tritons",
+        "x": 0.299,
+        "y": 0.719,
+        "alt": 2430,
+        "importance": 9
+      },
+      {
+        "nom": "Pas Haut",
+        "x": 0.342,
+        "y": 0.624,
+        "alt": 2315,
+        "importance": 9
+      }
+    ],
+    "bois": [],
+    "cours_eau": [
+      {
+        "nom": "Rivière 1 de La",
+        "source": [
+          0.352,
+          0.287
+        ],
+        "embouchure": [
+          0.66,
+          0.773
+        ],
+        "delta": true,
+        "importance": 7
+      },
+      {
+        "nom": "Rivière 2 de La",
+        "source": [
+          0.357,
+          0.387
+        ],
+        "embouchure": [
+          0.728,
+          0.88
+        ],
+        "delta": false,
+        "importance": 7
+      }
+    ],
+    "lieux": [
+      {
+        "nom": "Digues De Lune",
+        "x": 0.8,
+        "y": 0.9,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Môle des Courtiers",
+        "x": 0.31,
+        "y": 0.4,
+        "type": "tour",
+        "importance": 6
+      },
+      {
+        "nom": "Camp de Route",
+        "x": 0.66,
+        "y": 0.6,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "La Darse d'Argent",
+        "x": 0.72,
+        "y": 0.46,
+        "type": "ville",
+        "importance": 6
+      }
+    ]
+  },
+  "profil_region": {
+    "stabilite": 0.67,
+    "militarisme": 0.4,
+    "ouverture": 0.73
+  }
+}

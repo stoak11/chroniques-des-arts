@@ -1,0 +1,51 @@
+{
+  "id": "iles-volcaniques-tardives",
+  "nom": "Iles volcaniques tardives",
+  "description": "Les iles volcaniques restent peu peuplees jusqu'a la fin de periode : le continent garde l'initiative commerciale et militaire.",
+  "seed": 172901,
+  "delta": {
+    "regions": {
+      "archipel-brulant": {"population_initiale": 9000, "richesse_initiale": 160000, "capacite": 70000, "stabilite": 0.39, "ouverture": 0.48},
+      "thalmes-cendres": {"population_initiale": 7000, "richesse_initiale": 140000, "capacite": 64000, "stabilite": 0.41, "ouverture": 0.44},
+      "pentes-vermeilles": {"population_initiale": 6000, "richesse_initiale": 120000, "capacite": 60000, "stabilite": 0.4, "ouverture": 0.45},
+      "ports": {"population_initiale": 210000, "richesse_initiale": 3020000, "dominance": 1.26},
+      "ligue-fluviale": {"population_initiale": 98000, "richesse_initiale": 1120000, "capacite": 280000, "stabilite": 0.58},
+      "empire": {"population_initiale": 360000, "richesse_initiale": 2980000, "dominance": 1.12}
+    },
+    "routes": {
+      "modifier": {
+        "route-insulaire-1": {"capacite": 1800, "risque": 0.53},
+        "route-insulaire-2": {"capacite": 1500, "risque": 0.56},
+        "route-insulaire-3": {"capacite": 1400, "risque": 0.55}
+      }
+    },
+    "chronologie_base": {
+      "ajouter": [
+        {
+          "id": "charte-retard-iles",
+          "year": -410,
+          "type": "reforme",
+          "titre": "Charte de colonisation tardive des iles",
+          "cause": "Les armateurs jugent les traverses trop couteuses et priorisent les deltas continentaux.",
+          "consequence": "Les iles restent des comptoirs disperses, sans capacite de projection avant l'epoque recente.",
+          "region": "ports",
+          "regions": ["ports", "archipel-brulant", "thalmes-cendres", "pentes-vermeilles"],
+          "macro": true,
+          "amplitude": 51
+        },
+        {
+          "id": "guerre-des-rades-tardives",
+          "year": -360,
+          "type": "guerre",
+          "titre": "Guerre des Rades Tardives",
+          "cause": "La concurrence sur les rares mouillages insulaires declenche une guerre de convois.",
+          "consequence": "Les iles perdent leurs equipages et repoussent de deux siecles leur prise de poids economique.",
+          "region": "ports",
+          "regions": ["ports", "archipel-brulant", "thalmes-cendres", "pentes-vermeilles"],
+          "macro": true,
+          "amplitude": 58
+        }
+      ]
+    }
+  }
+}

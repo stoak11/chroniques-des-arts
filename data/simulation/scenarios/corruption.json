@@ -1,0 +1,124 @@
+{
+  "id": "corruption",
+  "nom": "Corruption",
+  "description": "Les reseaux tisserrands gagnent sans etre detectes, par absorption et ralliements tardifs.",
+  "seed": 1741,
+  "delta": {
+    "regions": {
+      "empire": {
+        "population_initiale": 245000,
+        "richesse_initiale": 2200000,
+        "stabilite": 0.58,
+        "ouverture": 0.72,
+        "dominance": 0.71
+      },
+      "diaspora": {
+        "population_initiale": 255000,
+        "richesse_initiale": 2300000,
+        "capacite": 760000,
+        "stabilite": 0.55,
+        "ouverture": 0.88,
+        "mobilite": 0.81,
+        "dominance": 1.41
+      },
+      "ports": {
+        "population_initiale": 220000,
+        "richesse_initiale": 3040000,
+        "ouverture": 0.79
+      }
+    },
+    "factions": {
+      "ajouter": [
+        {
+          "id": "ordre-des-veilleurs",
+          "nom": "Ordre des Veilleurs",
+          "mobile": true,
+          "territoire": "ports",
+          "couloirs_de_raid": [],
+          "mobilite": 0.63,
+          "agressivite": 0.21,
+          "regions_visitees": ["ports", "empire", "plaines", "ordres-frontiere"]
+        }
+      ]
+    },
+    "chronologie_base": {
+      "modifier": {
+        "guerre-eloquence": {
+          "type": "schisme",
+          "titre": "Schisme des Colleges Captures",
+          "cause": "Les serments d'archives sont rachetes et convertis en obligations secretes.",
+          "consequence": "La rupture institutionnelle devient durable sans bataille frontale.",
+          "amplitude": 63
+        },
+        "guerre-fils-1": {
+          "type": "absorption-silencieuse",
+          "titre": "Absorption des Lignes de Peage",
+          "cause": "Les cellules convertissent les peages et les dettes en ralliements de guilde.",
+          "consequence": "Les fronts ouverts se ferment, mais la souverainete glisse hors des chancelleries.",
+          "amplitude": 74
+        },
+        "guerre-fils-2": {
+          "type": "ralliement",
+          "titre": "Ralliements des Chartes d'Autonomie",
+          "cause": "Les chartes provinciales sont retournees en reseau de contrats occultes.",
+          "consequence": "Le centre conserve ses titres mais perd ses leviers reels de coercition.",
+          "amplitude": 67
+        }
+      },
+      "ajouter": [
+        {
+          "id": "absorption-vorn",
+          "year": -2110,
+          "type": "absorption-silencieuse",
+          "titre": "Absorption des Halles de Vorn",
+          "cause": "Les cellules tisserrandes convertissent les dettes en serments de rang.",
+          "consequence": "Les contre-pouvoirs locaux ne detectent la prise de controle qu'une generation plus tard.",
+          "region": "plaines",
+          "regions": ["plaines", "empire", "diaspora"],
+          "factions": ["tisserrands"],
+          "macro": true,
+          "amplitude": 42
+        },
+        {
+          "id": "ralliement-capitaines",
+          "year": -1980,
+          "type": "ralliement",
+          "titre": "Ralliement des Treize Capitaines",
+          "cause": "Les ports changent de loyautes apres des assassinats ciblant les arbitres fiscaux.",
+          "consequence": "Le commerce devient opaque et finance une expansion silencieuse.",
+          "region": "ports",
+          "regions": ["ports", "empire"],
+          "factions": ["tisserrands", "ordre-des-veilleurs"],
+          "macro": true,
+          "amplitude": 39
+        },
+        {
+          "id": "veille-nocturne",
+          "year": -860,
+          "type": "veille",
+          "titre": "Veille Nocturne des Balises",
+          "cause": "L'Ordre des Veilleurs unifie ses signaux sans passer par les chancelleries.",
+          "consequence": "Les routes changent de controle sans declaration de guerre.",
+          "region": "ordres-frontiere",
+          "regions": ["ordres-frontiere", "ports", "empire"],
+          "factions": ["ordre-des-veilleurs"],
+          "macro": false,
+          "amplitude": 24
+        },
+        {
+          "id": "capture-bourses",
+          "year": -620,
+          "type": "absorption-silencieuse",
+          "titre": "Capture des Bourses de Relais",
+          "cause": "Les relais de credit passent sous des notaires deja acquis a la diaspora.",
+          "consequence": "Les flux de richesse se concentrent hors des palais et des percepteurs publics.",
+          "region": "diaspora",
+          "regions": ["diaspora", "ports", "empire", "plaines"],
+          "factions": ["tisserrands", "ordre-des-veilleurs"],
+          "macro": true,
+          "amplitude": 46
+        }
+      ]
+    }
+  }
+}

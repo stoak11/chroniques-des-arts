@@ -1,0 +1,468 @@
+{
+ "planches": [
+  {
+   "id": "frontispice",
+   "page": "01-monde",
+   "position": "pleine-page",
+   "ratio": "a5",
+   "legende": "Le dieu mort soutient les cieux que ses meurtriers ont allumes.",
+   "fichier": null
+  },
+  {
+   "id": "classe-pretre-lumineux",
+   "page": "04-classes",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "La lumiere guerit, mais elle juge avant de pardonner.",
+   "fichier": null
+  },
+  {
+   "id": "classe-sorcier",
+   "page": "04-classes",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Le sorcier achete chaque victoire avec son propre souffle.",
+   "fichier": null
+  },
+  {
+   "id": "classe-druidon-naturel",
+   "page": "04-classes",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "La foret veille, et ses dettes ne dorment jamais.",
+   "fichier": null
+  },
+  {
+   "id": "classe-maitre-runique",
+   "page": "04-classes",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Chaque rune est un serment grave dans la pierre des ancetres.",
+   "fichier": null
+  },
+  {
+   "id": "classe-shaman",
+   "page": "04-classes",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Le sang se souvient de ce que la parole oublie.",
+   "fichier": null
+  },
+  {
+   "id": "classe-astrologue",
+   "page": "04-classes",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Il pese les etoiles comme d'autres pesent le ble.",
+   "fichier": null
+  },
+  {
+   "id": "classe-tisserrand",
+   "page": "10-voies-cachees",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Le fil noir promet une force immediate et exige un prix durable.",
+   "fichier": null
+  },
+  {
+   "id": "classe-eloquence",
+   "page": "10-voies-cachees",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "L'Eloquence lie les serments et laisse une trace dans le monde.",
+   "fichier": null
+  },
+  {
+   "id": "classe-condor",
+   "page": "04-classes",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Il lit la guerre a la courbure des vents du desert.",
+   "fichier": null
+  },
+  {
+   "id": "classe-triton",
+   "page": "04-classes",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Ses pactes flottent sur l'ecume comme des lames nues.",
+   "fichier": null
+  },
+  {
+   "id": "creature-dragon",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Sous son aile, les serments paraissent bien petits.",
+   "fichier": null
+  },
+  {
+   "id": "creature-wyverne",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "La wyverne tombe du ciel comme un decret imperial.",
+   "fichier": null
+  },
+  {
+   "id": "creature-griffon",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Le griffon n'obeit qu'a la main qui sait tomber avec lui.",
+   "fichier": null
+  },
+  {
+   "id": "creature-hippogriffe",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Il sort des frondaisons comme un remords ancien.",
+   "fichier": null
+  },
+  {
+   "id": "creature-geant_cristallin",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Le geant avance, et la montagne change de place.",
+   "fichier": null
+  },
+  {
+   "id": "creature-homme_bete_nomade",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Sa meute parle peu, mais chaque trace est un avertissement.",
+   "fichier": null
+  },
+  {
+   "id": "creature-chevre_de_guerre",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Le choc de ses cornes ouvre les lignes mieux qu'un belier.",
+   "fichier": null
+  },
+  {
+   "id": "creature-lezard_de_traineau",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Sans lui, le desert ne livre que des os blanchis.",
+   "fichier": null
+  },
+  {
+   "id": "creature-raie_des_dunes",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Le sable respire, puis la caravane disparait.",
+   "fichier": null
+  },
+  {
+   "id": "creature-poisson_volant_sableux",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Une nuagee d'ecailles peut saigner une armee.",
+   "fichier": null
+  },
+  {
+   "id": "creature-condor_geant_migrateur",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Le condor trace des routes que nul roi ne possede.",
+   "fichier": null
+  },
+  {
+   "id": "creature-triton_de_port",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Le triton de port fend les quais comme une proue vivante.",
+   "fichier": null
+  },
+  {
+   "id": "creature-ratopied_taupe_geante",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Dans la mine noire, son souffle vaut une cloche d'alarme.",
+   "fichier": null
+  },
+  {
+   "id": "creature-golem_runique",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Le golem marche droit, et son maitre dort mal.",
+   "fichier": null
+  },
+  {
+   "id": "creature-zombie_tisserrand",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Quand il tombe, c'est souvent un autre qui tire encore le fil.",
+   "fichier": null
+  },
+  {
+   "id": "creature-chien_de_guerre_sanguin",
+   "page": "05-bestiaire",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Le chien du Sang chasse d'abord la peur, puis la chair.",
+   "fichier": null
+  },
+  {
+   "id": "scene-serment-brise",
+   "page": "03-regles",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Un serment rompu pese plus lourd qu'une cuirasse.",
+   "fichier": null
+  },
+  {
+   "id": "scene-marche-des-geants",
+   "page": "08-scenarios",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "La caravane se tait quand les geants traversent l'horizon.",
+   "fichier": null
+  },
+  {
+   "id": "scene-conclave-nocturne",
+   "page": "07-mener",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Au conclave nocturne, la foi negocie avec la peur.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-01-monde",
+   "page": "01-monde",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Les fractures du monde, et les serments qui les ont ouvertes.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-02-personnage",
+   "page": "02-personnage",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Ce que l'on emporte quand on part : un bâton, une foi, une dette.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-03-regles",
+   "page": "03-regles",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Le hasard se consulte à deux mains, et ne se rappelle jamais de vous.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-04-classes",
+   "page": "04-classes",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Huit métiers, huit façons de survivre à la même nuit.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-10-voies-cachees",
+   "page": "10-voies-cachees",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Un fil tendu dans une pièce suffit à tenir un royaume.",
+   "fichier": null
+  },
+  {
+   "id": "voies-cachees-detection-fil-noir",
+   "page": "10-voies-cachees",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Schema de detection : fil noir, morts-vivants visibles et points de verification.",
+   "fichier": null
+  },
+  {
+   "id": "voies-cachees-repenti-dette",
+   "page": "10-voies-cachees",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Le repenti paie : fil coupe, reserve qui saigne, dette de reparation chiffree.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-05-bestiaire",
+   "page": "05-bestiaire",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Ce qui vit dans les marges du monde ne demande pas la permission.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-06-adversaires",
+   "page": "06-adversaires",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "On ne négocie pas avec un siège : on choisit seulement son camp.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-07-mener",
+   "page": "07-mener",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Derrière l'écran, quelqu'un tient le fil de tout ce qui n'est pas dit.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-08-scenarios",
+   "page": "08-scenarios",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Les caravanes passent là où les armées ne vont jamais deux fois.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-09-colophon",
+   "page": "09-colophon",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Ce que la presse imprime, la guerre finit toujours par le brûler.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-annexe-fiches",
+   "page": "annexe-fiches",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "La feuille encore vierge est la seule promesse qu'un héros peut tenir.",
+   "fichier": null
+  },
+  {
+   "id": "bandeau-annexe-index",
+   "page": "annexe-index",
+   "position": "paysage",
+   "ratio": "a5",
+   "legende": "Tout ce qui a été nommé ici peut encore être démenti ailleurs.",
+   "fichier": null
+  },
+  {
+   "id": "personnage-fiche-integrale",
+   "page": "02-personnage",
+   "position": "portrait",
+   "ratio": "a5",
+   "legende": "Fiche de personnage complete prete a jouer.",
+   "fichier": null
+  },
+  {
+   "id": "personnage-reserve-energetique",
+   "page": "02-personnage",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Schema de reserve energetique et seuils de surcharge.",
+   "fichier": null
+  },
+  {
+   "id": "personnage-equipement-depart",
+   "page": "02-personnage",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Paquetage de depart et economie de route.",
+   "fichier": null
+  },
+  {
+   "id": "adversaire-chevalier-lumineux",
+   "page": "06-adversaires",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Chevalier lumineux en posture d'intervention.",
+   "fichier": null
+  },
+  {
+   "id": "adversaire-sorcier-guerre",
+   "page": "06-adversaires",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Sorcier de guerre en duel de rupture.",
+   "fichier": null
+  },
+  {
+   "id": "adversaire-shaman-tribu",
+   "page": "06-adversaires",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Shaman de tribu menant sa meute.",
+   "fichier": null
+  },
+  {
+   "id": "adversaire-lieutenant-tisserrand",
+   "page": "06-adversaires",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Lieutenant tisserrand a couvert d'anonymat.",
+   "fichier": null
+  },
+  {
+   "id": "adversaire-mercenaire-nomade",
+   "page": "06-adversaires",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Mercenaire nomade en harcelement mobile.",
+   "fichier": null
+  },
+  {
+   "id": "adversaire-milicien-quartier",
+   "page": "06-adversaires",
+   "position": "portrait",
+   "ratio": "carre",
+   "legende": "Milicien de quartier tenant une ligne fragile.",
+   "fichier": null
+  },
+  {
+   "id": "annexe-fiches-planche-pj",
+   "page": "annexe-fiches",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Planche de fiche PJ et traceurs de campagne.",
+   "fichier": null
+  },
+  {
+   "id": "annexe-fiches-planche-ecran",
+   "page": "annexe-fiches",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Planche d'ecran MJ en quatre volets.",
+   "fichier": null
+  },
+  {
+   "id": "annexe-index-carte-renvois",
+   "page": "annexe-index",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Carte visuelle des renvois de l'index.",
+   "fichier": null
+  },
+  {
+   "id": "colophon-chaines-production",
+   "page": "09-colophon",
+   "position": "encart",
+   "ratio": "a5",
+   "legende": "Schema de chaine de production et controle qualite.",
+   "fichier": null
+  },
+  {
+   "id": "scene-marche",
+   "page": "01-monde",
+   "position": "pleine-largeur",
+   "ratio": "a5",
+   "legende": "À l'aube, les porteurs et les moines pèsent déjà la journée.",
+   "fichier": null
+  }
+ ]
+}

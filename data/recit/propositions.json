@@ -1,0 +1,7123 @@
+[
+  {
+    "id": "tr-04ea303484d84c73",
+    "annee": -5500,
+    "ere": "Les Tribus",
+    "bassin": 80,
+    "region": 12,
+    "lieu": "Les-Seuils",
+    "acteur": "Défilés du Centre",
+    "type": "agriculture",
+    "titre": "Essor agricole · Les-Seuils",
+    "cause": "rendement structurel ≥ +15 % / génération : [61363, 73517]",
+    "consequence": "rations supplémentaires : 12154",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        61363,
+        73517
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      12154
+    ],
+    "poids": 1.19807,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-107ec86ef1bb5da3",
+    "annee": -5500,
+    "ere": "Les Tribus",
+    "bassin": 69,
+    "region": 10,
+    "lieu": "Répons",
+    "acteur": "Cités libres",
+    "type": "agriculture",
+    "titre": "Essor agricole · Répons",
+    "cause": "rendement structurel ≥ +15 % / génération : [108533, 130030]",
+    "consequence": "rations supplémentaires : 21497",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        108533,
+        130030
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      21497
+    ],
+    "poids": 1.19807,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0cfc735154c87e13",
+    "annee": -5450,
+    "ere": "Les Tribus",
+    "bassin": 65,
+    "region": 10,
+    "lieu": "Pont-aux-Cendres",
+    "acteur": "Cités libres",
+    "type": "agriculture",
+    "titre": "Essor agricole · Pont-aux-Cendres",
+    "cause": "rendement structurel ≥ +15 % / génération : [260164, 311904]",
+    "consequence": "rations supplémentaires : 51740",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        260164,
+        311904
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      51740
+    ],
+    "poids": 1.19887,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-f164d1bf07ae125c",
+    "annee": -5450,
+    "ere": "Les Tribus",
+    "bassin": 87,
+    "region": 12,
+    "lieu": "Le-Revers",
+    "acteur": "Défilés du Centre",
+    "type": "agriculture",
+    "titre": "Essor agricole · Le-Revers",
+    "cause": "rendement structurel ≥ +15 % / génération : [89441, 107216]",
+    "consequence": "rations supplémentaires : 17775",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        89441,
+        107216
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      17775
+    ],
+    "poids": 1.19873,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-dfe33ff2cd571350",
+    "annee": -5400,
+    "ere": "Les Tribus",
+    "bassin": 71,
+    "region": 10,
+    "lieu": "Francmarché",
+    "acteur": "Cités libres",
+    "type": "agriculture",
+    "titre": "Essor agricole · Francmarché",
+    "cause": "rendement structurel ≥ +15 % / génération : [106179, 127360]",
+    "consequence": "rations supplémentaires : 21181",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        106179,
+        127360
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      21181
+    ],
+    "poids": 1.19948,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-338df0008a21271a",
+    "annee": -5340,
+    "ere": "Les Tribus",
+    "bassin": 1,
+    "region": 0,
+    "lieu": "Solvère",
+    "acteur": "Plateau lumineux",
+    "type": "agriculture",
+    "titre": "Essor agricole · Solvère",
+    "cause": "rendement structurel ≥ +15 % / génération : [42849, 51406]",
+    "consequence": "rations supplémentaires : 8557",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        42849,
+        51406
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      8557
+    ],
+    "poids": 1.1997,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-94130e5b59dc049c",
+    "annee": -5340,
+    "ere": "Les Tribus",
+    "bassin": 96,
+    "region": 14,
+    "lieu": "La-Pesée",
+    "acteur": "Remonte des plaines",
+    "type": "agriculture",
+    "titre": "Essor agricole · La-Pesée",
+    "cause": "rendement structurel ≥ +15 % / génération : [164177, 196964]",
+    "consequence": "rations supplémentaires : 32787",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        164177,
+        196964
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      32787
+    ],
+    "poids": 1.19971,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-69a51e0c016d198d",
+    "annee": -5290,
+    "ere": "Les Tribus",
+    "bassin": 98,
+    "region": 14,
+    "lieu": "Marchegrise",
+    "acteur": "Remonte des plaines",
+    "type": "agriculture",
+    "titre": "Essor agricole · Marchegrise",
+    "cause": "rendement structurel ≥ +15 % / génération : [37956, 45573]",
+    "consequence": "rations supplémentaires : 7617",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        37956,
+        45573
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      7617
+    ],
+    "poids": 1.20068,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-3720d9f24e214ef2",
+    "annee": -5240,
+    "ere": "Les Tribus",
+    "bassin": 97,
+    "region": 14,
+    "lieu": "Lait-Noir",
+    "acteur": "Remonte des plaines",
+    "type": "agriculture",
+    "titre": "Essor agricole · Lait-Noir",
+    "cause": "rendement structurel ≥ +15 % / génération : [113445, 136236]",
+    "consequence": "rations supplémentaires : 22791",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        113445,
+        136236
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      22791
+    ],
+    "poids": 1.2009,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0ff9b2557c42bb81",
+    "annee": -5190,
+    "ere": "Les Tribus",
+    "bassin": 61,
+    "region": 9,
+    "lieu": "Dune-des-Os",
+    "acteur": "Marches orientales",
+    "type": "agriculture",
+    "titre": "Essor agricole · Dune-des-Os",
+    "cause": "rendement structurel ≥ +15 % / génération : [114821, 137902]",
+    "consequence": "rations supplémentaires : 23081",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        114821,
+        137902
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      23081
+    ],
+    "poids": 1.20102,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-6e159d83a634e588",
+    "annee": -5140,
+    "ere": "Les Tribus",
+    "bassin": 64,
+    "region": 9,
+    "lieu": "Clairgué",
+    "acteur": "Marches orientales",
+    "type": "agriculture",
+    "titre": "Essor agricole · Clairgué",
+    "cause": "rendement structurel ≥ +15 % / génération : [97090, 116615]",
+    "consequence": "rations supplémentaires : 19525",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        97090,
+        116615
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      19525
+    ],
+    "poids": 1.2011,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-1a8be405dd6dda03",
+    "annee": -5130,
+    "ere": "Les Tribus",
+    "bassin": 52,
+    "region": 8,
+    "lieu": "Sablon",
+    "acteur": "Comptoirs du Levant",
+    "type": "agriculture",
+    "titre": "Essor agricole · Sablon",
+    "cause": "rendement structurel ≥ +15 % / génération : [75802, 90859]",
+    "consequence": "rations supplémentaires : 15057",
+    "mesure": [
+      "rendement structurel ≥ +15 % / génération",
+      [
+        75802,
+        90859
+      ]
+    ],
+    "effet": [
+      "rations supplémentaires",
+      15057
+    ],
+    "poids": 1.19864,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-14193db52a193942",
+    "annee": -4990,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 78,
+    "region": 12,
+    "lieu": "Le Nœud",
+    "acteur": "Défilés du Centre",
+    "type": "art",
+    "titre": "Adoption d’un art · tisserrand · Le Nœud",
+    "cause": "implantation ≥ 0,30 : [0.211872, 0.378855]",
+    "consequence": "population du bassin : 126162",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.211872,
+        0.378855
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      126162
+    ],
+    "poids": 0.16698,
+    "vers": null,
+    "destination": null,
+    "detail": "tisserrand",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-b933eb217b5d475e",
+    "annee": -4990,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 91,
+    "region": 13,
+    "lieu": "Le-Refrain",
+    "acteur": "Ligue des bateliers",
+    "type": "balafre",
+    "titre": "Balafre · Le Verger des lendemains · Le-Refrain",
+    "cause": "facteur local ≠ 1 : 1.54",
+    "consequence": "capacité avant/après : [233921, 360239]",
+    "mesure": [
+      "facteur local ≠ 1",
+      1.54
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        233921,
+        360239
+      ]
+    ],
+    "poids": 0.54,
+    "vers": null,
+    "destination": null,
+    "detail": "Le Verger des lendemains",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-2af9d4d6264986e9",
+    "annee": -4980,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 0,
+    "region": 0,
+    "lieu": "Aethelar",
+    "acteur": "Plateau lumineux",
+    "type": "art",
+    "titre": "Adoption d’un art · lumineux · Aethelar",
+    "cause": "implantation ≥ 0,30 : [0.211872, 0.378855]",
+    "consequence": "population du bassin : 400150",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.211872,
+        0.378855
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      400150
+    ],
+    "poids": 0.16698,
+    "vers": null,
+    "destination": null,
+    "detail": "lumineux",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-057fdeee3a538487",
+    "annee": -4950,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 10,
+    "region": 2,
+    "lieu": "Karak-Dûn",
+    "acteur": "Mines du Nord",
+    "type": "art",
+    "titre": "Adoption d’un art · runique · Karak-Dûn",
+    "cause": "implantation ≥ 0,30 : [0.211872, 0.378855]",
+    "consequence": "population du bassin : 195434",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.211872,
+        0.378855
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      195434
+    ],
+    "poids": 0.16698,
+    "vers": null,
+    "destination": null,
+    "detail": "runique",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0a6aa76319483274",
+    "annee": -4940,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 6,
+    "region": 0,
+    "lieu": "Monteil",
+    "acteur": "Plateau lumineux",
+    "type": "art",
+    "titre": "Adoption d’un art · lumineux · Monteil",
+    "cause": "implantation ≥ 0,30 : [0.269967, 0.351369]",
+    "consequence": "population du bassin : 215633",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.269967,
+        0.351369
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      215633
+    ],
+    "poids": 0.0814,
+    "vers": null,
+    "destination": null,
+    "detail": "lumineux",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-76c74125077ea617",
+    "annee": -4930,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 9,
+    "region": 1,
+    "lieu": "La Citadelle",
+    "acteur": "Domaine des Onze",
+    "type": "art",
+    "titre": "Adoption d’un art · sorcellerie · La Citadelle",
+    "cause": "implantation ≥ 0,30 : [0.211872, 0.378855]",
+    "consequence": "population du bassin : 60524",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.211872,
+        0.378855
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      60524
+    ],
+    "poids": 0.16698,
+    "vers": null,
+    "destination": null,
+    "detail": "sorcellerie",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-c807b65d30f6ac75",
+    "annee": -4920,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 33,
+    "region": 5,
+    "lieu": "Zahir",
+    "acteur": "Oasis du Sud",
+    "type": "art",
+    "titre": "Adoption d’un art · astrologie · Zahir",
+    "cause": "implantation ≥ 0,30 : [0.211872, 0.378855]",
+    "consequence": "population du bassin : 190089",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.211872,
+        0.378855
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      190089
+    ],
+    "poids": 0.16698,
+    "vers": null,
+    "destination": null,
+    "detail": "astrologie",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-013e9b1a9f429f5d",
+    "annee": -4900,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "art",
+    "titre": "Adoption d’un art · naturel · Sylvaën",
+    "cause": "implantation ≥ 0,30 : [0.211872, 0.378855]",
+    "consequence": "population du bassin : 584260",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.211872,
+        0.378855
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      584260
+    ],
+    "poids": 0.16698,
+    "vers": null,
+    "destination": null,
+    "detail": "naturel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-a0186afd5b5ba287",
+    "annee": -4900,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 13,
+    "region": 2,
+    "lieu": "Contrejour",
+    "acteur": "Mines du Nord",
+    "type": "art",
+    "titre": "Adoption d’un art · runique · Contrejour",
+    "cause": "implantation ≥ 0,30 : [0.281908, 0.372791]",
+    "consequence": "population du bassin : 35815",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.281908,
+        0.372791
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      35815
+    ],
+    "poids": 0.09088,
+    "vers": null,
+    "destination": null,
+    "detail": "runique",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0a0fef290d56ac80",
+    "annee": -4890,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 93,
+    "region": 14,
+    "lieu": "Gué des Crins",
+    "acteur": "Remonte des plaines",
+    "type": "art",
+    "titre": "Adoption d’un art · du-sang · Gué des Crins",
+    "cause": "implantation ≥ 0,30 : [0.211872, 0.378855]",
+    "consequence": "population du bassin : 283883",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.211872,
+        0.378855
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      283883
+    ],
+    "poids": 0.16698,
+    "vers": null,
+    "destination": null,
+    "detail": "du-sang",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-d9529a338ab465ec",
+    "annee": -4890,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 69,
+    "region": 10,
+    "lieu": "Répons",
+    "acteur": "Cités libres",
+    "type": "balafre",
+    "titre": "Balafre · La Plaine des pas perdus · Répons",
+    "cause": "facteur local ≠ 1 : 0.62",
+    "consequence": "capacité avant/après : [199520, 129673]",
+    "mesure": [
+      "facteur local ≠ 1",
+      0.62
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        199520,
+        129673
+      ]
+    ],
+    "poids": 0.38,
+    "vers": null,
+    "destination": null,
+    "detail": "La Plaine des pas perdus",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-54e8a8d9b6ddbafd",
+    "annee": -4880,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 36,
+    "region": 5,
+    "lieu": "Muetteval",
+    "acteur": "Oasis du Sud",
+    "type": "art",
+    "titre": "Adoption d’un art · astrologie · Muetteval",
+    "cause": "implantation ≥ 0,30 : [0.269967, 0.351369]",
+    "consequence": "population du bassin : 100912",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.269967,
+        0.351369
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      100912
+    ],
+    "poids": 0.0814,
+    "vers": null,
+    "destination": null,
+    "detail": "astrologie",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-2cedf20625decff1",
+    "annee": -4860,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 18,
+    "region": 3,
+    "lieu": "Hall-des-Pères",
+    "acteur": "Clans libres",
+    "type": "front",
+    "titre": "Guerre / front · Hall-des-Pères",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.02332]",
+    "consequence": "détenteurs avant/après : [5, 2]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        8,
+        0.02332
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        5,
+        2
+      ]
+    ],
+    "poids": 8.2332,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-3c89086bf1e3475c",
+    "annee": -4860,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 29,
+    "region": 4,
+    "lieu": "Saint-Aurèle",
+    "acteur": "Forêts anciennes",
+    "type": "art",
+    "titre": "Adoption d’un art · naturel · Saint-Aurèle",
+    "cause": "implantation ≥ 0,30 : [0.269967, 0.351369]",
+    "consequence": "population du bassin : 271076",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.269967,
+        0.351369
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      271076
+    ],
+    "poids": 0.0814,
+    "vers": null,
+    "destination": null,
+    "detail": "naturel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-03da481639bffec7",
+    "annee": -4850,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 101,
+    "region": 14,
+    "lieu": "Villedon",
+    "acteur": "Remonte des plaines",
+    "type": "art",
+    "titre": "Adoption d’un art · du-sang · Villedon",
+    "cause": "implantation ≥ 0,30 : [0.269967, 0.351369]",
+    "consequence": "population du bassin : 78171",
+    "mesure": [
+      "implantation ≥ 0,30",
+      [
+        0.269967,
+        0.351369
+      ]
+    ],
+    "effet": [
+      "population du bassin",
+      78171
+    ],
+    "poids": 0.0814,
+    "vers": null,
+    "destination": null,
+    "detail": "du-sang",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-2e5aa749e0e4b7c2",
+    "annee": -4840,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 33,
+    "region": 5,
+    "lieu": "Zahir",
+    "acteur": "Oasis du Sud",
+    "type": "balafre",
+    "titre": "Balafre · La Cascade renversée · Zahir",
+    "cause": "facteur local ≠ 1 : 0.55",
+    "consequence": "capacité avant/après : [238942, 131418]",
+    "mesure": [
+      "facteur local ≠ 1",
+      0.55
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        238942,
+        131418
+      ]
+    ],
+    "poids": 0.45,
+    "vers": null,
+    "destination": null,
+    "detail": "La Cascade renversée",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-7ebfa475ac856004",
+    "annee": -4810,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "front",
+    "titre": "Guerre / front · Sylvaën",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [5, 0.01331]",
+    "consequence": "détenteurs avant/après : [0, 4]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        5,
+        0.01331
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        0,
+        4
+      ]
+    ],
+    "poids": 8.4776,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -4810,
+        "bassin": 23,
+        "lieu": "Sylvaën",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            5,
+            0.01331
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [5, 0.01331]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      },
+      {
+        "annee": -4800,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            8,
+            0.04776
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.04776]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      },
+      {
+        "annee": -4800,
+        "bassin": 29,
+        "lieu": "Saint-Aurèle",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            6,
+            0.01562
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [6, 0.01562]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      },
+      {
+        "annee": -4800,
+        "bassin": 32,
+        "lieu": "Haut-Sève",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            5,
+            0.00987
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [5, 0.00987]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      },
+      {
+        "annee": -4800,
+        "bassin": 31,
+        "lieu": "Vingt-Voiles",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            5,
+            0.0
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [5, 0.0]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      },
+      {
+        "annee": -4790,
+        "bassin": 27,
+        "lieu": "Clairière-qui-parle",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            5,
+            0.0203
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [5, 0.0203]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      },
+      {
+        "annee": -4790,
+        "bassin": 26,
+        "lieu": "Vert-Profond",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            3,
+            0.03703
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [3, 0.03703]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-1dadbbf08cb24a67",
+    "annee": -4780,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 5,
+    "region": 0,
+    "lieu": "Prieuré-Haut",
+    "acteur": "Plateau lumineux",
+    "type": "balafre",
+    "titre": "Balafre · La Rive sourde · Prieuré-Haut",
+    "cause": "facteur local ≠ 1 : 0.53",
+    "consequence": "capacité avant/après : [539582, 286608]",
+    "mesure": [
+      "facteur local ≠ 1",
+      0.53
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        539582,
+        286608
+      ]
+    ],
+    "poids": 0.47,
+    "vers": null,
+    "destination": null,
+    "detail": "La Rive sourde",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-f183dcceab14f729",
+    "annee": -4700,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "balafre",
+    "titre": "Balafre · La Forêt haute · Sylvaën",
+    "cause": "facteur local ≠ 1 : 1.35",
+    "consequence": "capacité avant/après : [999613, 1353839]",
+    "mesure": [
+      "facteur local ≠ 1",
+      1.35
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        999613,
+        1353839
+      ]
+    ],
+    "poids": 0.35,
+    "vers": null,
+    "destination": null,
+    "detail": "La Forêt haute",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-57c2aa422b860457",
+    "annee": -4670,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 80,
+    "region": 12,
+    "lieu": "Les-Seuils",
+    "acteur": "Défilés du Centre",
+    "type": "front",
+    "titre": "Guerre / front · Les-Seuils",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.0]",
+    "consequence": "détenteurs avant/après : [5, 2]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        8,
+        0.0
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        5,
+        2
+      ]
+    ],
+    "poids": 8.0,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-ee0f6d4877c025f2",
+    "annee": -4640,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 99,
+    "region": 14,
+    "lieu": "Rougeval",
+    "acteur": "Remonte des plaines",
+    "type": "balafre",
+    "titre": "Balafre · Le plateau des Famines · Rougeval",
+    "cause": "facteur local ≠ 1 : 0.38",
+    "consequence": "capacité avant/après : [242958, 51599]",
+    "mesure": [
+      "facteur local ≠ 1",
+      0.38
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        242958,
+        51599
+      ]
+    ],
+    "poids": 0.62,
+    "vers": null,
+    "destination": null,
+    "detail": "Le plateau des Famines",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-78954314ef5e4c9a",
+    "annee": -4570,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 10,
+    "region": 2,
+    "lieu": "Karak-Dûn",
+    "acteur": "Mines du Nord",
+    "type": "balafre",
+    "titre": "Balafre · Le Glacier des moissons · Karak-Dûn",
+    "cause": "facteur local ≠ 1 : 1.23",
+    "consequence": "capacité avant/après : [239914, 295285]",
+    "mesure": [
+      "facteur local ≠ 1",
+      1.23
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        239914,
+        295285
+      ]
+    ],
+    "poids": 0.23,
+    "vers": null,
+    "destination": null,
+    "detail": "Le Glacier des moissons",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0b28aa59cd5abd13",
+    "annee": -4460,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 33,
+    "region": 5,
+    "lieu": "Zahir",
+    "acteur": "Oasis du Sud",
+    "type": "technique",
+    "titre": "Essor technique · attelage · Zahir",
+    "cause": "adoption ≥ 0.5 : [0.47503, 0.6042]",
+    "consequence": "points gagnés : 12.917",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.47503,
+        0.6042
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      12.917
+    ],
+    "poids": 0.12917,
+    "vers": null,
+    "destination": null,
+    "detail": "attelage",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-63639621986a9132",
+    "annee": -4440,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "balafre",
+    "titre": "Balafre · Les Mille Moulins · Trois-Piles",
+    "cause": "facteur local ≠ 1 : 1.32",
+    "consequence": "capacité avant/après : [670893, 885633]",
+    "mesure": [
+      "facteur local ≠ 1",
+      1.32
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        670893,
+        885633
+      ]
+    ],
+    "poids": 0.32,
+    "vers": null,
+    "destination": null,
+    "detail": "Les Mille Moulins",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-1e1981a1f1ab3a1f",
+    "annee": -4370,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 10,
+    "region": 2,
+    "lieu": "Karak-Dûn",
+    "acteur": "Mines du Nord",
+    "type": "succession",
+    "titre": "Succession politique · forum des clans · Karak-Dûn",
+    "cause": "tirage de décès < risque : [0.4989757344972505, 0.5369869316887719]",
+    "consequence": "mandat clos (ans) : 110",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.4989757344972505,
+        0.5369869316887719
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      110
+    ],
+    "poids": 110,
+    "vers": null,
+    "destination": null,
+    "detail": "forum des clans",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-4b2ae4f2cba8dd7d",
+    "annee": -4350,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 113,
+    "region": 20,
+    "lieu": "Sept-Lacets",
+    "acteur": "Vallées franches",
+    "type": "balafre",
+    "titre": "Balafre · Le Col du dégel · Sept-Lacets",
+    "cause": "facteur local ≠ 1 : 0.75",
+    "consequence": "capacité avant/après : [161243, 127476]",
+    "mesure": [
+      "facteur local ≠ 1",
+      0.75
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        161243,
+        127476
+      ]
+    ],
+    "poids": 0.25,
+    "vers": null,
+    "destination": null,
+    "detail": "Le Col du dégel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-c54f969346f156bd",
+    "annee": -4290,
+    "ere": "Les longues Guerres de l’Éloquence",
+    "bassin": 93,
+    "region": 14,
+    "lieu": "Gué des Crins",
+    "acteur": "Remonte des plaines",
+    "type": "balafre",
+    "titre": "Balafre · La Plaine des chevaux de pierre · Gué des Crins",
+    "cause": "facteur local ≠ 1 : 0.73",
+    "consequence": "capacité avant/après : [742952, 542456]",
+    "mesure": [
+      "facteur local ≠ 1",
+      0.73
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        742952,
+        542456
+      ]
+    ],
+    "poids": 0.27,
+    "vers": null,
+    "destination": null,
+    "detail": "La Plaine des chevaux de pierre",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-75ac7e23a2a29345",
+    "annee": -4200,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 112,
+    "region": 19,
+    "lieu": "Les Chais hauts",
+    "acteur": "Pentes vermeilles",
+    "type": "balafre",
+    "titre": "Balafre · Les Vignes de braise · Les Chais hauts",
+    "cause": "facteur local ≠ 1 : 1.22",
+    "consequence": "capacité avant/après : [145884, 169174]",
+    "mesure": [
+      "facteur local ≠ 1",
+      1.22
+    ],
+    "effet": [
+      "capacité avant/après",
+      [
+        145884,
+        169174
+      ]
+    ],
+    "poids": 0.22,
+    "vers": null,
+    "destination": null,
+    "detail": "Les Vignes de braise",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-7c981f460c9250b6",
+    "annee": -4150,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 10,
+    "region": 2,
+    "lieu": "Karak-Dûn",
+    "acteur": "Mines du Nord",
+    "type": "succession",
+    "titre": "Succession politique · forum des clans · Karak-Dûn",
+    "cause": "tirage de décès < risque : [0.43718774122054804, 0.5893442472476544]",
+    "consequence": "mandat clos (ans) : 130",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.43718774122054804,
+        0.5893442472476544
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      130
+    ],
+    "poids": 130,
+    "vers": null,
+    "destination": null,
+    "detail": "forum des clans",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-251acdab5278cd47",
+    "annee": -4000,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 18,
+    "region": 3,
+    "lieu": "Hall-des-Pères",
+    "acteur": "Clans libres",
+    "type": "front",
+    "titre": "Guerre / front · Hall-des-Pères",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.02332]",
+    "consequence": "détenteurs avant/après : [2, 3]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        8,
+        0.02332
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        2,
+        3
+      ]
+    ],
+    "poids": 8.2332,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-eb38a0325f9c7df2",
+    "annee": -4000,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 77,
+    "region": 11,
+    "lieu": "Anaphore",
+    "acteur": "Plaine des Poètes",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Anaphore",
+    "cause": "indice de traces ≥ 1 : [0.983727, 1.145941]",
+    "consequence": "prélèvement local : 7925823",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.983727,
+        1.145941
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      7925823
+    ],
+    "poids": 7925823,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-63cf8562894ab2b5",
+    "annee": -3980,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 10,
+    "region": 2,
+    "lieu": "Karak-Dûn",
+    "acteur": "Mines du Nord",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Karak-Dûn",
+    "cause": "indice de traces ≥ 1 : [0.902335, 1.316156]",
+    "consequence": "prélèvement local : 9409314",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.902335,
+        1.316156
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      9409314
+    ],
+    "poids": 9409314,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0d20fdd909a387c9",
+    "annee": -3950,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 6,
+    "region": 0,
+    "lieu": "Monteil",
+    "acteur": "Plateau lumineux",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Monteil",
+    "cause": "indice de traces ≥ 1 : [0.601553, 1.016138]",
+    "consequence": "prélèvement local : 12433945",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.601553,
+        1.016138
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      12433945
+    ],
+    "poids": 12433945,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-e423e8a4bab60b38",
+    "annee": -3930,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 0,
+    "region": 0,
+    "lieu": "Aethelar",
+    "acteur": "Plateau lumineux",
+    "type": "succession",
+    "titre": "Succession politique · élection du couple · Aethelar",
+    "cause": "tirage de décès < risque : [0.3027553280257891, 0.5639507136784643]",
+    "consequence": "mandat clos (ans) : 120",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.3027553280257891,
+        0.5639507136784643
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      120
+    ],
+    "poids": 120,
+    "vers": null,
+    "destination": null,
+    "detail": "élection du couple",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-136b9384391329f6",
+    "annee": -3890,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 2,
+    "region": 0,
+    "lieu": "Clairvahl",
+    "acteur": "Plateau lumineux",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Clairvahl",
+    "cause": "indice de traces ≥ 1 : [0.948778, 1.117338]",
+    "consequence": "prélèvement local : 18836881",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.948778,
+        1.117338
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      18836881
+    ],
+    "poids": 18836881,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-78cb86a060f491d5",
+    "annee": -3890,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "front",
+    "titre": "Guerre / front · Le Grand Van",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [10, 0.0119]",
+    "consequence": "détenteurs avant/après : [5, 16]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        10,
+        0.0119
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        5,
+        16
+      ]
+    ],
+    "poids": 10.119,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -3890,
+        "bassin": 107,
+        "lieu": "Le Grand Van",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            10,
+            0.0119
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            5,
+            16
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [10, 0.0119]",
+        "consequence": "détenteurs avant/après : [5, 16]"
+      },
+      {
+        "annee": -3880,
+        "bassin": 108,
+        "lieu": "Lanterne-Froide",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            5,
+            0.04529
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            5,
+            16
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [5, 0.04529]",
+        "consequence": "détenteurs avant/après : [5, 16]"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-8a58d0adfa301235",
+    "annee": -3860,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 10,
+    "region": 2,
+    "lieu": "Karak-Dûn",
+    "acteur": "Mines du Nord",
+    "type": "succession",
+    "titre": "Succession politique · forum des clans · Karak-Dûn",
+    "cause": "tirage de décès < risque : [0.09126213838289665, 0.5369869316887719]",
+    "consequence": "mandat clos (ans) : 110",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.09126213838289665,
+        0.5369869316887719
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      110
+    ],
+    "poids": 110,
+    "vers": null,
+    "destination": null,
+    "detail": "forum des clans",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-2b6282488840e59e",
+    "annee": -3850,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 28,
+    "region": 4,
+    "lieu": "La-Trame",
+    "acteur": "Forêts anciennes",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · La-Trame",
+    "cause": "indice de traces ≥ 1 : [0.868601, 1.014923]",
+    "consequence": "prélèvement local : 20194620",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.868601,
+        1.014923
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      20194620
+    ],
+    "poids": 20194620,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-337c7837ceb9e6b5",
+    "annee": -3750,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 28,
+    "region": 4,
+    "lieu": "La-Trame",
+    "acteur": "Forêts anciennes",
+    "type": "front",
+    "titre": "Guerre / front · La-Trame",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.04776]",
+    "consequence": "détenteurs avant/après : [4, 0]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        8,
+        0.04776
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        4,
+        0
+      ]
+    ],
+    "poids": 8.4776,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -3750,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            8,
+            0.04776
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            4,
+            0
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.04776]",
+        "consequence": "détenteurs avant/après : [4, 0]"
+      },
+      {
+        "annee": -3750,
+        "bassin": 29,
+        "lieu": "Saint-Aurèle",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            6,
+            0.01562
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            4,
+            0
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [6, 0.01562]",
+        "consequence": "détenteurs avant/après : [4, 0]"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-eaf46a2a77e64b3b",
+    "annee": -3750,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 65,
+    "region": 10,
+    "lieu": "Pont-aux-Cendres",
+    "acteur": "Cités libres",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Pont-aux-Cendres",
+    "cause": "indice de traces ≥ 1 : [0.92887, 1.073889]",
+    "consequence": "prélèvement local : 8728961",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.92887,
+        1.073889
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      8728961
+    ],
+    "poids": 8728961,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-882ffc93e24279c9",
+    "annee": -3680,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 30,
+    "region": 4,
+    "lieu": "Les-Fougères",
+    "acteur": "Forêts anciennes",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Les-Fougères",
+    "cause": "indice de traces ≥ 1 : [0.931394, 1.005801]",
+    "consequence": "prélèvement local : 8267325",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.931394,
+        1.005801
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      8267325
+    ],
+    "poids": 8267325,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-b176b49fe8a3495f",
+    "annee": -3680,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "commerce",
+    "titre": "Essor commercial · Le Grand Van",
+    "cause": "rations sur la route ≥ ×1,50 : [5979, 30837]",
+    "consequence": "gain (rations) : 24858",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        5979,
+        30837
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      24858
+    ],
+    "poids": 24858,
+    "vers": "Muetteval",
+    "destination": 36,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-61ae12d00ff206e1",
+    "annee": -3670,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 0,
+    "region": 0,
+    "lieu": "Aethelar",
+    "acteur": "Plateau lumineux",
+    "type": "succession",
+    "titre": "Succession politique · élection du couple · Aethelar",
+    "cause": "tirage de décès < risque : [0.42544124793240345, 0.5083558025390349]",
+    "consequence": "mandat clos (ans) : 100",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.42544124793240345,
+        0.5083558025390349
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      100
+    ],
+    "poids": 100,
+    "vers": null,
+    "destination": null,
+    "detail": "élection du couple",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-c8d3ad207d3f3588",
+    "annee": -3640,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 28,
+    "region": 4,
+    "lieu": "La-Trame",
+    "acteur": "Forêts anciennes",
+    "type": "front",
+    "titre": "Guerre / front · La-Trame",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.04776]",
+    "consequence": "détenteurs avant/après : [0, 4]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        8,
+        0.04776
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        0,
+        4
+      ]
+    ],
+    "poids": 8.4776,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -3640,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            8,
+            0.04776
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.04776]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      },
+      {
+        "annee": -3640,
+        "bassin": 29,
+        "lieu": "Saint-Aurèle",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            6,
+            0.01562
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [6, 0.01562]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-201ccb089c1dde85",
+    "annee": -3610,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 5,
+    "region": 0,
+    "lieu": "Prieuré-Haut",
+    "acteur": "Plateau lumineux",
+    "type": "fondation",
+    "titre": "Fondation · Prieuré-Haut",
+    "cause": "bourg ≥ 10000 : [9892, 10464]",
+    "consequence": "habitants supplémentaires : 572",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9892,
+        10464
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      572
+    ],
+    "poids": 10464,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-96a29bf570663324",
+    "annee": -3590,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 0,
+    "region": 0,
+    "lieu": "Aethelar",
+    "acteur": "Plateau lumineux",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Aethelar",
+    "cause": "indice de traces ≥ 1 : [0.928653, 1.131535]",
+    "consequence": "prélèvement local : 14863264",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.928653,
+        1.131535
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      14863264
+    ],
+    "poids": 14863264,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-2df862066cce7868",
+    "annee": -3510,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 28,
+    "region": 4,
+    "lieu": "La-Trame",
+    "acteur": "Forêts anciennes",
+    "type": "front",
+    "titre": "Guerre / front · La-Trame",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.04776]",
+    "consequence": "détenteurs avant/après : [4, 0]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        8,
+        0.04776
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        4,
+        0
+      ]
+    ],
+    "poids": 8.4776,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -3510,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            8,
+            0.04776
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            4,
+            0
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.04776]",
+        "consequence": "détenteurs avant/après : [4, 0]"
+      },
+      {
+        "annee": -3510,
+        "bassin": 29,
+        "lieu": "Saint-Aurèle",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            6,
+            0.01562
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            4,
+            0
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [6, 0.01562]",
+        "consequence": "détenteurs avant/après : [4, 0]"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-18474b36715eb8ca",
+    "annee": -3450,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Sylvaën",
+    "cause": "indice de traces ≥ 1 : [0.992594, 1.030489]",
+    "consequence": "prélèvement local : 26420449",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.992594,
+        1.030489
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      26420449
+    ],
+    "poids": 26420449,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-977e89127f5b2212",
+    "annee": -3380,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 0,
+    "region": 0,
+    "lieu": "Aethelar",
+    "acteur": "Plateau lumineux",
+    "type": "succession",
+    "titre": "Succession politique · élection du couple · Aethelar",
+    "cause": "tirage de décès < risque : [0.554981755464267, 0.5893442472476544]",
+    "consequence": "mandat clos (ans) : 130",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.554981755464267,
+        0.5893442472476544
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      130
+    ],
+    "poids": 130,
+    "vers": null,
+    "destination": null,
+    "detail": "élection du couple",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-e8c2ca413e698c34",
+    "annee": -3310,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 28,
+    "region": 4,
+    "lieu": "La-Trame",
+    "acteur": "Forêts anciennes",
+    "type": "front",
+    "titre": "Guerre / front · La-Trame",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.04776]",
+    "consequence": "détenteurs avant/après : [0, 4]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        8,
+        0.04776
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        0,
+        4
+      ]
+    ],
+    "poids": 8.4776,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -3310,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            8,
+            0.04776
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.04776]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      },
+      {
+        "annee": -3310,
+        "bassin": 29,
+        "lieu": "Saint-Aurèle",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            6,
+            0.01562
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            0,
+            4
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [6, 0.01562]",
+        "consequence": "détenteurs avant/après : [0, 4]"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-43e1d93b5e32e8e4",
+    "annee": -3220,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Trois-Piles",
+    "cause": "indice de traces ≥ 1 : [0.975638, 1.055487]",
+    "consequence": "prélèvement local : 8192555",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.975638,
+        1.055487
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      8192555
+    ],
+    "poids": 8192555,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-d65bd0c52c3e3cca",
+    "annee": -3030,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 115,
+    "region": 21,
+    "lieu": "La Solde",
+    "acteur": "Compagnies libres",
+    "type": "migration",
+    "titre": "Migration · accueil · La Solde",
+    "cause": "excédent > 10 % ; années, capacité, population : [30, 923799, 833453]",
+    "consequence": "arrivées : 77855",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        30,
+        923799,
+        833453
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      77855
+    ],
+    "poids": 77855,
+    "vers": "La Solde",
+    "destination": 115,
+    "detail": "accueil",
+    "origine": "Le Grand Van",
+    "source": 107,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-492d9931d7964382",
+    "annee": -2880,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 80,
+    "region": 12,
+    "lieu": "Les-Seuils",
+    "acteur": "Défilés du Centre",
+    "type": "front",
+    "titre": "Guerre / front · Les-Seuils",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.0]",
+    "consequence": "détenteurs avant/après : [2, 13]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        8,
+        0.0
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        2,
+        13
+      ]
+    ],
+    "poids": 8.0,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-2112990f80949e82",
+    "annee": -2870,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 61,
+    "region": 9,
+    "lieu": "Dune-des-Os",
+    "acteur": "Marches orientales",
+    "type": "fondation",
+    "titre": "Fondation · Dune-des-Os",
+    "cause": "bourg ≥ 10000 : [9588, 10531]",
+    "consequence": "habitants supplémentaires : 943",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9588,
+        10531
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      943
+    ],
+    "poids": 10531,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-a0dcd5cca229a40f",
+    "annee": -2780,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 32,
+    "region": 4,
+    "lieu": "Haut-Sève",
+    "acteur": "Forêts anciennes",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Haut-Sève",
+    "cause": "indice de traces ≥ 1 : [0.989242, 1.018987]",
+    "consequence": "prélèvement local : 9255990",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.989242,
+        1.018987
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      9255990
+    ],
+    "poids": 9255990,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-df1be995ec095303",
+    "annee": -2780,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "commerce",
+    "titre": "Essor commercial · Sylvaën",
+    "cause": "rations sur la route ≥ ×1,50 : [4586, 28972]",
+    "consequence": "gain (rations) : 24386",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        4586,
+        28972
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      24386
+    ],
+    "poids": 24386,
+    "vers": "Les-Fougères",
+    "destination": 30,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-ecd3f1d7ab483116",
+    "annee": -2720,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 56,
+    "region": 9,
+    "lieu": "Vauriac",
+    "acteur": "Marches orientales",
+    "type": "commerce",
+    "titre": "Essor commercial · Vauriac",
+    "cause": "rations sur la route ≥ ×1,50 : [4935, 29009]",
+    "consequence": "gain (rations) : 24074",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        4935,
+        29009
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      24074
+    ],
+    "poids": 24074,
+    "vers": "Le Comptoir",
+    "destination": 49,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-76fbcc0987307e21",
+    "annee": -2470,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "epidemie",
+    "titre": "Épidémie · Trois-Piles",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [2175.6506, 0.012646]",
+    "consequence": "décès épidémiques : 75051",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        2175.6506,
+        0.012646
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      75051
+    ],
+    "poids": 75051,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-e1b0268e1d0508fb",
+    "annee": -2410,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 33,
+    "region": 5,
+    "lieu": "Zahir",
+    "acteur": "Oasis du Sud",
+    "type": "technique",
+    "titre": "Essor technique · moulin · Zahir",
+    "cause": "adoption ≥ 0.5 : [0.45042, 0.58512]",
+    "consequence": "points gagnés : 13.47",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.45042,
+        0.58512
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      13.47
+    ],
+    "poids": 0.1347,
+    "vers": null,
+    "destination": null,
+    "detail": "moulin",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-64545f3b163b47f5",
+    "annee": -2390,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 89,
+    "region": 13,
+    "lieu": "La-Césure",
+    "acteur": "Ligue des bateliers",
+    "type": "fondation",
+    "titre": "Fondation · La-Césure",
+    "cause": "bourg ≥ 10000 : [9812, 10895]",
+    "consequence": "habitants supplémentaires : 1083",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9812,
+        10895
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      1083
+    ],
+    "poids": 10895,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-5761ac17bc4dd73e",
+    "annee": -2370,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 34,
+    "region": 5,
+    "lieu": "Miraj",
+    "acteur": "Oasis du Sud",
+    "type": "technique",
+    "titre": "Essor technique · moulin · Miraj",
+    "cause": "adoption ≥ 0.5 : [0.3935, 0.52728]",
+    "consequence": "points gagnés : 13.378",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.3935,
+        0.52728
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      13.378
+    ],
+    "poids": 0.13378,
+    "vers": null,
+    "destination": null,
+    "detail": "moulin",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-05989185233cfccd",
+    "annee": -2360,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 12,
+    "region": 2,
+    "lieu": "Laitier-Noir",
+    "acteur": "Mines du Nord",
+    "type": "commerce",
+    "titre": "Essor commercial · Laitier-Noir",
+    "cause": "rations sur la route ≥ ×1,50 : [4342, 32651]",
+    "consequence": "gain (rations) : 28309",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        4342,
+        32651
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      28309
+    ],
+    "poids": 28309,
+    "vers": "Skarheim",
+    "destination": 79,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-bcafd86b92f33989",
+    "annee": -2350,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 106,
+    "region": 15,
+    "lieu": "Nacreval",
+    "acteur": "Maisons du parchemin",
+    "type": "fondation",
+    "titre": "Fondation · Nacreval",
+    "cause": "bourg ≥ 10000 : [9986, 10311]",
+    "consequence": "habitants supplémentaires : 325",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9986,
+        10311
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      325
+    ],
+    "poids": 10311,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-203fd4e96976cc63",
+    "annee": -2340,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "infiltration",
+    "titre": "Infiltration révélée · Le Grand Van",
+    "cause": "indice de traces ≥ 1 : [0.99812, 1.007706]",
+    "consequence": "prélèvement local : 6639410",
+    "mesure": [
+      "indice de traces ≥ 1",
+      [
+        0.99812,
+        1.007706
+      ]
+    ],
+    "effet": [
+      "prélèvement local",
+      6639410
+    ],
+    "poids": 6639410,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0ccc476ae5bbb62d",
+    "annee": -2210,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "succession",
+    "titre": "Succession politique · conseil · Trois-Piles",
+    "cause": "tirage de décès < risque : [0.2576978674726742, 0.5369869316887719]",
+    "consequence": "mandat clos (ans) : 110",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.2576978674726742,
+        0.5369869316887719
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      110
+    ],
+    "poids": 110,
+    "vers": null,
+    "destination": null,
+    "detail": "conseil",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-820b33b0deb8629e",
+    "annee": -2100,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "epidemie",
+    "titre": "Épidémie · Le Grand Van",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [2557.1279, 0.011187]",
+    "consequence": "décès épidémiques : 85548",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        2557.1279,
+        0.011187
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      85548
+    ],
+    "poids": 85548,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-d964b2a81b276bef",
+    "annee": -2090,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 76,
+    "region": 11,
+    "lieu": "Chambre-Vide",
+    "acteur": "Plaine des Poètes",
+    "type": "fondation",
+    "titre": "Fondation · Chambre-Vide",
+    "cause": "bourg ≥ 10000 : [9991, 10292]",
+    "consequence": "habitants supplémentaires : 301",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9991,
+        10292
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      301
+    ],
+    "poids": 10292,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-42d3ee857bd50967",
+    "annee": -2000,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 78,
+    "region": 12,
+    "lieu": "Le Nœud",
+    "acteur": "Défilés du Centre",
+    "type": "front",
+    "titre": "Guerre / front · Le Nœud",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [7, 0.048]",
+    "consequence": "détenteurs avant/après : [2, 12]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        7,
+        0.048
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        2,
+        12
+      ]
+    ],
+    "poids": 8.0,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -2000,
+        "bassin": 78,
+        "lieu": "Le Nœud",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            7,
+            0.048
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            2,
+            12
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [7, 0.048]",
+        "consequence": "détenteurs avant/après : [2, 12]"
+      },
+      {
+        "annee": -1990,
+        "bassin": 87,
+        "lieu": "Le-Revers",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            4,
+            0.00489
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            2,
+            12
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [4, 0.00489]",
+        "consequence": "détenteurs avant/après : [2, 12]"
+      },
+      {
+        "annee": -1980,
+        "bassin": 85,
+        "lieu": "Le-Pli",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            6,
+            0.01228
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            2,
+            12
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [6, 0.01228]",
+        "consequence": "détenteurs avant/après : [2, 12]"
+      },
+      {
+        "annee": -1970,
+        "bassin": 80,
+        "lieu": "Les-Seuils",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            8,
+            0.0
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            13,
+            12
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [8, 0.0]",
+        "consequence": "détenteurs avant/après : [13, 12]"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-8026a303eb3e2a24",
+    "annee": -1990,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 10,
+    "region": 2,
+    "lieu": "Karak-Dûn",
+    "acteur": "Mines du Nord",
+    "type": "succession",
+    "titre": "Succession politique · forum des clans · Karak-Dûn",
+    "cause": "tirage de décès < risque : [0.28523047396628853, 0.5639507136784643]",
+    "consequence": "mandat clos (ans) : 120",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.28523047396628853,
+        0.5639507136784643
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      120
+    ],
+    "poids": 120,
+    "vers": null,
+    "destination": null,
+    "detail": "forum des clans",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-50c70dbd4feb71a9",
+    "annee": -1940,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "epuisement",
+    "titre": "Épuisement · 334 · sel · Le Grand Van",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [2080, 540, 154]",
+    "consequence": "années restantes : 3.506",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        2080,
+        540,
+        154
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      3.506
+    ],
+    "poids": 154,
+    "vers": null,
+    "destination": null,
+    "detail": "334 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-e6e986030555bd26",
+    "annee": -1860,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "epidemie",
+    "titre": "Épidémie · Trois-Piles",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [2439.5422, 0.015956]",
+    "consequence": "décès épidémiques : 82559",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        2439.5422,
+        0.015956
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      82559
+    ],
+    "poids": 82559,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-6daebd2c79237d01",
+    "annee": -1830,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 0,
+    "region": 0,
+    "lieu": "Aethelar",
+    "acteur": "Plateau lumineux",
+    "type": "epidemie",
+    "titre": "Épidémie · Aethelar",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [2398.8553, 0.012057]",
+    "consequence": "décès épidémiques : 74847",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        2398.8553,
+        0.012057
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      74847
+    ],
+    "poids": 74847,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -1830,
+        "bassin": 0,
+        "lieu": "Aethelar",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            2398.8553,
+            0.012057
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          74847
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [2398.8553, 0.012057]",
+        "consequence": "décès épidémiques : 74847"
+      },
+      {
+        "annee": -1820,
+        "bassin": 2,
+        "lieu": "Clairvahl",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            1665.3778,
+            0.109415
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          46672
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [1665.3778, 0.109415]",
+        "consequence": "décès épidémiques : 46672"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-514e31ef459fa070",
+    "annee": -1800,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 0,
+    "region": 0,
+    "lieu": "Aethelar",
+    "acteur": "Plateau lumineux",
+    "type": "epuisement",
+    "titre": "Épuisement · 16 · sel · Aethelar",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [2028, 818, 121]",
+    "consequence": "années restantes : 6.76",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        2028,
+        818,
+        121
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      6.76
+    ],
+    "poids": 121,
+    "vers": null,
+    "destination": null,
+    "detail": "16 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-66eecaa28f772c61",
+    "annee": -1780,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 100,
+    "region": 14,
+    "lieu": "Les-Sept-Feux",
+    "acteur": "Remonte des plaines",
+    "type": "fondation",
+    "titre": "Fondation · Les-Sept-Feux",
+    "cause": "bourg ≥ 10000 : [9860, 10416]",
+    "consequence": "habitants supplémentaires : 556",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9860,
+        10416
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      556
+    ],
+    "poids": 10416,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-32e363581c743ad3",
+    "annee": -1700,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "famine",
+    "titre": "Famine · Sylvaën",
+    "cause": "population > 1,1 × récolte : [4303334, 2534957]",
+    "consequence": "décès de faim : 114300",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        4303334,
+        2534957
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      114300
+    ],
+    "poids": 114300,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-06f0c83ac77768b5",
+    "annee": -1650,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 27,
+    "region": 4,
+    "lieu": "Clairière-qui-parle",
+    "acteur": "Forêts anciennes",
+    "type": "famine",
+    "titre": "Famine · Clairière-qui-parle",
+    "cause": "population > 1,1 × récolte : [1184777, 837273]",
+    "consequence": "décès de faim : 20794",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        1184777,
+        837273
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      20794
+    ],
+    "poids": 117771,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -1650,
+        "bassin": 27,
+        "lieu": "Clairière-qui-parle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1184777,
+            837273
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          20794
+        ],
+        "cause": "population > 1,1 × récolte : [1184777, 837273]",
+        "consequence": "décès de faim : 20794"
+      },
+      {
+        "annee": -1640,
+        "bassin": 23,
+        "lieu": "Sylvaën",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            4401280,
+            2534964
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          117771
+        ],
+        "cause": "population > 1,1 × récolte : [4401280, 2534964]",
+        "consequence": "décès de faim : 117771"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-bff73fd7c994d435",
+    "annee": -1650,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 1,
+    "region": 0,
+    "lieu": "Solvère",
+    "acteur": "Plateau lumineux",
+    "type": "epidemie",
+    "titre": "Épidémie · Solvère",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [1056.1333, 0.091039]",
+    "consequence": "décès épidémiques : 9168",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        1056.1333,
+        0.091039
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      9168
+    ],
+    "poids": 76036,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -1650,
+        "bassin": 1,
+        "lieu": "Solvère",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            1056.1333,
+            0.091039
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          9168
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [1056.1333, 0.091039]",
+        "consequence": "décès épidémiques : 9168"
+      },
+      {
+        "annee": -1640,
+        "bassin": 0,
+        "lieu": "Aethelar",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            2376.3421,
+            0.01048
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          76036
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [2376.3421, 0.01048]",
+        "consequence": "décès épidémiques : 76036"
+      },
+      {
+        "annee": -1640,
+        "bassin": 4,
+        "lieu": "Luminia",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            1418.7333,
+            0.032648
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          26338
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [1418.7333, 0.032648]",
+        "consequence": "décès épidémiques : 26338"
+      },
+      {
+        "annee": -1630,
+        "bassin": 2,
+        "lieu": "Clairvahl",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            1719.8889,
+            0.018649
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          48170
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [1719.8889, 0.018649]",
+        "consequence": "décès épidémiques : 48170"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-c41d1b257be2f80d",
+    "annee": -1620,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 29,
+    "region": 4,
+    "lieu": "Saint-Aurèle",
+    "acteur": "Forêts anciennes",
+    "type": "commerce",
+    "titre": "Essor commercial · Saint-Aurèle",
+    "cause": "rations sur la route ≥ ×1,50 : [4887, 28114]",
+    "consequence": "gain (rations) : 23227",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        4887,
+        28114
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      23227
+    ],
+    "poids": 23227,
+    "vers": "Bassin-Vieux",
+    "destination": 54,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-9bb082f4ab7ede84",
+    "annee": -1590,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "epidemie",
+    "titre": "Épidémie · Le Grand Van",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [2570.1628, 0.009301]",
+    "consequence": "décès épidémiques : 87841",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        2570.1628,
+        0.009301
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      87841
+    ],
+    "poids": 87841,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-c84a1f36106911f5",
+    "annee": -1590,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 30,
+    "region": 4,
+    "lieu": "Les-Fougères",
+    "acteur": "Forêts anciennes",
+    "type": "famine",
+    "titre": "Famine · Les-Fougères",
+    "cause": "population > 1,1 × récolte : [1388491, 807272]",
+    "consequence": "décès de faim : 41746",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        1388491,
+        807272
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      41746
+    ],
+    "poids": 194855,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -1590,
+        "bassin": 30,
+        "lieu": "Les-Fougères",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1388491,
+            807272
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          41746
+        ],
+        "cause": "population > 1,1 × récolte : [1388491, 807272]",
+        "consequence": "décès de faim : 41746"
+      },
+      {
+        "annee": -1580,
+        "bassin": 23,
+        "lieu": "Sylvaën",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            4130279,
+            1746882
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          194855
+        ],
+        "cause": "population > 1,1 × récolte : [4130279, 1746882]",
+        "consequence": "décès de faim : 194855"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-9bcb677e60c5316f",
+    "annee": -1580,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "succession",
+    "titre": "Succession politique · conseil · Trois-Piles",
+    "cause": "tirage de décès < risque : [0.14522023740444023, 0.5369869316887719]",
+    "consequence": "mandat clos (ans) : 110",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.14522023740444023,
+        0.5369869316887719
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      110
+    ],
+    "poids": 110,
+    "vers": null,
+    "destination": null,
+    "detail": "conseil",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-26d8aef5d5fa5244",
+    "annee": -1540,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "famine",
+    "titre": "Famine · Sylvaën",
+    "cause": "population > 1,1 × récolte : [4157219, 2534975]",
+    "consequence": "décès de faim : 105497",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        4157219,
+        2534975
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      105497
+    ],
+    "poids": 105742,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -1540,
+        "bassin": 23,
+        "lieu": "Sylvaën",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            4157219,
+            2534975
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          105497
+        ],
+        "cause": "population > 1,1 × récolte : [4157219, 2534975]",
+        "consequence": "décès de faim : 105497"
+      },
+      {
+        "annee": -1530,
+        "bassin": 23,
+        "lieu": "Sylvaën",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            4073988,
+            2815370
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          105742
+        ],
+        "cause": "population > 1,1 × récolte : [4073988, 2815370]",
+        "consequence": "décès de faim : 105742"
+      },
+      {
+        "annee": -1530,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1717700,
+            1084530
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          48417
+        ],
+        "cause": "population > 1,1 × récolte : [1717700, 1084530]",
+        "consequence": "décès de faim : 48417"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-feb8e1b7b189b50a",
+    "annee": -1540,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 10,
+    "region": 2,
+    "lieu": "Karak-Dûn",
+    "acteur": "Mines du Nord",
+    "type": "succession",
+    "titre": "Succession politique · forum des clans · Karak-Dûn",
+    "cause": "tirage de décès < risque : [0.05828743324217078, 0.5639507136784643]",
+    "consequence": "mandat clos (ans) : 120",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.05828743324217078,
+        0.5639507136784643
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      120
+    ],
+    "poids": 120,
+    "vers": null,
+    "destination": null,
+    "detail": "forum des clans",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-e42fa4392b563f33",
+    "annee": -1520,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "epuisement",
+    "titre": "Épuisement · 283 · sel · Trois-Piles",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [1433, 323, 111]",
+    "consequence": "années restantes : 2.91",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        1433,
+        323,
+        111
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      2.91
+    ],
+    "poids": 111,
+    "vers": null,
+    "destination": null,
+    "detail": "283 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-11848f6a34c5e2cd",
+    "annee": -1450,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "famine",
+    "titre": "Famine · Trois-Piles",
+    "cause": "population > 1,1 × récolte : [2753585, 1477106]",
+    "consequence": "décès de faim : 102841",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        2753585,
+        1477106
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      102841
+    ],
+    "poids": 102841,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-dc67a501e2f981ac",
+    "annee": -1440,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "epidemie",
+    "titre": "Épidémie · Le Grand Van",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [2648.7093, 0.03333]",
+    "consequence": "décès épidémiques : 90786",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        2648.7093,
+        0.03333
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      90786
+    ],
+    "poids": 90786,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-853d461ea769b1c8",
+    "annee": -1390,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "epuisement",
+    "titre": "Épuisement · 280 · sel · Trois-Piles",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [1763, 693, 107]",
+    "consequence": "années restantes : 6.477",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        1763,
+        693,
+        107
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      6.477
+    ],
+    "poids": 107,
+    "vers": null,
+    "destination": null,
+    "detail": "280 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-f9709b21dfe50df6",
+    "annee": -1380,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 2,
+    "region": 0,
+    "lieu": "Clairvahl",
+    "acteur": "Plateau lumineux",
+    "type": "epuisement",
+    "titre": "Épuisement · 20 · sel · Clairvahl",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [1908, 838, 107]",
+    "consequence": "années restantes : 7.832",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        1908,
+        838,
+        107
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      7.832
+    ],
+    "poids": 107,
+    "vers": null,
+    "destination": null,
+    "detail": "20 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-708301bbfe6e0a7c",
+    "annee": -1370,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "epidemie",
+    "titre": "Épidémie · Le Grand Van",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [2603.1512, 0.01947]",
+    "consequence": "décès épidémiques : 88953",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        2603.1512,
+        0.01947
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      88953
+    ],
+    "poids": 88953,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-1d6d452742612b17",
+    "annee": -1340,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 56,
+    "region": 9,
+    "lieu": "Vauriac",
+    "acteur": "Marches orientales",
+    "type": "migration",
+    "titre": "Migration · accueil · Vauriac",
+    "cause": "excédent > 10 % ; années, capacité, population : [20, 1600008, 1423791]",
+    "consequence": "arrivées : 91742",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        20,
+        1600008,
+        1423791
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      91742
+    ],
+    "poids": 91742,
+    "vers": "Vauriac",
+    "destination": 56,
+    "detail": "accueil",
+    "origine": "Le Comptoir",
+    "source": 49,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-d8787a3a42075b16",
+    "annee": -1310,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 83,
+    "region": 12,
+    "lieu": "Véline",
+    "acteur": "Défilés du Centre",
+    "type": "fondation",
+    "titre": "Fondation · Véline",
+    "cause": "bourg ≥ 10000 : [9793, 10791]",
+    "consequence": "habitants supplémentaires : 998",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9793,
+        10791
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      998
+    ],
+    "poids": 10791,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-48a3f1dafc464e54",
+    "annee": -1290,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 77,
+    "region": 11,
+    "lieu": "Anaphore",
+    "acteur": "Plaine des Poètes",
+    "type": "commerce",
+    "titre": "Essor commercial · Anaphore",
+    "cause": "rations sur la route ≥ ×1,50 : [7130, 30746]",
+    "consequence": "gain (rations) : 23616",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        7130,
+        30746
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      23616
+    ],
+    "poids": 23616,
+    "vers": "Zahrâ",
+    "destination": 67,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-be61b682c85e4d48",
+    "annee": -1290,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "famine",
+    "titre": "Famine · Trois-Piles",
+    "cause": "population > 1,1 × récolte : [2740415, 1477107]",
+    "consequence": "décès de faim : 105487",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        2740415,
+        1477107
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      105487
+    ],
+    "poids": 105487,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -1290,
+        "bassin": 88,
+        "lieu": "Trois-Piles",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            2740415,
+            1477107
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          105487
+        ],
+        "cause": "population > 1,1 × récolte : [2740415, 1477107]",
+        "consequence": "décès de faim : 105487"
+      },
+      {
+        "annee": -1290,
+        "bassin": 90,
+        "lieu": "Brisecol",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            934283,
+            501778
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          36978
+        ],
+        "cause": "population > 1,1 × récolte : [934283, 501778]",
+        "consequence": "décès de faim : 36978"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-b3ee2d2829051e05",
+    "annee": -1280,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "commerce",
+    "titre": "Essor commercial · Le Grand Van",
+    "cause": "rations sur la route ≥ ×1,50 : [9462, 32723]",
+    "consequence": "gain (rations) : 23261",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        9462,
+        32723
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      23261
+    ],
+    "poids": 23261,
+    "vers": "Dahr",
+    "destination": 109,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0da7ef7168f0b1b5",
+    "annee": -1260,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "migration",
+    "titre": "Migration · accueil · Sylvaën",
+    "cause": "excédent > 10 % ; années, capacité, population : [100, 6244265, 5142358]",
+    "consequence": "arrivées : 90712",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        100,
+        6244265,
+        5142358
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      90712
+    ],
+    "poids": 90712,
+    "vers": "Sylvaën",
+    "destination": 23,
+    "detail": "accueil",
+    "origine": "Haut-Sève",
+    "source": 32,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-fc7a9b6c6d3dacad",
+    "annee": -1240,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 13,
+    "region": 2,
+    "lieu": "Contrejour",
+    "acteur": "Mines du Nord",
+    "type": "technique",
+    "titre": "Essor technique · assolement · Contrejour",
+    "cause": "adoption ≥ 0.5 : [0.46219, 0.59023]",
+    "consequence": "points gagnés : 12.804",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.46219,
+        0.59023
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      12.804
+    ],
+    "poids": 0.12804,
+    "vers": null,
+    "destination": null,
+    "detail": "assolement",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-c497dce1892971a2",
+    "annee": -1230,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 44,
+    "region": 7,
+    "lieu": "Port-Salé",
+    "acteur": "Cités astrologues",
+    "type": "technique",
+    "titre": "Essor technique · assolement · Port-Salé",
+    "cause": "adoption ≥ 0.5 : [0.42606, 0.55387]",
+    "consequence": "points gagnés : 12.781",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.42606,
+        0.55387
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      12.781
+    ],
+    "poids": 0.12781,
+    "vers": null,
+    "destination": null,
+    "detail": "assolement",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-3ed1d9e140eb6f63",
+    "annee": -1220,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 67,
+    "region": 10,
+    "lieu": "Zahrâ",
+    "acteur": "Cités libres",
+    "type": "technique",
+    "titre": "Essor technique · assolement · Zahrâ",
+    "cause": "adoption ≥ 0.5 : [0.48065, 0.6127]",
+    "consequence": "points gagnés : 13.205",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.48065,
+        0.6127
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      13.205
+    ],
+    "poids": 0.13205,
+    "vers": null,
+    "destination": null,
+    "detail": "assolement",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-60bd11bcbef0e007",
+    "annee": -1210,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 50,
+    "region": 8,
+    "lieu": "Racine-Blanche",
+    "acteur": "Comptoirs du Levant",
+    "type": "migration",
+    "titre": "Migration · accueil · Racine-Blanche",
+    "cause": "excédent > 10 % ; années, capacité, population : [30, 462426, 411646]",
+    "consequence": "arrivées : 90944",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        30,
+        462426,
+        411646
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      90944
+    ],
+    "poids": 90944,
+    "vers": "Racine-Blanche",
+    "destination": 50,
+    "detail": "accueil",
+    "origine": "Clairière-qui-parle",
+    "source": 27,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-30e3a875a7e98057",
+    "annee": -1190,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 37,
+    "region": 5,
+    "lieu": "Tel-Azir",
+    "acteur": "Oasis du Sud",
+    "type": "technique",
+    "titre": "Essor technique · assolement · Tel-Azir",
+    "cause": "adoption ≥ 0.5 : [0.461, 0.60765]",
+    "consequence": "points gagnés : 14.665",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.461,
+        0.60765
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      14.665
+    ],
+    "poids": 0.14665,
+    "vers": null,
+    "destination": null,
+    "detail": "assolement",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-5cbcad52ea805074",
+    "annee": -1190,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 43,
+    "region": 6,
+    "lieu": "Al-Sef",
+    "acteur": "Haut désert",
+    "type": "technique",
+    "titre": "Essor technique · assolement · Al-Sef",
+    "cause": "adoption ≥ 0.5 : [0.38004, 0.51207]",
+    "consequence": "points gagnés : 13.203",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.38004,
+        0.51207
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      13.203
+    ],
+    "poids": 0.13203,
+    "vers": null,
+    "destination": null,
+    "detail": "assolement",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-b7806648b58d71a4",
+    "annee": -1190,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 46,
+    "region": 7,
+    "lieu": "Zodiaque",
+    "acteur": "Cités astrologues",
+    "type": "technique",
+    "titre": "Essor technique · assolement · Zodiaque",
+    "cause": "adoption ≥ 0.5 : [0.37548, 0.50646]",
+    "consequence": "points gagnés : 13.098",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.37548,
+        0.50646
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      13.098
+    ],
+    "poids": 0.13098,
+    "vers": null,
+    "destination": null,
+    "detail": "assolement",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0ffc7c0206f30cdc",
+    "annee": -1170,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "epuisement",
+    "titre": "Épuisement · 89 · sel · Sylvaën",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [2700, 750, 195]",
+    "consequence": "années restantes : 3.846",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        2700,
+        750,
+        195
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      3.846
+    ],
+    "poids": 195,
+    "vers": null,
+    "destination": null,
+    "detail": "89 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-de91b577215bc202",
+    "annee": -1160,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 110,
+    "region": 17,
+    "lieu": "La Ponce",
+    "acteur": "Archipel brûlant",
+    "type": "migration",
+    "titre": "Migration · accueil · La Ponce",
+    "cause": "excédent > 10 % ; années, capacité, population : [50, 515691, 436360]",
+    "consequence": "arrivées : 119187",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        50,
+        515691,
+        436360
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      119187
+    ],
+    "poids": 119187,
+    "vers": "La Ponce",
+    "destination": 110,
+    "detail": "accueil",
+    "origine": "Port-Salé",
+    "source": 44,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-c9fead4789679146",
+    "annee": -1150,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 33,
+    "region": 5,
+    "lieu": "Zahir",
+    "acteur": "Oasis du Sud",
+    "type": "technique",
+    "titre": "Essor technique · assolement · Zahir",
+    "cause": "adoption ≥ 0.5 : [0.47292, 0.62183]",
+    "consequence": "points gagnés : 14.891",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.47292,
+        0.62183
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      14.891
+    ],
+    "poids": 0.14891,
+    "vers": null,
+    "destination": null,
+    "detail": "assolement",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-a674f9afee57ac5d",
+    "annee": -1140,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 39,
+    "region": 6,
+    "lieu": "Les Perchoirs",
+    "acteur": "Haut désert",
+    "type": "technique",
+    "titre": "Essor technique · assolement · Les Perchoirs",
+    "cause": "adoption ≥ 0.5 : [0.4667, 0.60017]",
+    "consequence": "points gagnés : 13.347",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.4667,
+        0.60017
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      13.347
+    ],
+    "poids": 0.13347,
+    "vers": null,
+    "destination": null,
+    "detail": "assolement",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-0ce5e036488045e0",
+    "annee": -1130,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 49,
+    "region": 8,
+    "lieu": "Le Comptoir",
+    "acteur": "Comptoirs du Levant",
+    "type": "migration",
+    "titre": "Migration · accueil · Le Comptoir",
+    "cause": "excédent > 10 % ; années, capacité, population : [170, 1332770, 1201459]",
+    "consequence": "arrivées : 71649",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        170,
+        1332770,
+        1201459
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      71649
+    ],
+    "poids": 71649,
+    "vers": "Le Comptoir",
+    "destination": 49,
+    "detail": "accueil",
+    "origine": "Mont-des-Fièvres",
+    "source": 55,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-7df33a043c93abca",
+    "annee": -1110,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "epuisement",
+    "titre": "Épuisement · 76 · fer · Sylvaën",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [2994, 1284, 171]",
+    "consequence": "années restantes : 7.509",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        2994,
+        1284,
+        171
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      7.509
+    ],
+    "poids": 171,
+    "vers": null,
+    "destination": null,
+    "detail": "76 · fer",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-8be51f3bb3cf9a37",
+    "annee": -1110,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "technique",
+    "titre": "Essor technique · assolement · Le Grand Van",
+    "cause": "adoption ≥ 0.5 : [0.38774, 0.52164]",
+    "consequence": "points gagnés : 13.39",
+    "mesure": [
+      "adoption ≥ 0.5",
+      [
+        0.38774,
+        0.52164
+      ]
+    ],
+    "effet": [
+      "points gagnés",
+      13.39
+    ],
+    "poids": 0.1339,
+    "vers": null,
+    "destination": null,
+    "detail": "assolement",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-8cfb3a4ddb4df54e",
+    "annee": -1080,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 100,
+    "region": 14,
+    "lieu": "Les-Sept-Feux",
+    "acteur": "Remonte des plaines",
+    "type": "migration",
+    "titre": "Migration · accueil · Les-Sept-Feux",
+    "cause": "excédent > 10 % ; années, capacité, population : [200, 685135, 619258]",
+    "consequence": "arrivées : 69484",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        200,
+        685135,
+        619258
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      69484
+    ],
+    "poids": 69484,
+    "vers": "Les-Sept-Feux",
+    "destination": 100,
+    "detail": "accueil",
+    "origine": "Lait-Noir",
+    "source": 97,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-db7e7ee2cf148bbe",
+    "annee": -1040,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 91,
+    "region": 13,
+    "lieu": "Le-Refrain",
+    "acteur": "Ligue des bateliers",
+    "type": "migration",
+    "titre": "Migration · accueil · Le-Refrain",
+    "cause": "excédent > 10 % ; années, capacité, population : [120, 1523069, 1348628]",
+    "consequence": "arrivées : 129030",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        120,
+        1523069,
+        1348628
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      129030
+    ],
+    "poids": 129030,
+    "vers": "Le-Refrain",
+    "destination": 91,
+    "detail": "accueil",
+    "origine": "Trois-Piles",
+    "source": 88,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-fcbf004cd636b656",
+    "annee": -1000,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 49,
+    "region": 8,
+    "lieu": "Le Comptoir",
+    "acteur": "Comptoirs du Levant",
+    "type": "epuisement",
+    "titre": "Épuisement · 172 · sel · Le Comptoir",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [2000, 820, 118]",
+    "consequence": "années restantes : 6.949",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        2000,
+        820,
+        118
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      6.949
+    ],
+    "poids": 118,
+    "vers": null,
+    "destination": null,
+    "detail": "172 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-13be9f78d03dd5e8",
+    "annee": -990,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 32,
+    "region": 4,
+    "lieu": "Haut-Sève",
+    "acteur": "Forêts anciennes",
+    "type": "famine",
+    "titre": "Famine · Haut-Sève",
+    "cause": "population > 1,1 × récolte : [2770285, 1176043]",
+    "consequence": "décès de faim : 107993",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        2770285,
+        1176043
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      107993
+    ],
+    "poids": 107993,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -990,
+        "bassin": 32,
+        "lieu": "Haut-Sève",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            2770285,
+            1176043
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          107993
+        ],
+        "cause": "population > 1,1 × récolte : [2770285, 1176043]",
+        "consequence": "décès de faim : 107993"
+      },
+      {
+        "annee": -990,
+        "bassin": 31,
+        "lieu": "Vingt-Voiles",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1232804,
+            776983
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          25413
+        ],
+        "cause": "population > 1,1 × récolte : [1232804, 776983]",
+        "consequence": "décès de faim : 25413"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-1d7d772ad8e931b6",
+    "annee": -980,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "migration",
+    "titre": "Migration · accueil · Trois-Piles",
+    "cause": "excédent > 10 % ; années, capacité, population : [50, 3933178, 3342520]",
+    "consequence": "arrivées : 84753",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        50,
+        3933178,
+        3342520
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      84753
+    ],
+    "poids": 84753,
+    "vers": "Trois-Piles",
+    "destination": 88,
+    "detail": "accueil",
+    "origine": "Octave",
+    "source": 92,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-ba6ad4a294fde84a",
+    "annee": -910,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "epuisement",
+    "titre": "Épuisement · 281 · sel · Trois-Piles",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [2283, 1083, 120]",
+    "consequence": "années restantes : 9.025",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        2283,
+        1083,
+        120
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      9.025
+    ],
+    "poids": 120,
+    "vers": null,
+    "destination": null,
+    "detail": "281 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-de7edddd36a4f171",
+    "annee": -910,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "migration",
+    "titre": "Migration · accueil · Trois-Piles",
+    "cause": "excédent > 10 % ; années, capacité, population : [120, 3933367, 3523336]",
+    "consequence": "arrivées : 80168",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        120,
+        3933367,
+        3523336
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      80168
+    ],
+    "poids": 80168,
+    "vers": "Trois-Piles",
+    "destination": 88,
+    "detail": "accueil",
+    "origine": "Octave",
+    "source": 92,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-6a5329ed18a94c18",
+    "annee": -900,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "epidemie",
+    "titre": "Épidémie · Le Grand Van",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [3619.3023, 0.009077]",
+    "consequence": "décès épidémiques : 109286",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        3619.3023,
+        0.009077
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      109286
+    ],
+    "poids": 109286,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-5ebcf897a1c4fb55",
+    "annee": -890,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 49,
+    "region": 8,
+    "lieu": "Le Comptoir",
+    "acteur": "Comptoirs du Levant",
+    "type": "epuisement",
+    "titre": "Épuisement · 171 · sel · Le Comptoir",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [2060, 840, 122]",
+    "consequence": "années restantes : 6.885",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        2060,
+        840,
+        122
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      6.885
+    ],
+    "poids": 122,
+    "vers": null,
+    "destination": null,
+    "detail": "171 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-63e111dc1613e4cb",
+    "annee": -860,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 12,
+    "region": 2,
+    "lieu": "Laitier-Noir",
+    "acteur": "Mines du Nord",
+    "type": "commerce",
+    "titre": "Essor commercial · Laitier-Noir",
+    "cause": "rations sur la route ≥ ×1,50 : [7546, 32651]",
+    "consequence": "gain (rations) : 25105",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        7546,
+        32651
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      25105
+    ],
+    "poids": 25105,
+    "vers": "Skarheim",
+    "destination": 79,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-222d19dc0a08742d",
+    "annee": -720,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "succession",
+    "titre": "Succession politique · conseil · Trois-Piles",
+    "cause": "tirage de décès < risque : [0.4980769366295331, 0.5083558025390349]",
+    "consequence": "mandat clos (ans) : 100",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.4980769366295331,
+        0.5083558025390349
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      100
+    ],
+    "poids": 100,
+    "vers": null,
+    "destination": null,
+    "detail": "conseil",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-5447151bd307555c",
+    "annee": -720,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 37,
+    "region": 5,
+    "lieu": "Tel-Azir",
+    "acteur": "Oasis du Sud",
+    "type": "fondation",
+    "titre": "Fondation · Tel-Azir",
+    "cause": "bourg ≥ 10000 : [9025, 10540]",
+    "consequence": "habitants supplémentaires : 1515",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9025,
+        10540
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      1515
+    ],
+    "poids": 10540,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-62bd223e604b0e86",
+    "annee": -660,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "commerce",
+    "titre": "Essor commercial · Sylvaën",
+    "cause": "rations sur la route ≥ ×1,50 : [5444, 28972]",
+    "consequence": "gain (rations) : 23528",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        5444,
+        28972
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      23528
+    ],
+    "poids": 23528,
+    "vers": "Les-Fougères",
+    "destination": 30,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-35a4434722237996",
+    "annee": -630,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 38,
+    "region": 5,
+    "lieu": "Zouraq",
+    "acteur": "Oasis du Sud",
+    "type": "fondation",
+    "titre": "Fondation · Zouraq",
+    "cause": "bourg ≥ 10000 : [9343, 10389]",
+    "consequence": "habitants supplémentaires : 1046",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9343,
+        10389
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      1046
+    ],
+    "poids": 10389,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-954d5ca384c1bc23",
+    "annee": -580,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 23,
+    "region": 4,
+    "lieu": "Sylvaën",
+    "acteur": "Forêts anciennes",
+    "type": "commerce",
+    "titre": "Essor commercial · Sylvaën",
+    "cause": "rations sur la route ≥ ×1,50 : [7595, 30161]",
+    "consequence": "gain (rations) : 22566",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        7595,
+        30161
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      22566
+    ],
+    "poids": 22566,
+    "vers": "La-Trame",
+    "destination": 28,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-cbf6f3c9e9d60d97",
+    "annee": -560,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 55,
+    "region": 8,
+    "lieu": "Mont-des-Fièvres",
+    "acteur": "Comptoirs du Levant",
+    "type": "epuisement",
+    "titre": "Épuisement · 169 · sel · Mont-des-Fièvres",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [1560, 490, 107]",
+    "consequence": "années restantes : 4.579",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        1560,
+        490,
+        107
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      4.579
+    ],
+    "poids": 107,
+    "vers": null,
+    "destination": null,
+    "detail": "169 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-12069a4c745a7bd7",
+    "annee": -490,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 0,
+    "region": 0,
+    "lieu": "Aethelar",
+    "acteur": "Plateau lumineux",
+    "type": "succession",
+    "titre": "Succession politique · élection du couple · Aethelar",
+    "cause": "tirage de décès < risque : [0.19185092313695407, 0.5083558025390349]",
+    "consequence": "mandat clos (ans) : 100",
+    "mesure": [
+      "tirage de décès < risque",
+      [
+        0.19185092313695407,
+        0.5083558025390349
+      ]
+    ],
+    "effet": [
+      "mandat clos (ans)",
+      100
+    ],
+    "poids": 100,
+    "vers": null,
+    "destination": null,
+    "detail": "élection du couple",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-55348c3f398a47be",
+    "annee": -410,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 96,
+    "region": 14,
+    "lieu": "La-Pesée",
+    "acteur": "Remonte des plaines",
+    "type": "commerce",
+    "titre": "Essor commercial · La-Pesée",
+    "cause": "rations sur la route ≥ ×1,50 : [4854, 27573]",
+    "consequence": "gain (rations) : 22719",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        4854,
+        27573
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      22719
+    ],
+    "poids": 22719,
+    "vers": "Marchegrise",
+    "destination": 98,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-f7af35f369d7f758",
+    "annee": -350,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 44,
+    "region": 7,
+    "lieu": "Port-Salé",
+    "acteur": "Cités astrologues",
+    "type": "famine",
+    "titre": "Famine · Port-Salé",
+    "cause": "population > 1,1 × récolte : [1753062, 258252]",
+    "consequence": "décès de faim : 110685",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        1753062,
+        258252
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      110685
+    ],
+    "poids": 110685,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-a6feb2d19e27f4d5",
+    "annee": -310,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "famine",
+    "titre": "Famine · Trois-Piles",
+    "cause": "population > 1,1 × récolte : [3807605, 2051537]",
+    "consequence": "décès de faim : 129466",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        3807605,
+        2051537
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      129466
+    ],
+    "poids": 129466,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -310,
+        "bassin": 88,
+        "lieu": "Trois-Piles",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            3807605,
+            2051537
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          129466
+        ],
+        "cause": "population > 1,1 × récolte : [3807605, 2051537]",
+        "consequence": "décès de faim : 129466"
+      },
+      {
+        "annee": -310,
+        "bassin": 89,
+        "lieu": "La-Césure",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            721300,
+            407116
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          20853
+        ],
+        "cause": "population > 1,1 × récolte : [721300, 407116]",
+        "consequence": "décès de faim : 20853"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-026516cabc84475c",
+    "annee": -240,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "epidemie",
+    "titre": "Épidémie · Le Grand Van",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [4311.3488, 0.013109]",
+    "consequence": "décès épidémiques : 126710",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        4311.3488,
+        0.013109
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      126710
+    ],
+    "poids": 126710,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-977cdb56a9125602",
+    "annee": -210,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 70,
+    "region": 10,
+    "lieu": "Orsenne",
+    "acteur": "Cités libres",
+    "type": "epidemie",
+    "titre": "Épidémie · Orsenne",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [1244.56, 0.014956]",
+    "consequence": "décès épidémiques : 35307",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        1244.56,
+        0.014956
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      35307
+    ],
+    "poids": 69301,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -210,
+        "bassin": 70,
+        "lieu": "Orsenne",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            1244.56,
+            0.014956
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          35307
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [1244.56, 0.014956]",
+        "consequence": "décès épidémiques : 35307"
+      },
+      {
+        "annee": -200,
+        "bassin": 65,
+        "lieu": "Pont-aux-Cendres",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            2718.8,
+            0.010792
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          69301
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [2718.8, 0.010792]",
+        "consequence": "décès épidémiques : 69301"
+      },
+      {
+        "annee": -190,
+        "bassin": 67,
+        "lieu": "Zahrâ",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            1952.8182,
+            0.013892
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          23725
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [1952.8182, 0.013892]",
+        "consequence": "décès épidémiques : 23725"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-b76d69ca1a4c1736",
+    "annee": -190,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 48,
+    "region": 7,
+    "lieu": "Cale-des-Astres",
+    "acteur": "Cités astrologues",
+    "type": "fondation",
+    "titre": "Fondation · Cale-des-Astres",
+    "cause": "bourg ≥ 10000 : [9980, 10342]",
+    "consequence": "habitants supplémentaires : 362",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9980,
+        10342
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      362
+    ],
+    "poids": 10342,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-58ad7b6e84c59073",
+    "annee": -170,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 28,
+    "region": 4,
+    "lieu": "La-Trame",
+    "acteur": "Forêts anciennes",
+    "type": "commerce",
+    "titre": "Essor commercial · La-Trame",
+    "cause": "rations sur la route ≥ ×1,50 : [4704, 30161]",
+    "consequence": "gain (rations) : 25457",
+    "mesure": [
+      "rations sur la route ≥ ×1,50",
+      [
+        4704,
+        30161
+      ]
+    ],
+    "effet": [
+      "gain (rations)",
+      25457
+    ],
+    "poids": 25457,
+    "vers": "Sylvaën",
+    "destination": 23,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-d84703093e71eaba",
+    "annee": -150,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 68,
+    "region": 10,
+    "lieu": "La-Tresse",
+    "acteur": "Cités libres",
+    "type": "fondation",
+    "titre": "Fondation · La-Tresse",
+    "cause": "bourg ≥ 10000 : [9283, 10931]",
+    "consequence": "habitants supplémentaires : 1648",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9283,
+        10931
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      1648
+    ],
+    "poids": 10931,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-a0cf36af37934920",
+    "annee": -140,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 99,
+    "region": 14,
+    "lieu": "Rougeval",
+    "acteur": "Remonte des plaines",
+    "type": "fondation",
+    "titre": "Fondation · Rougeval",
+    "cause": "bourg ≥ 10000 : [9915, 10466]",
+    "consequence": "habitants supplémentaires : 551",
+    "mesure": [
+      "bourg ≥ 10000",
+      [
+        9915,
+        10466
+      ]
+    ],
+    "effet": [
+      "habitants supplémentaires",
+      551
+    ],
+    "poids": 10466,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-cfdac75adcf92df8",
+    "annee": -110,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 0,
+    "region": 0,
+    "lieu": "Aethelar",
+    "acteur": "Plateau lumineux",
+    "type": "epidemie",
+    "titre": "Épidémie · Aethelar",
+    "cause": "densité, échanges/tête ≥ [350, 0.009] : [3994.4474, 0.015071]",
+    "consequence": "décès épidémiques : 101851",
+    "mesure": [
+      "densité, échanges/tête ≥ [350, 0.009]",
+      [
+        3994.4474,
+        0.015071
+      ]
+    ],
+    "effet": [
+      "décès épidémiques",
+      101851
+    ],
+    "poids": 101851,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -110,
+        "bassin": 0,
+        "lieu": "Aethelar",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            3994.4474,
+            0.015071
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          101851
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [3994.4474, 0.015071]",
+        "consequence": "décès épidémiques : 101851"
+      },
+      {
+        "annee": -100,
+        "bassin": 4,
+        "lieu": "Luminia",
+        "mesure": [
+          "densité, échanges/tête ≥ [350, 0.009]",
+          [
+            2573.6,
+            0.045003
+          ]
+        ],
+        "effet": [
+          "décès épidémiques",
+          39636
+        ],
+        "cause": "densité, échanges/tête ≥ [350, 0.009] : [2573.6, 0.045003]",
+        "consequence": "décès épidémiques : 39636"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-97da11468c4a1a20",
+    "annee": -70,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 88,
+    "region": 13,
+    "lieu": "Trois-Piles",
+    "acteur": "Ligue des bateliers",
+    "type": "famine",
+    "titre": "Famine · Trois-Piles",
+    "cause": "population > 1,1 × récolte : [3717317, 2082477]",
+    "consequence": "décès de faim : 107445",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        3717317,
+        2082477
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      107445
+    ],
+    "poids": 107445,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-ed9b52af177355bb",
+    "annee": -60,
+    "ere": "L’Âge antique et l’infiltration",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "famine",
+    "titre": "Famine · Le Grand Van",
+    "cause": "population > 1,1 × récolte : [3747283, 1347301]",
+    "consequence": "décès de faim : 161233",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        3747283,
+        1347301
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      161233
+    ],
+    "poids": 161233,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-51a238c49502181a",
+    "annee": -15,
+    "ere": "Les Premières Guerres Tisserrandes",
+    "bassin": 49,
+    "region": 8,
+    "lieu": "Le Comptoir",
+    "acteur": "Comptoirs du Levant",
+    "type": "epuisement",
+    "titre": "Épuisement · 170 · sel · Le Comptoir",
+    "cause": "réserve < 10 ans ; stock initial, final, débit/an : [1880, 1235, 129]",
+    "consequence": "années restantes : 9.574",
+    "mesure": [
+      "réserve < 10 ans ; stock initial, final, débit/an",
+      [
+        1880,
+        1235,
+        129
+      ]
+    ],
+    "effet": [
+      "années restantes",
+      9.574
+    ],
+    "poids": 129,
+    "vers": null,
+    "destination": null,
+    "detail": "170 · sel",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-f4b5fc08cf36a242",
+    "annee": -15,
+    "ere": "Les Premières Guerres Tisserrandes",
+    "bassin": 28,
+    "region": 4,
+    "lieu": "La-Trame",
+    "acteur": "Forêts anciennes",
+    "type": "famine",
+    "titre": "Famine · La-Trame",
+    "cause": "population > 1,1 × récolte : [2502223, 1827043]",
+    "consequence": "décès de faim : 58125",
+    "mesure": [
+      "population > 1,1 × récolte",
+      [
+        2502223,
+        1827043
+      ]
+    ],
+    "effet": [
+      "décès de faim",
+      58125
+    ],
+    "poids": 124415,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -15,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            2502223,
+            1827043
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          58125
+        ],
+        "cause": "population > 1,1 × récolte : [2502223, 1827043]",
+        "consequence": "décès de faim : 58125"
+      },
+      {
+        "annee": -15,
+        "bassin": 29,
+        "lieu": "Saint-Aurèle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            2084297,
+            1521462
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          48457
+        ],
+        "cause": "population > 1,1 × récolte : [2084297, 1521462]",
+        "consequence": "décès de faim : 48457"
+      },
+      {
+        "annee": -15,
+        "bassin": 27,
+        "lieu": "Clairière-qui-parle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1656406,
+            1214269
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          38047
+        ],
+        "cause": "population > 1,1 × récolte : [1656406, 1214269]",
+        "consequence": "décès de faim : 38047"
+      },
+      {
+        "annee": -15,
+        "bassin": 31,
+        "lieu": "Vingt-Voiles",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1408352,
+            1025447
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          32971
+        ],
+        "cause": "population > 1,1 × récolte : [1408352, 1025447]",
+        "consequence": "décès de faim : 32971"
+      },
+      {
+        "annee": -15,
+        "bassin": 25,
+        "lieu": "Ormaie",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1321266,
+            959865
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          31125
+        ],
+        "cause": "population > 1,1 × récolte : [1321266, 959865]",
+        "consequence": "décès de faim : 31125"
+      },
+      {
+        "annee": -15,
+        "bassin": 26,
+        "lieu": "Vert-Profond",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1335527,
+            1191096
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          12437
+        ],
+        "cause": "population > 1,1 × récolte : [1335527, 1191096]",
+        "consequence": "décès de faim : 12437"
+      },
+      {
+        "annee": -14,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            2445319,
+            1827043
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          53339
+        ],
+        "cause": "population > 1,1 × récolte : [2445319, 1827043]",
+        "consequence": "décès de faim : 53339"
+      },
+      {
+        "annee": -14,
+        "bassin": 29,
+        "lieu": "Saint-Aurèle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            2036855,
+            1521462
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          44463
+        ],
+        "cause": "population > 1,1 × récolte : [2036855, 1521462]",
+        "consequence": "décès de faim : 44463"
+      },
+      {
+        "annee": -14,
+        "bassin": 27,
+        "lieu": "Clairière-qui-parle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1619150,
+            1214269
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          34928
+        ],
+        "cause": "population > 1,1 × récolte : [1619150, 1214269]",
+        "consequence": "décès de faim : 34928"
+      },
+      {
+        "annee": -14,
+        "bassin": 31,
+        "lieu": "Vingt-Voiles",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1376079,
+            1025447
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          30249
+        ],
+        "cause": "population > 1,1 × récolte : [1376079, 1025447]",
+        "consequence": "décès de faim : 30249"
+      },
+      {
+        "annee": -14,
+        "bassin": 25,
+        "lieu": "Ormaie",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1290805,
+            959867
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          28550
+        ],
+        "cause": "population > 1,1 × récolte : [1290805, 959867]",
+        "consequence": "décès de faim : 28550"
+      },
+      {
+        "annee": -14,
+        "bassin": 26,
+        "lieu": "Vert-Profond",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1323556,
+            1191096
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          11410
+        ],
+        "cause": "population > 1,1 × récolte : [1323556, 1191096]",
+        "consequence": "décès de faim : 11410"
+      },
+      {
+        "annee": -13,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            2393234,
+            1827043
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          48843
+        ],
+        "cause": "population > 1,1 × récolte : [2393234, 1827043]",
+        "consequence": "décès de faim : 48843"
+      },
+      {
+        "annee": -13,
+        "bassin": 29,
+        "lieu": "Saint-Aurèle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1993431,
+            1521462
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          40716
+        ],
+        "cause": "population > 1,1 × récolte : [1993431, 1521462]",
+        "consequence": "décès de faim : 40716"
+      },
+      {
+        "annee": -13,
+        "bassin": 27,
+        "lieu": "Clairière-qui-parle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1585047,
+            1214269
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          31985
+        ],
+        "cause": "population > 1,1 × récolte : [1585047, 1214269]",
+        "consequence": "décès de faim : 31985"
+      },
+      {
+        "annee": -13,
+        "bassin": 31,
+        "lieu": "Vingt-Voiles",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1346541,
+            1025447
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          27699
+        ],
+        "cause": "population > 1,1 × récolte : [1346541, 1025447]",
+        "consequence": "décès de faim : 27699"
+      },
+      {
+        "annee": -13,
+        "bassin": 25,
+        "lieu": "Ormaie",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1262926,
+            959868
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          26144
+        ],
+        "cause": "population > 1,1 × récolte : [1262926, 959868]",
+        "consequence": "décès de faim : 26144"
+      },
+      {
+        "annee": -13,
+        "bassin": 26,
+        "lieu": "Vert-Profond",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1312579,
+            1191097
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          10464
+        ],
+        "cause": "population > 1,1 × récolte : [1312579, 1191097]",
+        "consequence": "décès de faim : 10464"
+      },
+      {
+        "annee": -12,
+        "bassin": 28,
+        "lieu": "La-Trame",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            2352812,
+            1827043
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          37458
+        ],
+        "cause": "population > 1,1 × récolte : [2352812, 1827043]",
+        "consequence": "décès de faim : 37458"
+      },
+      {
+        "annee": -12,
+        "bassin": 29,
+        "lieu": "Saint-Aurèle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1953803,
+            1521462
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          37152
+        ],
+        "cause": "population > 1,1 × récolte : [1953803, 1521462]",
+        "consequence": "décès de faim : 37152"
+      },
+      {
+        "annee": -12,
+        "bassin": 27,
+        "lieu": "Clairière-qui-parle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1553817,
+            1214269
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          29291
+        ],
+        "cause": "population > 1,1 × récolte : [1553817, 1214269]",
+        "consequence": "décès de faim : 29291"
+      },
+      {
+        "annee": -12,
+        "bassin": 31,
+        "lieu": "Vingt-Voiles",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1320532,
+            1025447
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          24329
+        ],
+        "cause": "population > 1,1 × récolte : [1320532, 1025447]",
+        "consequence": "décès de faim : 24329"
+      },
+      {
+        "annee": -12,
+        "bassin": 25,
+        "lieu": "Ormaie",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1246507,
+            959870
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          14834
+        ],
+        "cause": "population > 1,1 × récolte : [1246507, 959870]",
+        "consequence": "décès de faim : 14834"
+      },
+      {
+        "annee": -11,
+        "bassin": 27,
+        "lieu": "Clairière-qui-parle",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            1551358,
+            1214269
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          675
+        ],
+        "cause": "population > 1,1 × récolte : [1551358, 1214269]",
+        "consequence": "décès de faim : 675"
+      },
+      {
+        "annee": -8,
+        "bassin": 32,
+        "lieu": "Haut-Sève",
+        "mesure": [
+          "population > 1,1 × récolte",
+          [
+            3143466,
+            1693249
+          ]
+        ],
+        "effet": [
+          "décès de faim",
+          124415
+        ],
+        "cause": "population > 1,1 × récolte : [3143466, 1693249]",
+        "consequence": "décès de faim : 124415"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-31c5f59607340331",
+    "annee": -10,
+    "ere": "Les Premières Guerres Tisserrandes",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "front",
+    "titre": "Guerre / front · Le Grand Van",
+    "cause": "passages ≥ 5 ou accès minéral > 0 : [10, 0.0119]",
+    "consequence": "détenteurs avant/après : [16, 12]",
+    "mesure": [
+      "passages ≥ 5 ou accès minéral > 0",
+      [
+        10,
+        0.0119
+      ]
+    ],
+    "effet": [
+      "détenteurs avant/après",
+      [
+        16,
+        12
+      ]
+    ],
+    "poids": 10.119,
+    "vers": null,
+    "destination": null,
+    "detail": "",
+    "cycle": true,
+    "phases": [
+      {
+        "annee": -10,
+        "bassin": 107,
+        "lieu": "Le Grand Van",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            10,
+            0.0119
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            16,
+            12
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [10, 0.0119]",
+        "consequence": "détenteurs avant/après : [16, 12]"
+      },
+      {
+        "annee": -6,
+        "bassin": 107,
+        "lieu": "Le Grand Van",
+        "mesure": [
+          "passages ≥ 5 ou accès minéral > 0",
+          [
+            10,
+            0.0119
+          ]
+        ],
+        "effet": [
+          "détenteurs avant/après",
+          [
+            12,
+            16
+          ]
+        ],
+        "cause": "passages ≥ 5 ou accès minéral > 0 : [10, 0.0119]",
+        "consequence": "détenteurs avant/après : [12, 16]"
+      }
+    ],
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-469e92f13efed292",
+    "annee": 0,
+    "ere": "L’Entre-Deux-Guerres",
+    "bassin": 78,
+    "region": 12,
+    "lieu": "Le Nœud",
+    "acteur": "Défilés du Centre",
+    "type": "migration",
+    "titre": "Migration · exil · Le Nœud",
+    "cause": "perte du siège ; détenteurs avant/après : [12, -1]",
+    "consequence": "départs régionaux vers la destination : 327712",
+    "mesure": [
+      "perte du siège ; détenteurs avant/après",
+      [
+        12,
+        -1
+      ]
+    ],
+    "effet": [
+      "départs régionaux vers la destination",
+      327712
+    ],
+    "poids": 327712,
+    "vers": "Le Comptoir",
+    "destination": 49,
+    "detail": "exil",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-6dd4a51cecc83c5e",
+    "annee": 20,
+    "ere": "L’Entre-Deux-Guerres",
+    "bassin": 107,
+    "region": 16,
+    "lieu": "Le Grand Van",
+    "acteur": "Terres noires",
+    "type": "migration",
+    "titre": "Migration · accueil · Le Grand Van",
+    "cause": "excédent > 10 % ; années, capacité, population : [19, 4072802, 3668144]",
+    "consequence": "arrivées : 133580",
+    "mesure": [
+      "excédent > 10 % ; années, capacité, population",
+      [
+        19,
+        4072802,
+        3668144
+      ]
+    ],
+    "effet": [
+      "arrivées",
+      133580
+    ],
+    "poids": 133580,
+    "vers": "Le Grand Van",
+    "destination": 107,
+    "detail": "accueil",
+    "origine": "La Solde",
+    "source": 115,
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  },
+  {
+    "id": "tr-9c8ec6f891f8d159",
+    "annee": 120,
+    "ere": "Les Secondes Guerres Tisserrandes",
+    "bassin": 33,
+    "region": 5,
+    "lieu": "Zahir",
+    "acteur": "Oasis du Sud",
+    "type": "balafre",
+    "titre": "Balafre · La Cascade renversée · réparation · Zahir",
+    "cause": "salinité (1 → 0) ; eau ascendante (1 → 1) : [1, 0, 1, 1]",
+    "consequence": "part de capacité retrouvée : 0.063",
+    "mesure": [
+      "salinité (1 → 0) ; eau ascendante (1 → 1)",
+      [
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "effet": [
+      "part de capacité retrouvée",
+      0.063
+    ],
+    "poids": 1,
+    "vers": null,
+    "destination": null,
+    "detail": "La Cascade renversée · réparation",
+    "provenance": {
+      "moteur": "cycles",
+      "version": "f3b663da2f956813",
+      "graine": 1729,
+      "scenario": "canon",
+      "run": "88119c5913669e0a5e4055542db09396217a6c8ed999bd7dbda047758ae7dbf3",
+      "detecteur": "767f3a225704467a"
+    }
+  }
+]

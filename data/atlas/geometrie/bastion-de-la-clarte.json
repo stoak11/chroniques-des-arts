@@ -1,0 +1,203 @@
+{
+  "id": "bastion-de-la-clarte",
+  "titre": "BASTION DE CLARTÉ",
+  "sous_titre": "Plan de Bastion de la Clarté",
+  "figure": "Pl. 80",
+  "seed": 16990,
+  "echelle_denom": 13000,
+  "monde": {
+    "lon": 5.185,
+    "lat": 43.32,
+    "systeme": "coordonnees-monde v1"
+  },
+  "rayon_m": 420,
+  "densite_ceintures": [
+    0.64,
+    0.47,
+    0.24
+  ],
+  "riviere": {
+    "azimut_deg": 50,
+    "largeur_m": 70,
+    "nom": "Canal de la Darse"
+  },
+  "enceintes": [
+    {
+      "nom": "Noyau",
+      "r": 151,
+      "tours": 21,
+      "portes": [
+        18,
+        102,
+        192,
+        278
+      ],
+      "hachure_mm": 0.82
+    },
+    {
+      "nom": "Ville close",
+      "r": 289,
+      "tours": 28,
+      "portes": [
+        46,
+        134,
+        224,
+        314
+      ],
+      "hachure_mm": 1.08
+    },
+    {
+      "nom": "Faubourgs",
+      "r": 420,
+      "tours": 12,
+      "portes": [
+        8,
+        74,
+        152,
+        236,
+        310
+      ],
+      "hachure_mm": 1.42
+    }
+  ],
+  "toponymes": {
+    "quartiers": [
+      {
+        "nom": "Bastide des Forges",
+        "angle": 358,
+        "r": 199,
+        "importance": 10,
+        "anchor": {
+          "x": 198.88,
+          "y": -6.94,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Chapelle De Frontière",
+        "angle": 91,
+        "r": 263,
+        "importance": 9,
+        "anchor": {
+          "x": -4.59,
+          "y": 262.96,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Ateliers",
+        "angle": 177,
+        "r": 328,
+        "importance": 8,
+        "anchor": {
+          "x": -327.55,
+          "y": 17.17,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Marches",
+        "angle": 278,
+        "r": 393,
+        "importance": 7,
+        "anchor": {
+          "x": 54.7,
+          "y": -389.18,
+          "angle": 0
+        }
+      }
+    ],
+    "remarquables": [
+      {
+        "nom": "Temple Civil",
+        "angle": 210,
+        "r": 176,
+        "importance": 9,
+        "anchor": {
+          "x": -152.42,
+          "y": -88.0,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Cour des Étendards",
+        "angle": 280,
+        "r": 165,
+        "importance": 8,
+        "anchor": {
+          "x": 28.65,
+          "y": -162.49,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Place Haute",
+        "angle": 350,
+        "r": 138,
+        "importance": 7,
+        "anchor": {
+          "x": 135.9,
+          "y": -23.96,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Chapelle De Frontière",
+        "angle": 60,
+        "r": 219,
+        "importance": 6,
+        "anchor": {
+          "x": 109.5,
+          "y": 189.66,
+          "angle": 0
+        }
+      }
+    ],
+    "portes": [
+      {
+        "nom": "Porte du Nord",
+        "importance": 6
+      },
+      {
+        "nom": "Porte de l'Aube",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Pèlerins",
+        "importance": 4
+      },
+      {
+        "nom": "Porte des Forges",
+        "importance": 6
+      },
+      {
+        "nom": "Porte du Couchant",
+        "importance": 5
+      },
+      {
+        "nom": "Porte Neuve",
+        "importance": 4
+      },
+      {
+        "nom": "Porte de la Rivière",
+        "importance": 6
+      },
+      {
+        "nom": "Porte du Pont",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Étendards",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Puits-Blanc",
+        "importance": 6
+      }
+    ]
+  },
+  "geologie": {
+    "type": "littoral",
+    "accident": "marais"
+  }
+}

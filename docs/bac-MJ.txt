@@ -1,0 +1,84 @@
+Le bac des absents
+CAMPAGNE D’ESSAI   /   CONFIDENTIEL MJ   /   RÈGLES 0.6
+>À la fin de la semaine, la ville aura payé toute une équipe pour faire passer les enfants. Aucun de ces ouvriers n’a touché une rame. L’un d’eux est assis à ta table.
+#Pour toi, derrière l’écran
+Prévois trois soirées de deux à trois heures pour trois à cinq joueurs, deux haltes et un seul arc. Cette aventure se joue seule ou après La vanne basse. Dans ce dernier cas, garde les dégâts du bac et les promesses faites au passeur. Les noms du hameau et des habitants sont des propositions de table.
+Envoie seulement l’invitation. Prends un d20, quatre pièces, une ficelle et trois papiers : « La paie », « Le treuil », « L’école ». Sur chacun, note à qui les joueurs en confient la garde. Vérifie que l’accident sur l’eau convient ; sinon remplace le danger physique par la perte d’un chargement.
+#Le secret à connaître avant de commencer
+Le conseil paie uniquement les porteurs inscrits à la criée. Les familles qui assurent les traversées ne le sont pas. Nèle, institutrice, copie des noms sur le registre des voyageurs. Oren, receveur, signe. La paie devient de la farine distribuée aux familles de rameurs. Ce matin, le conseil a engagé les mêmes voyageurs pour escorter une caravane. Leurs noms vont apparaître deux fois.
+Le risque est réel : si les PJ taisent le doublon, la caravane refusera leur salaire. S’ils dénoncent tout sans solution, les familles perdent leur pain. Nèle veut dire la vérité. Oren veut remplacer les noms pendant la nuit.
+!Pour démarrer vite : lis la page 2, puis ouvre directement la page 3. Garde la page 4 pour les deux intersessions. Le dernier soir, ne décide pas à la place du groupe ce qu’est une paie juste.
+%
+Les deux rives
+PRÉPARATION   /   À GARDER SOUS LES YEUX
+#Trace le plan avec la ficelle
+Au nord : criée et bureau des passages, puis 10 m de quai jusqu’au treuil. En face, à 20 m, le débarcadère sud. La grange est à 10 m du ponton sud. Un passage de service court sous le quai nord, accessible par une échelle. Le pont en chantier est à une heure à pied. On ne peut pas encore le traverser.
+#Quatre voix à prendre en bouche
+Nèle, institutrice. « Si vous voulez rendre le pain, allez chercher les miettes. » Elle veut faire inscrire les vrais équipages. Elle reconnaît son écriture sans jet. Elle refuse de donner les adresses des familles à la garde.
+Oren, receveur. « Vous signez ici et vous n’avez jamais travaillé pour moi. » Il propose de faire disparaître la liste. Il cède si quelqu’un met à l’abri la paie des familles. Il a caché le double sous le quai.
+Sève, passeuse. « Mon fils ne me doit pas son dos. » Elle consent à apprendre la nouvelle prise du treuil, mais veut garder la priorité pour les urgences. Si on lui garantit un jour libre, elle accepte un roulement.
+Ilan, son fils adulte. « J’ai signé pour le pont. » Il part à la fin de la semaine. Il sait adapter le treuil et reconnaît les marques des sacs. Il aide volontiers ceux qui acceptent son départ.
+#Pour les personnages
+Mira et Éloi sont déjà dans le compagnon. Pour compléter : un Astrologue envoyé mesurer les crues, un Prêtre chargé de la distribution, une ouvrière Sans-Art qui a forgé l’axe. Créez ces fiches au registre, puis ajoutez-les à la table. Aucun Art n’est indispensable.
+!Rappel : 1d20 + attribut + un seul bonus. 12 sous pression, 16 pour un exploit. Une aide précise coûte une action et donne avantage. À chaque passe : 10 m, une action, une réaction. Un indice essentiel se donne sans jet.
+%
+Présent !
+SOIRÉE I   /   LA CRIÉE, LE SAUVETAGE ET LE MARCHÉ
+>Le crieur appelle l’un de vous. Une femme répond « Présent ! » à votre place. Elle vous tend un sac de farine. « Vous pourriez au moins le porter. » Au bout du quai, une manivelle tourne à toute vitesse. Le passeur a les deux mains dans ses poches.
+#La criée · 20 minutes
+Demande au PJ concerné : « À qui confies-tu le sac ? » La femme est Nèle. Sur le sac, montre la marque du bac ; sur la liste, le nom du PJ. Le passeur ne peut pas saisir la manivelle lancée. Une ouvrière se tient sur le bac avec la paie du jour.
+#Le treuil fou · 45 minutes
+Place le bac à 10 m du quai nord. Montre l’axe fendu et le frein accessible sous le quai. Retire une pièce à la fin de chaque passe. Utilise les pièces plutôt que l’horloge de La vanne basse. À deux pièces restantes, l’ouvrière lâche les sacs pour garder son équilibre. À zéro, le bac s’échoue au sud ; les sacs non arrimés tombent à l’eau. L’ouvrière s’en sort mais se blesse si personne ne l’a aidée.
+Bloquer le frein depuis l’échelle : une action, Dextérité 12. Sur échec, le levier casse ; une corde passée autour de l’axe par deux personnes suffit alors, une action chacune. Envoyer une ligne à l’ouvrière : Dextérité 12. Elle s’attache ou sauve les sacs, au choix. Éloi peut soutenir le frein une passe pour 4 RE : ne retire pas de pièce. Accueille toute autre solution plausible.
+#La double paie · 50 minutes
+Oren pose le contrat de caravane sur la liste du bac : même nom, même date. Il propose de déchirer la liste. Si elle disparaît, Nèle signale le double. Si tout le monde refuse de discuter, le crieur annonce que les doubles salaires seront gelés au contrôle du pont.
+!Fin : qui garde la liste ? Qui nourrit les rameurs si la farine est perdue ? Annonce le départ de demain, puis propose la première halte.
+%
+La semaine qui manque
+ENTRE LES SÉANCES   /   PROCÉDURE DE TEST
+#Halte I · Le convoi part demain
+Propose d’abord de partir. Dans ce cas, saute la halte : la caravane donne accès au chantier et garantit une audience au retour, mais la grange devient une école de fortune au sud. La paie reste contestée. Raconte le trajet en une phrase et reprends sept jours plus tard.
+Si les PJ restent, le convoi part sans eux. Service maintient les passages une semaine. Atelier adapte le treuil ; Transmission forme une personne volontaire. Les deux activités peuvent venir de PJ différents. Ensemble elles assurent un service autonome. Sans aide, Nèle ouvre la grange et Sève réserve le bac aux urgences. Accepte une équipe divisée : les escortes n’ont pas d’activités et la caravane exige deux escortes pour garantir l’audience.
+#Halte II · Le conseil siège dans trois jours
+Partir dès ce soir garantit la première prise de parole. Sinon le contremaître parlera d’abord. Enquête donne le reçu du moulin ; Lien obtient la présence du témoin choisi ; Atelier restaure une preuve abîmée ; Service décharge les sacs ou libère la grange. Une solution différente doit changer une chose visible au retour.
+#Avec le compagnon, sur ton appareil
+Ouvre « Entre deux séances ». Les amis t’envoient chacun deux activités différentes et une phrase. Choisis leur personnage puis valide. Soins rend 2 PV après stabilisation, Repos 2 RE, dans la limite des maxima. Les autres effets se jouent à la reprise. Pas d’XP pour le temps écoulé. Un absent peut répondre au début de la soirée ; attends avant de clore. Si tous partent, n’ouvre pas de halte.
+!Dans tes notes, écris ce qui reste, qui sait désormais agir seul et ce qu’on raconte à tort. Ex. : « Une poignée neuve. Sève sait freiner. À la foire on félicite Ilan, qui était déjà parti. » Relis la dernière phrase en ouverture. Une sauvegarde locale n’est pas une synchronisation : garde aussi le résumé sur papier.
+%
+La cloche sous le quai
+SOIRÉE II   /   UNE ENQUÊTE ET UNE POURSUITE
+>Le garçon qui vend les pommes fait tinter une petite cloche à chaque traversée. Il tient le compte sur sa manche. « Vous voulez le vrai chiffre ou celui du bureau ? »
+#Retour · 20 minutes
+Si le treuil fonctionne seul, les familles ont affiché leurs tours de garde et réclament le droit de décider des tarifs. Si les PJ l’ont tenu, Sève veut savoir qui assurera demain. Si la grange sert d’école, les fermiers viennent reprendre la place pour le grain. Laisse le premier problème choisi par les PJ orienter l’enquête.
+#Trois chemins vers le conseil · 50 minutes
+Au moulin, la marque cousue aux sacs correspond à un reçu : « Farine contre journées de passage ». Enquête ou un service au meunier donne l’original. Sinon il le lit devant témoins mais garde le papier.
+À la grange, Nèle montre les présences des enfants. Les jours d’école correspondent au travail des familles, pas aux feuilles du bureau. Si les PJ la menacent, une élève raconte le trajet, sans livrer de noms.
+Sous le quai, le double est roulé dans le battant creux de l’ancienne cloche. En cherchant le registre, on remarque sans jet la ficelle garnie de farine. La cloche porte la signature d’Oren sur un plomb. Une seule piste suffit pour demander audience.
+#La course · 40 minutes
+Une fois la première preuve obtenue, Oren court couper la ficelle. Le PJ le plus près est à 10 m de l’échelle, lui à 20 m. Deux passes avant qu’il atteigne la cloche. Barrer l’accès ou le convaincre de témoigner suffit. S’il jette le rouleau à l’eau, il s’échoue au sud, illisible sans restauration. Oren reste un témoin possible.
+!Oren : Défense 12, 8 PV, aucune armure. Il tente de se dégager, +3 contre Défense, sans dégâts. Dès qu’il est blessé, il se rend. Fin : demandez à qui confier les preuves. Annonce la deuxième échéance, page 4.
+%
+À qui va la première traversée ?
+SOIRÉE III   /   L’AUDIENCE ET LE DÉNOUEMENT
+>Le contremaître retourne un sablier. « Vous voulez être payés pour avoir ramé. Très bien. Montrez-moi qui prendra la première traversée demain. » Sève pose une rame sur la table. Elle attend.
+#Trois tours de parole · 45 minutes
+Si le contremaître parle d’abord, il exige la restitution de la farine. Si les PJ ont la priorité, ils choisissent la première question. À chaque tour, fais parler un PJ différent. Un fait prouvé ou un engagement crédible suffit. À défaut, Charisme 12 permet d’obtenir un délai contre une dette nommée. En cas d’échec, garde la question ouverte, sans rejouer le même argument.
+Qui a travaillé ? Le reçu, la liste des tours ou un rameur présent font reconnaître les journées des familles. Sinon le conseil gèle la paie jusqu’à enquête.
+Qui a signé ? Le double, Oren ou les aveux de Nèle libèrent les noms des PJ. Sans réponse, leur paie reste bloquée. Nèle accepte de parler si les familles gardent leur pain.
+Qui ouvre demain ? Un équipage volontaire et un treuil adapté suffisent. Sinon, il faut garantir une semaine de travail ou accepter le bail du chantier.
+#La première traversée · 45 minutes
+Mettez trois cartes sur la table : école, grain, malade. Une seule place reste sur le premier bac. La seconde traversée arrive trop tard pour la cloche et le marché. Le malade peut attendre seulement si quelqu’un reste le soigner. Accepte un détour par la grange, une petite barque ou un Art : fais préciser qui en assume le coût. Joue la conséquence auprès de celui qui est resté à quai.
+!S’il n’y a pas d’équipage, le chantier offre la traversée contre la clef du treuil. En cas de refus, improvisez le premier jour sans bac. Ne force pas une issue heureuse. Le conflit se termine quand chaque rive sait ce qui se passera demain.
+%
+Ce que la rive retient
+ÉPILOGUES   /   FICHE DE RETOUR POUR LE MJ
+#Lis la fin qui correspond aux actes des PJ
+Les familles ont la clef. Les noms des équipages sont désormais écrits sur le bois du treuil. Un matin, une vieille femme y grave celui d’une voisine qui a ramé pour elle. Qui vérifie la liste ?
+Le chantier a le bail. Le bac arrive à l’heure, même dans le brouillard. Les ouvriers traversent gratuitement. Un élève fait ses comptes : pour payer son passage, il lui faudra travailler deux jours par mois.
+La grange reste l’école. Les enfants ne traversent plus. La première leçon de la semaine porte sur les boisseaux de blé à entreposer avant la pluie. Les fermiers demandent aux PJ une toiture.
+#Domaine et transmission
+Si quelqu’un accepte d’entretenir le passage, inscrivez le bac comme domaine prêt. Gardien : le volontaire choisi. Service : une traversée gratuite par arc. Obligation : réparer l’amarre à la halte après usage. Si elle reste usée, le service est suspendu jusqu’à réparation. Une promesse non tenue est une accroche pour la prochaine aventure.
+Une décision qui engage le groupe vaut 2 XP de séance. À la fin seulement, applique la prime de 4 XP de pratique aux Sans-Art admissibles sur l’arc entier. Note les Échos des paliers réellement atteints. Former Sève ne donne pas un Art gratuit.
+#À demander avant de ranger les dés
+Quel geste avez-vous voulu tenter sans savoir quelle règle employer ? Qui a attendu trop longtemps ? Quel choix de halte avez-vous vu revenir dans la partie ? Auriez-vous préféré partir ?
+!Écris après chaque table : durée réelle, effectif, décision la plus coûteuse, activités choisies, un arbitrage à revoir. Si toutes les tables restent, renforce le bénéfice du départ. Si les activités disparaissent du récit, ouvre la séance suivante par un personnage qui agit sans les PJ grâce à elles.

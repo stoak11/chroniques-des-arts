@@ -1,0 +1,7 @@
+{
+  "id": "canon",
+  "nom": "Canon",
+  "description": "Reference officielle du moteur declaratif.",
+  "seed": 1729,
+  "delta": {}
+}

@@ -1,0 +1,241 @@
+{
+  "id": "chaine-des-cols-du-milieu",
+  "titre": "CHAÎNE DES COLS DU MILIEU",
+  "sous_titre": "Carte de Chaîne des Cols du Milieu",
+  "figure": "Pl. 85",
+  "seed": 25185,
+  "echelle_denom": 250000,
+  "monde": {
+    "lon": 3.842,
+    "lat": 43.54,
+    "systeme": "coordonnees-monde v1"
+  },
+  "etendue_m": [
+    25185,
+    35395
+  ],
+  "alt_max_m": 2900,
+  "relief": [
+    {
+      "type": "crest",
+      "x": 0.34,
+      "y": 0.62,
+      "h": 2610,
+      "sx": 0.1,
+      "sy": 0.3,
+      "rot": -28
+    },
+    {
+      "type": "crest",
+      "x": 0.62,
+      "y": 0.3,
+      "h": 2378,
+      "sx": 0.09,
+      "sy": 0.26,
+      "rot": 22
+    },
+    {
+      "type": "peak",
+      "x": 0.42,
+      "y": 0.44,
+      "h": 2900,
+      "sx": 0.06,
+      "sy": 0.06
+    },
+    {
+      "type": "peak",
+      "x": 0.2,
+      "y": 0.24,
+      "h": 1972,
+      "sx": 0.07,
+      "sy": 0.07
+    },
+    {
+      "type": "plain",
+      "x": 0.72,
+      "y": 0.82,
+      "h": 260,
+      "sx": 0.16,
+      "sy": 0.1
+    }
+  ],
+  "cols": [
+    {
+      "nom": "Col du Guet",
+      "x": 0.443,
+      "y": 0.282,
+      "alt": 2884
+    },
+    {
+      "nom": "Col de l'Aube",
+      "x": 0.664,
+      "y": 0.255,
+      "alt": 2486
+    },
+    {
+      "nom": "Pas Haut",
+      "x": 0.305,
+      "y": 0.293,
+      "alt": 3429
+    }
+  ],
+  "cours_eau": [
+    {
+      "nom": "Rivière 1 de Chaîne",
+      "source": [
+        0.42,
+        0.289
+      ],
+      "embouchure": [
+        0.722,
+        0.745
+      ],
+      "delta": false
+    },
+    {
+      "nom": "Rivière 2 de Chaîne",
+      "source": [
+        0.417,
+        0.272
+      ],
+      "embouchure": [
+        0.854,
+        0.767
+      ],
+      "delta": false
+    }
+  ],
+  "bois": [
+    {
+      "nom": "Bois 1 de Chaîne",
+      "x": 0.184,
+      "y": 0.331,
+      "rx": 0.125,
+      "ry": 0.066
+    }
+  ],
+  "lieux": [
+    {
+      "nom": "Camp de Route",
+      "x": 0.8,
+      "y": 0.9,
+      "type": "texte"
+    },
+    {
+      "nom": "Ponts En Chaîne",
+      "x": 0.31,
+      "y": 0.4,
+      "type": "tour"
+    },
+    {
+      "nom": "Cols À Péage",
+      "x": 0.66,
+      "y": 0.6,
+      "type": "texte"
+    },
+    {
+      "nom": "Corniche de la Cendre",
+      "x": 0.72,
+      "y": 0.46,
+      "type": "texte"
+    }
+  ],
+  "toponymes": {
+    "cols": [
+      {
+        "nom": "Col du Guet",
+        "x": 0.443,
+        "y": 0.282,
+        "alt": 2884,
+        "importance": 9
+      },
+      {
+        "nom": "Col de l'Aube",
+        "x": 0.664,
+        "y": 0.255,
+        "alt": 2486,
+        "importance": 9
+      },
+      {
+        "nom": "Pas Haut",
+        "x": 0.305,
+        "y": 0.293,
+        "alt": 3429,
+        "importance": 9
+      }
+    ],
+    "bois": [
+      {
+        "nom": "Bois 1 de Chaîne",
+        "x": 0.184,
+        "y": 0.331,
+        "rx": 0.125,
+        "ry": 0.066,
+        "importance": 8
+      }
+    ],
+    "cours_eau": [
+      {
+        "nom": "Rivière 1 de Chaîne",
+        "source": [
+          0.42,
+          0.289
+        ],
+        "embouchure": [
+          0.722,
+          0.745
+        ],
+        "delta": false,
+        "importance": 7
+      },
+      {
+        "nom": "Rivière 2 de Chaîne",
+        "source": [
+          0.417,
+          0.272
+        ],
+        "embouchure": [
+          0.854,
+          0.767
+        ],
+        "delta": false,
+        "importance": 7
+      }
+    ],
+    "lieux": [
+      {
+        "nom": "Camp de Route",
+        "x": 0.8,
+        "y": 0.9,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Ponts En Chaîne",
+        "x": 0.31,
+        "y": 0.4,
+        "type": "tour",
+        "importance": 6
+      },
+      {
+        "nom": "Cols À Péage",
+        "x": 0.66,
+        "y": 0.6,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Corniche de la Cendre",
+        "x": 0.72,
+        "y": 0.46,
+        "type": "texte",
+        "importance": 6
+      }
+    ]
+  },
+  "profil_region": {
+    "stabilite": 0.74,
+    "militarisme": 0.72,
+    "ouverture": 0.82
+  }
+}

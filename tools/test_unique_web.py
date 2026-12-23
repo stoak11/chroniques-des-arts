@@ -1,0 +1,4 @@
+import os,sys
+from playwright.sync_api import sync_playwright
+with sync_playwright() as w:
+ b=w.chromium.launch(executable_path=os.environ['TMPDIR']+'/chromium');p=b.new_page();errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.set_default_timeout(4000);p.goto(sys.argv[1]+'#ouest');p.wait_for_function('window.ready');assert not p.is_visible('#scenario');assert 'Grenier' in p.inner_text('#echo');print(p.inner_text('#echo')[:280]);p.click('#guide');p.locator('#stories button').first.click();p.click('#play');p.wait_for_timeout(550);p.click('#play');p.click('#method');p.keyboard.press('Escape');p.set_viewport_size({'width':380,'height':830});assert p.evaluate('document.documentElement.scrollWidth<=380');assert not errors,errors;b.close()

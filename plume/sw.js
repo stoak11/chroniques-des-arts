@@ -1,0 +1,1 @@
+self.oninstall=e=>e.waitUntil(caches.open('plume1').then(c=>c.addAll(['./','manifest.webmanifest'])).then(()=>self.skipWaiting()));self.onactivate=e=>e.waitUntil(self.clients.claim());self.onfetch=e=>{if(e.request.method==='GET'&&e.request.url.startsWith(self.registration.scope))e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)))}

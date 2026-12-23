@@ -1,0 +1,203 @@
+{
+  "id": "ourda-campement-dhiver",
+  "titre": "OURDA, CAMPEMENT D'HIVER",
+  "sous_titre": "Plan de Ourda, Campement d'hiver",
+  "figure": "Pl. 42",
+  "seed": 56012,
+  "echelle_denom": 13000,
+  "monde": {
+    "lon": 2.244,
+    "lat": 45.72,
+    "systeme": "coordonnees-monde v1"
+  },
+  "rayon_m": 420,
+  "densite_ceintures": [
+    0.64,
+    0.47,
+    0.28
+  ],
+  "riviere": {
+    "azimut_deg": 32,
+    "largeur_m": 42,
+    "nom": "la Rivière de Ourda"
+  },
+  "enceintes": [
+    {
+      "nom": "Noyau",
+      "r": 151,
+      "tours": 20,
+      "portes": [
+        18,
+        102,
+        192,
+        278
+      ],
+      "hachure_mm": 0.82
+    },
+    {
+      "nom": "Ville close",
+      "r": 289,
+      "tours": 27,
+      "portes": [
+        46,
+        134,
+        224,
+        314
+      ],
+      "hachure_mm": 1.08
+    },
+    {
+      "nom": "Faubourgs",
+      "r": 420,
+      "tours": 13,
+      "portes": [
+        8,
+        74,
+        152,
+        236,
+        310
+      ],
+      "hachure_mm": 1.42
+    }
+  ],
+  "toponymes": {
+    "quartiers": [
+      {
+        "nom": "Halles",
+        "angle": 3,
+        "r": 199,
+        "importance": 10,
+        "anchor": {
+          "x": 198.73,
+          "y": 10.41,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Enclos Des Centaures",
+        "angle": 89,
+        "r": 263,
+        "importance": 9,
+        "anchor": {
+          "x": 4.59,
+          "y": 262.96,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Anneau des Captifs",
+        "angle": 189,
+        "r": 328,
+        "importance": 8,
+        "anchor": {
+          "x": -323.96,
+          "y": -51.31,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Faubourg des Veilleurs",
+        "angle": 277,
+        "r": 393,
+        "importance": 7,
+        "anchor": {
+          "x": 47.89,
+          "y": -390.07,
+          "angle": 0
+        }
+      }
+    ],
+    "remarquables": [
+      {
+        "nom": "Cirque Des Peintures",
+        "angle": 276,
+        "r": 134,
+        "importance": 9,
+        "anchor": {
+          "x": 14.01,
+          "y": -133.27,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Grand Portique",
+        "angle": 128,
+        "r": 205,
+        "importance": 8,
+        "anchor": {
+          "x": -126.21,
+          "y": 161.54,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Temple Civil",
+        "angle": 340,
+        "r": 123,
+        "importance": 7,
+        "anchor": {
+          "x": 115.58,
+          "y": -42.07,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Place Haute",
+        "angle": 192,
+        "r": 151,
+        "importance": 6,
+        "anchor": {
+          "x": -147.7,
+          "y": -31.39,
+          "angle": 0
+        }
+      }
+    ],
+    "portes": [
+      {
+        "nom": "Porte du Couchant",
+        "importance": 6
+      },
+      {
+        "nom": "Porte du Nord",
+        "importance": 5
+      },
+      {
+        "nom": "Porte Neuve",
+        "importance": 4
+      },
+      {
+        "nom": "Porte des Forges",
+        "importance": 6
+      },
+      {
+        "nom": "Porte de la Rivière",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Étendards",
+        "importance": 4
+      },
+      {
+        "nom": "Porte des Halles",
+        "importance": 6
+      },
+      {
+        "nom": "Porte du Pont",
+        "importance": 5
+      },
+      {
+        "nom": "Porte de l'Aube",
+        "importance": 4
+      },
+      {
+        "nom": "Porte des Pèlerins",
+        "importance": 6
+      }
+    ]
+  },
+  "geologie": {
+    "type": "plaine",
+    "accident": "colline fortifiee"
+  }
+}

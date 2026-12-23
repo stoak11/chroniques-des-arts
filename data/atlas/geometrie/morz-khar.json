@@ -1,0 +1,203 @@
+{
+  "id": "morz-khar",
+  "titre": "MORZ-KHAR",
+  "sous_titre": "Plan de Morz-Khar",
+  "figure": "Pl. 66",
+  "seed": 75116,
+  "echelle_denom": 13000,
+  "monde": {
+    "lon": 2.4735,
+    "lat": 42.94,
+    "systeme": "coordonnees-monde v1"
+  },
+  "rayon_m": 420,
+  "densite_ceintures": [
+    0.64,
+    0.47,
+    0.28
+  ],
+  "riviere": {
+    "azimut_deg": 256,
+    "largeur_m": 38,
+    "nom": "la Rivière de Morz-Khar"
+  },
+  "enceintes": [
+    {
+      "nom": "Noyau",
+      "r": 151,
+      "tours": 21,
+      "portes": [
+        18,
+        102,
+        192,
+        278
+      ],
+      "hachure_mm": 0.82
+    },
+    {
+      "nom": "Ville close",
+      "r": 289,
+      "tours": 29,
+      "portes": [
+        46,
+        134,
+        224,
+        314
+      ],
+      "hachure_mm": 1.08
+    },
+    {
+      "nom": "Faubourgs",
+      "r": 420,
+      "tours": 13,
+      "portes": [
+        8,
+        74,
+        152,
+        236,
+        310
+      ],
+      "hachure_mm": 1.42
+    }
+  ],
+  "toponymes": {
+    "quartiers": [
+      {
+        "nom": "Bastide des Forges",
+        "angle": 358,
+        "r": 199,
+        "importance": 10,
+        "anchor": {
+          "x": 198.88,
+          "y": -6.94,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Halles",
+        "angle": 92,
+        "r": 263,
+        "importance": 9,
+        "anchor": {
+          "x": -9.18,
+          "y": 262.84,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Halle Des Foreuses",
+        "angle": 186,
+        "r": 328,
+        "importance": 8,
+        "anchor": {
+          "x": -326.2,
+          "y": -34.29,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Faubourg des Veilleurs",
+        "angle": 272,
+        "r": 393,
+        "importance": 7,
+        "anchor": {
+          "x": 13.72,
+          "y": -392.76,
+          "angle": 0
+        }
+      }
+    ],
+    "remarquables": [
+      {
+        "nom": "Halle Des Foreuses",
+        "angle": 348,
+        "r": 156,
+        "importance": 9,
+        "anchor": {
+          "x": 152.59,
+          "y": -32.43,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Plateau des Contremaîtres",
+        "angle": 224,
+        "r": 129,
+        "importance": 8,
+        "anchor": {
+          "x": -92.79,
+          "y": -89.61,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Temple Civil",
+        "angle": 100,
+        "r": 227,
+        "importance": 7,
+        "anchor": {
+          "x": -39.42,
+          "y": 223.55,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Descente De Khaal",
+        "angle": 336,
+        "r": 173,
+        "importance": 6,
+        "anchor": {
+          "x": 158.04,
+          "y": -70.37,
+          "angle": 0
+        }
+      }
+    ],
+    "portes": [
+      {
+        "nom": "Porte Neuve",
+        "importance": 6
+      },
+      {
+        "nom": "Porte du Couchant",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Pèlerins",
+        "importance": 4
+      },
+      {
+        "nom": "Porte de la Rivière",
+        "importance": 6
+      },
+      {
+        "nom": "Porte du Pont",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Forges",
+        "importance": 4
+      },
+      {
+        "nom": "Porte des Étendards",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Halles",
+        "importance": 5
+      },
+      {
+        "nom": "Porte de l'Aube",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Nord",
+        "importance": 6
+      }
+    ]
+  },
+  "geologie": {
+    "type": "plaine",
+    "accident": "colline fortifiee"
+  }
+}

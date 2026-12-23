@@ -1,0 +1,381 @@
+{
+  "scenario": "canon",
+  "statut": "Run privé. Dates des ères, chute, fondation, fenêtre des arts, défaite et direction de l’exil imposées ; intensités, dates individuelles, foyers et seuils = hypothèses de calcul, pas du canon.",
+  "eras": [
+    [
+      -6000,
+      "Les Tribus"
+    ],
+    [
+      -5000,
+      "Les longues Guerres de l’Éloquence"
+    ],
+    [
+      -4200,
+      "L’Âge antique et l’infiltration"
+    ],
+    [
+      -15,
+      "Les Premières Guerres Tisserrandes"
+    ],
+    [
+      0,
+      "L’Entre-Deux-Guerres"
+    ],
+    [
+      120,
+      "Les Secondes Guerres Tisserrandes"
+    ]
+  ],
+  "end": 120,
+  "distributedHousing": [
+    "forets"
+  ],
+  "townShare": {
+    "start": 0.026,
+    "technique": 0.035,
+    "seat": 0.035,
+    "mining": 0.01,
+    "trade": 0.03,
+    "craft": 0.014
+  },
+  "water": {
+    "scar": "La Cascade renversée",
+    "repair": 120,
+    "adaptation": 85,
+    "recovery": 0.86,
+    "loss": 0.45,
+    "supply": "L’eau reste ascendante. Le sel oblige les cités riveraines à entretenir des centrales de dessalinisation.",
+    "restored": "L’eau monte toujours. Elle est douce. À la sortie de la centrale, l’opérateur attend en vain que le sel se dépose."
+  },
+  "livingName": "Symphonie",
+  "foundation": [
+    "empire",
+    -4900
+  ],
+  "defeat": {
+    "from": "diaspora",
+    "to": "ports",
+    "rate": 0.003,
+    "final": 0.063
+  },
+  "wars": [
+    [
+      -5000,
+      -4200,
+      0.06
+    ],
+    [
+      -15,
+      0,
+      0.28
+    ],
+    [
+      120,
+      120,
+      0.23
+    ]
+  ],
+  "scarYears": [
+    -4990,
+    -4890,
+    -4840,
+    -4780,
+    -4700,
+    -4640,
+    -4570,
+    -4510,
+    -4440,
+    -4350,
+    -4290,
+    -4200
+  ],
+  "arts": {
+    "relief": [
+      "lumineux",
+      -4990,
+      "empire"
+    ],
+    "tools": [
+      "runique",
+      -4960,
+      "runiques"
+    ],
+    "craft": [
+      "sorcellerie",
+      -4940,
+      "citadelle"
+    ],
+    "forecast": [
+      "astrologie",
+      -4930,
+      "desert"
+    ],
+    "soil": [
+      "naturel",
+      -4910,
+      "forets"
+    ],
+    "herd": [
+      "du-sang",
+      -4900,
+      "confederation-cavaliere"
+    ],
+    "levy": [
+      "tisserrand",
+      -5000,
+      "diaspora"
+    ],
+    "event": [
+      "eloquence",
+      -5000,
+      "silencium"
+    ]
+  },
+  "succession": {
+    "empire": "élection du couple",
+    "runiques": "forum des clans",
+    "ligue-fluviale": "conseil"
+  },
+  "techniques": {
+    "irrigation": [
+      -5750,
+      "royaume-riviere",
+      0.045,
+      0.22
+    ],
+    "attelage": [
+      -4740,
+      "plaines",
+      0.039,
+      0.27
+    ],
+    "voile": [
+      -4500,
+      "cites-califat",
+      0.033,
+      0.02
+    ],
+    "soufflet": [
+      -3590,
+      "runiques",
+      0.038,
+      0.24
+    ],
+    "moulin": [
+      -2630,
+      "ligue-fluviale",
+      0.041,
+      0.31
+    ],
+    "assolement": [
+      -1550,
+      "empire",
+      0.046,
+      0.49
+    ],
+    "comptabilite": [
+      -540,
+      "ports",
+      0.032,
+      0.04
+    ]
+  },
+  "navigation": "voile",
+  "metallurgy": "soufflet",
+  "titles": {
+    "agriculture": "Essor agricole",
+    "commerce": "Essor commercial",
+    "technique": "Essor technique",
+    "fondation": "Fondation",
+    "famine": "Famine",
+    "epidemie": "Épidémie",
+    "front": "Guerre / front",
+    "migration": "Migration",
+    "epuisement": "Épuisement",
+    "balafre": "Balafre",
+    "art": "Adoption d’un art",
+    "infiltration": "Infiltration révélée",
+    "succession": "Succession politique"
+  },
+  "yield": 36500,
+  "initialYield": 0.2,
+  "initialPopulationPerCell": 690,
+  "originSettlers": 45000,
+  "growth": 0.00175,
+  "town": 10000,
+  "seaThreshold": 0.2,
+  "thresholds": {
+    "density": 350,
+    "exchange": 0.009,
+    "evidence": 1,
+    "market": 4000,
+    "generation": 30
+  },
+  "units": "p, urban, city : personnes (ville incluse dans urbains, urbains inclus dans p) ; cap, potential : rations annuelles ; stored : rations restantes ; flows, trade, ore : personnes, rations et extraction cumulées depuis l’état précédent ; wealth : produit disponible par tête ; levies : produit transféré à la caisse du réseau, hors produit local.",
+  "foundingYears": {
+    "desert": -4930,
+    "cites-califat": -4400
+  },
+  "campaigns": [
+    [
+      -3750,
+      -3640,
+      "empire",
+      0.13,
+      [
+        "La-Trame",
+        "Saint-Aurèle"
+      ]
+    ],
+    [
+      -3640,
+      -3510,
+      "forets",
+      0.07,
+      [
+        "La-Trame",
+        "Saint-Aurèle"
+      ]
+    ],
+    [
+      -3510,
+      -3310,
+      "empire",
+      0.16,
+      [
+        "La-Trame",
+        "Saint-Aurèle",
+        "Les-Fougères"
+      ]
+    ],
+    [
+      -3310,
+      -3300,
+      "forets",
+      0.24,
+      [
+        "La-Trame",
+        "Saint-Aurèle",
+        "Les-Fougères",
+        "Clairvahl",
+        "Val-des-Cloches",
+        "Prieuré-Haut"
+      ]
+    ],
+    [
+      -3300,
+      -2700,
+      "forets",
+      0,
+      [
+        "La-Trame",
+        "Saint-Aurèle",
+        "Les-Fougères"
+      ]
+    ],
+    [
+      -2700,
+      -2500,
+      "empire",
+      0.1,
+      [
+        "Saint-Aurèle"
+      ]
+    ],
+    [
+      -2500,
+      -2440,
+      "forets",
+      0,
+      [
+        "Saint-Aurèle"
+      ]
+    ],
+    [
+      -15,
+      -1,
+      "diaspora",
+      0.13,
+      [
+        "Ourlet",
+        "Véline",
+        "Les-Seuils",
+        "Le-Pli",
+        "Muerive",
+        "Le-Revers"
+      ]
+    ],
+    [
+      -14,
+      -2,
+      "diaspora",
+      0.15,
+      [
+        "Pont-aux-Cendres",
+        "Orsenne",
+        "Répons"
+      ]
+    ],
+    [
+      -13,
+      -3,
+      "diaspora",
+      0.18,
+      [
+        "Deux-Ponts",
+        "Clos-Franc",
+        "Zahrâ",
+        "Orme-Libre",
+        "Francmarché",
+        "La-Tresse"
+      ]
+    ],
+    [
+      -12,
+      -4,
+      "diaspora",
+      0.18,
+      [
+        "Verselle",
+        "Contrejour",
+        "La-Césure",
+        "Octave"
+      ]
+    ],
+    [
+      -11,
+      -5,
+      "diaspora",
+      0.21,
+      [
+        "Le-Refrain",
+        "Dahr",
+        "Monteil",
+        "L’Écluse",
+        "Forge-du-Fer"
+      ]
+    ],
+    [
+      -10,
+      -6,
+      "diaspora",
+      0.2,
+      [
+        "Trois-Piles",
+        "Cabestan",
+        "Clairvahl",
+        "Le Grand Van"
+      ]
+    ],
+    [
+      -15,
+      0,
+      "plaines",
+      0,
+      [
+        "Cercle-Roux"
+      ]
+    ]
+  ]
+}

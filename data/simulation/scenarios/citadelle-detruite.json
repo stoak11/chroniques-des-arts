@@ -1,0 +1,109 @@
+{
+  "id": "citadelle-detruite",
+  "nom": "Citadelle detruite",
+  "description": "La Citadelle brule en -3050 et la sorcellerie se disperse en ecoles rivales.",
+  "seed": 301050,
+  "delta": {
+    "regions": {
+      "citadelle": {
+        "population_initiale": 26000,
+        "richesse_initiale": 410000,
+        "stabilite": 0.33,
+        "dominance": 0.44
+      },
+      "empire": {
+        "population_initiale": 300000,
+        "richesse_initiale": 2400000,
+        "stabilite": 0.63,
+        "dominance": 0.76
+      },
+      "ports": {
+        "population_initiale": 150000,
+        "richesse_initiale": 1880000,
+        "stabilite": 0.58,
+        "ouverture": 0.67
+      },
+      "cites-califat": {
+        "population_initiale": 230000,
+        "richesse_initiale": 3210000,
+        "capacite": 620000,
+        "stabilite": 0.73,
+        "dominance": 1.39
+      }
+    },
+    "factions": {
+      "ajouter": [
+        {
+          "id": "ecole-cendre",
+          "nom": "Ecole de la Cendre",
+          "mobile": true,
+          "territoire": "citadelle",
+          "couloirs_de_raid": [],
+          "mobilite": 0.58,
+          "agressivite": 0.46,
+          "regions_visitees": ["citadelle", "empire", "plaines"]
+        },
+        {
+          "id": "ecole-verre",
+          "nom": "Ecole du Verre Noir",
+          "mobile": true,
+          "territoire": "citadelle",
+          "couloirs_de_raid": [],
+          "mobilite": 0.62,
+          "agressivite": 0.38,
+          "regions_visitees": ["citadelle", "runiques", "ports"]
+        }
+      ]
+    },
+    "routes": {
+      "modifier": {
+        "route-arcanes": {"capacite": 5200, "risque": 0.24},
+        "route-desert": {"capacite": 12100, "risque": 0.22},
+        "route-califat": {"capacite": 19400, "risque": 0.11}
+      }
+    },
+    "chronologie_base": {
+      "ajouter": [
+        {
+          "id": "incendie-citadelle",
+          "year": -3050,
+          "type": "destruction",
+          "titre": "Incendie de la Citadelle",
+          "cause": "Un duel de parchemins runiques degénere en chaine de feux arcaniques.",
+          "consequence": "La sorcellerie se fragmente en ecoles rivales qui migrent vers les marches.",
+          "region": "citadelle",
+          "regions": ["citadelle", "empire", "runiques"],
+          "factions": ["ecole-cendre", "ecole-verre"],
+          "macro": true,
+          "amplitude": 64
+        },
+        {
+          "id": "pacte-ecoles",
+          "year": -3018,
+          "type": "alliance",
+          "titre": "Pacte des Ecoles Rivales",
+          "cause": "Les survivants doivent partager grimoires, abris et routes d'exil.",
+          "consequence": "Les savoirs circulent plus vite mais la violence de factions augmente.",
+          "region": "runiques",
+          "regions": ["runiques", "citadelle", "ports"],
+          "factions": ["ecole-cendre", "ecole-verre"],
+          "macro": false,
+          "amplitude": 33
+        },
+        {
+          "id": "guerre-des-ecoles",
+          "year": -2965,
+          "type": "guerre",
+          "titre": "Guerre des Ecoles Exilees",
+          "cause": "Les maisons rivales se disputent archives, ports francs et tributs de route.",
+          "consequence": "Une guerre civile des ecoles remplace l'ancien front exterieur de parchemins.",
+          "region": "cites-califat",
+          "regions": ["cites-califat", "citadelle", "runiques", "ports"],
+          "factions": ["ecole-cendre", "ecole-verre"],
+          "macro": true,
+          "amplitude": 62
+        }
+      ]
+    }
+  }
+}

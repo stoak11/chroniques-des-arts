@@ -1,0 +1,241 @@
+{
+  "id": "le-vent-noir",
+  "titre": "LE VENT NOIR",
+  "sous_titre": "Carte de Le Vent Noir",
+  "figure": "Pl. 65",
+  "seed": 43705,
+  "echelle_denom": 250000,
+  "monde": {
+    "lon": 1.292,
+    "lat": 44.61,
+    "systeme": "coordonnees-monde v1"
+  },
+  "etendue_m": [
+    27705,
+    36568
+  ],
+  "alt_max_m": 2100,
+  "relief": [
+    {
+      "type": "crest",
+      "x": 0.34,
+      "y": 0.62,
+      "h": 1890,
+      "sx": 0.1,
+      "sy": 0.3,
+      "rot": -28
+    },
+    {
+      "type": "crest",
+      "x": 0.62,
+      "y": 0.3,
+      "h": 1722,
+      "sx": 0.09,
+      "sy": 0.26,
+      "rot": 22
+    },
+    {
+      "type": "peak",
+      "x": 0.42,
+      "y": 0.44,
+      "h": 2100,
+      "sx": 0.06,
+      "sy": 0.06
+    },
+    {
+      "type": "peak",
+      "x": 0.2,
+      "y": 0.24,
+      "h": 1428,
+      "sx": 0.07,
+      "sy": 0.07
+    },
+    {
+      "type": "plain",
+      "x": 0.72,
+      "y": 0.82,
+      "h": 120,
+      "sx": 0.16,
+      "sy": 0.1
+    }
+  ],
+  "cols": [
+    {
+      "nom": "Couloir des Éteints",
+      "x": 0.252,
+      "y": 0.443,
+      "alt": 2446
+    },
+    {
+      "nom": "Bouche de Cendre",
+      "x": 0.623,
+      "y": 0.757,
+      "alt": 2453
+    },
+    {
+      "nom": "Col du Guet",
+      "x": 0.4,
+      "y": 0.444,
+      "alt": 2127
+    }
+  ],
+  "cours_eau": [
+    {
+      "nom": "Rivière 1 de Le",
+      "source": [
+        0.292,
+        0.197
+      ],
+      "embouchure": [
+        0.778,
+        0.928
+      ],
+      "delta": true
+    },
+    {
+      "nom": "Rivière 2 de Le",
+      "source": [
+        0.346,
+        0.403
+      ],
+      "embouchure": [
+        0.685,
+        0.743
+      ],
+      "delta": false
+    }
+  ],
+  "bois": [
+    {
+      "nom": "Bois 1 de Le",
+      "x": 0.255,
+      "y": 0.738,
+      "rx": 0.067,
+      "ry": 0.099
+    }
+  ],
+  "lieux": [
+    {
+      "nom": "Vortex De Marée",
+      "x": 0.8,
+      "y": 0.9,
+      "type": "texte"
+    },
+    {
+      "nom": "Relais Haut",
+      "x": 0.31,
+      "y": 0.4,
+      "type": "tour"
+    },
+    {
+      "nom": "Le Vent Noir",
+      "x": 0.66,
+      "y": 0.6,
+      "type": "texte"
+    },
+    {
+      "nom": "Camp de Route",
+      "x": 0.72,
+      "y": 0.46,
+      "type": "ville"
+    }
+  ],
+  "toponymes": {
+    "cols": [
+      {
+        "nom": "Couloir des Éteints",
+        "x": 0.252,
+        "y": 0.443,
+        "alt": 2446,
+        "importance": 9
+      },
+      {
+        "nom": "Bouche de Cendre",
+        "x": 0.623,
+        "y": 0.757,
+        "alt": 2453,
+        "importance": 9
+      },
+      {
+        "nom": "Col du Guet",
+        "x": 0.4,
+        "y": 0.444,
+        "alt": 2127,
+        "importance": 9
+      }
+    ],
+    "bois": [
+      {
+        "nom": "Bois 1 de Le",
+        "x": 0.255,
+        "y": 0.738,
+        "rx": 0.067,
+        "ry": 0.099,
+        "importance": 8
+      }
+    ],
+    "cours_eau": [
+      {
+        "nom": "Rivière 1 de Le",
+        "source": [
+          0.292,
+          0.197
+        ],
+        "embouchure": [
+          0.778,
+          0.928
+        ],
+        "delta": true,
+        "importance": 7
+      },
+      {
+        "nom": "Rivière 2 de Le",
+        "source": [
+          0.346,
+          0.403
+        ],
+        "embouchure": [
+          0.685,
+          0.743
+        ],
+        "delta": false,
+        "importance": 7
+      }
+    ],
+    "lieux": [
+      {
+        "nom": "Vortex De Marée",
+        "x": 0.8,
+        "y": 0.9,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Relais Haut",
+        "x": 0.31,
+        "y": 0.4,
+        "type": "tour",
+        "importance": 6
+      },
+      {
+        "nom": "Le Vent Noir",
+        "x": 0.66,
+        "y": 0.6,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Camp de Route",
+        "x": 0.72,
+        "y": 0.46,
+        "type": "ville",
+        "importance": 6
+      }
+    ]
+  },
+  "profil_region": {
+    "stabilite": 0.74,
+    "militarisme": 0.72,
+    "ouverture": 0.82
+  }
+}

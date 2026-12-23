@@ -1,0 +1,103 @@
+{
+  "id": "cols-fermes",
+  "nom": "Les cols sont fermes",
+  "description": "La chaine des cols du milieu devient impraticable : les nomades refluent, l'Empire respire, la cote explose.",
+  "seed": 424242,
+  "delta": {
+    "regions": {
+      "empire": {"population_initiale": 330000, "stabilite": 0.81, "dominance": 0.78},
+      "ports": {
+        "population_initiale": 260000,
+        "richesse_initiale": 3460000,
+        "capacite": 610000,
+        "ouverture": 0.82,
+        "dominance": 1.22
+      },
+      "plaines": {
+        "population_initiale": 420000,
+        "capacite": 1080000,
+        "stabilite": 0.69,
+        "ouverture": 0.61,
+        "dominance": 1.34
+      }
+    },
+    "factions": {
+      "nomades": {
+        "couloirs_de_raid": ["passage-des-plaines"],
+        "agressivite": 0.29,
+        "mobilite": 0.62,
+        "regions_visitees": ["plaines", "forets", "ports", "ordres-frontiere"]
+      }
+    },
+    "lieux": {
+      "ajouter": [
+        {
+          "id": "passage-des-plaines",
+          "nom": "Passage des plaines",
+          "type": "corridor",
+          "relie": ["plaines", "forets"]
+        }
+      ]
+    },
+    "chronologie_base": {
+      "ajouter": [
+        {
+          "id": "eboulement-cols",
+          "year": -2900,
+          "type": "catastrophe",
+          "titre": "L'eboulement des cols",
+          "cause": "Un front de falaise s'effondre et bloque le corridor central.",
+          "consequence": "Les raids basculent vers les plaines et la route cotiere devient dominante.",
+          "region": "plaines",
+          "regions": ["plaines", "forets", "ports", "empire"],
+          "factions": ["nomades"],
+          "lieu": "passage-des-plaines",
+          "macro": true,
+          "amplitude": 47
+        },
+        {
+          "id": "guerre-des-lisiere",
+          "year": -870,
+          "type": "guerre",
+          "titre": "Guerre des Lisieres Fortifiees",
+          "cause": "Les garnisons des plaines verrouillent les nouveaux couloirs de transhumance.",
+          "consequence": "Une guerre frontaliere remplace les rancons saisonnieres et fixe les fronts.",
+          "region": "plaines",
+          "regions": ["plaines", "forets", "ordres-frontiere", "ports"],
+          "factions": ["nomades"],
+          "macro": true,
+          "amplitude": 56
+        }
+      ],
+      "modifier": {
+        "raid-cols": {
+          "year": -2180,
+          "region": "plaines",
+          "regions": ["plaines", "forets", "ports"],
+          "lieu": "passage-des-plaines",
+          "titre": "Bascule des routes nomades",
+          "consequence": "Les anciens peages de col s'eteignent tandis que les foires cotières prosperent.",
+          "creatures": []
+        },
+        "raid-frontiere": {
+          "year": -905,
+          "region": "plaines",
+          "regions": ["plaines", "forets", "ordres-frontiere"],
+          "creatures": [],
+          "consequence": "Les avant-postes fortifient les plaines et evitent les anciennes crêtes."
+        },
+        "attaque-convois": {
+          "year": -1060,
+          "region": "forets",
+          "regions": ["forets", "ports", "plaines"],
+          "titre": "Attaque des Embuscades de Sel",
+          "creatures": ["triton"],
+          "consequence": "La guerre logistique se joue en mer et dans les deltas cotiers."
+        }
+      }
+    },
+    "supprimer": {
+      "creatures": ["wyverne"]
+    }
+  }
+}

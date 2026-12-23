@@ -1,0 +1,422 @@
+{
+  "temoin": {
+    "38": {
+      "grain": 28290,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h122"
+      ]
+    },
+    "39": {
+      "grain": 26796,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h123"
+      ]
+    },
+    "40": {
+      "grain": 25311,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {
+        "autres": 24311,
+        "sec": 200,
+        "expose": 800
+      },
+      "fonds": 0,
+      "sources": [
+        "h124"
+      ]
+    },
+    "41": {
+      "grain": 23835,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    },
+    "42": {
+      "grain": 23977,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    },
+    "43": {
+      "grain": 24118,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    },
+    "44": {
+      "grain": 24258,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    },
+    "45": {
+      "grain": 24398,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    }
+  },
+  "dames": {
+    "38": {
+      "grain": 28290,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h122"
+      ]
+    },
+    "39": {
+      "grain": 26796,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h123"
+      ]
+    },
+    "40": {
+      "grain": 25311,
+      "accord": "dames",
+      "avis": null,
+      "depart": true,
+      "lots": {
+        "autres": 24311,
+        "sec": 1000,
+        "expose": 0
+      },
+      "fonds": 4,
+      "sources": [
+        "h124"
+      ]
+    },
+    "41": {
+      "grain": 23835,
+      "accord": "dames",
+      "avis": "dames",
+      "depart": false,
+      "lots": {},
+      "fonds": 3,
+      "sources": []
+    },
+    "42": {
+      "grain": 23977,
+      "accord": "dames",
+      "avis": "dames",
+      "depart": false,
+      "lots": {},
+      "fonds": 2,
+      "sources": []
+    },
+    "43": {
+      "grain": 24118,
+      "accord": "dames",
+      "avis": "dames",
+      "depart": false,
+      "lots": {},
+      "fonds": 1,
+      "sources": []
+    },
+    "44": {
+      "grain": 24258,
+      "accord": "dames",
+      "avis": "dames",
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    },
+    "45": {
+      "grain": 24398,
+      "accord": null,
+      "avis": "dames",
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    }
+  },
+  "armateurs": {
+    "38": {
+      "grain": 28290,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h122"
+      ]
+    },
+    "39": {
+      "grain": 26796,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h123"
+      ]
+    },
+    "40": {
+      "grain": 25311,
+      "accord": "armateurs",
+      "avis": null,
+      "depart": true,
+      "lots": {
+        "autres": 24311,
+        "sec": 1000,
+        "expose": 0
+      },
+      "fonds": 6,
+      "sources": [
+        "h124"
+      ]
+    },
+    "41": {
+      "grain": 23835,
+      "accord": "armateurs",
+      "avis": "armateurs",
+      "depart": false,
+      "lots": {},
+      "fonds": 5,
+      "sources": []
+    },
+    "42": {
+      "grain": 23977,
+      "accord": "armateurs",
+      "avis": "armateurs",
+      "depart": false,
+      "lots": {},
+      "fonds": 4,
+      "sources": []
+    },
+    "43": {
+      "grain": 24118,
+      "accord": "armateurs",
+      "avis": "armateurs",
+      "depart": false,
+      "lots": {},
+      "fonds": 3,
+      "sources": []
+    },
+    "44": {
+      "grain": 24258,
+      "accord": "armateurs",
+      "avis": "armateurs",
+      "depart": false,
+      "lots": {},
+      "fonds": 2,
+      "sources": []
+    },
+    "45": {
+      "grain": 24398,
+      "accord": "armateurs",
+      "avis": "armateurs",
+      "depart": false,
+      "lots": {},
+      "fonds": 1,
+      "sources": []
+    }
+  },
+  "passerelle": {
+    "38": {
+      "grain": 28290,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h122"
+      ]
+    },
+    "39": {
+      "grain": 26796,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h123"
+      ]
+    },
+    "40": {
+      "grain": 25311,
+      "accord": "passerelle",
+      "avis": null,
+      "depart": false,
+      "lots": {
+        "autres": 24311,
+        "sec": 1000,
+        "expose": 0
+      },
+      "fonds": 5,
+      "sources": [
+        "h124"
+      ]
+    },
+    "41": {
+      "grain": 23835,
+      "accord": "passerelle",
+      "avis": null,
+      "depart": true,
+      "lots": {},
+      "fonds": 4,
+      "sources": []
+    },
+    "42": {
+      "grain": 23977,
+      "accord": "passerelle",
+      "avis": "passerelle",
+      "depart": false,
+      "lots": {},
+      "fonds": 3,
+      "sources": []
+    },
+    "43": {
+      "grain": 24118,
+      "accord": "passerelle",
+      "avis": "passerelle",
+      "depart": false,
+      "lots": {},
+      "fonds": 2,
+      "sources": []
+    },
+    "44": {
+      "grain": 24258,
+      "accord": "passerelle",
+      "avis": "passerelle",
+      "depart": false,
+      "lots": {},
+      "fonds": 1,
+      "sources": []
+    },
+    "45": {
+      "grain": 24398,
+      "accord": "passerelle",
+      "avis": "passerelle",
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    }
+  },
+  "refus": {
+    "38": {
+      "grain": 28290,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h122"
+      ]
+    },
+    "39": {
+      "grain": 26796,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": [
+        "h123"
+      ]
+    },
+    "40": {
+      "grain": 25311,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {
+        "autres": 24311,
+        "sec": 0,
+        "expose": 1000
+      },
+      "fonds": 0,
+      "sources": [
+        "h124"
+      ]
+    },
+    "41": {
+      "grain": 23835,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    },
+    "42": {
+      "grain": 23977,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    },
+    "43": {
+      "grain": 24118,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    },
+    "44": {
+      "grain": 24258,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    },
+    "45": {
+      "grain": 24398,
+      "accord": null,
+      "avis": null,
+      "depart": false,
+      "lots": {},
+      "fonds": 0,
+      "sources": []
+    }
+  }
+}

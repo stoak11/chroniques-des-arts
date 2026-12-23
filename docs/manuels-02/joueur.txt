@@ -1,0 +1,25 @@
+Manuel du joueur|La première traversée
+>La vieille qui vend les billets garde une moitié de chaque ticket. Au retour, elle rapproche les deux bords déchirés. Ce soir, elle en a encore une poignée dans son tablier.
+#Avant d’embarquer
+Choisis Mira, la passeuse, ou Éloi, le Sorcier. Prends sa feuille, un crayon et un dé à vingt faces et les dés de tes armes. Laisse au meneur son livret. Si tu préfères créer quelqu’un, ouvre la page suivante.
+Décide ce qui te ramène sur cette rive. Demande à l’autre joueur : « Qu’est-ce que je t’ai promis au dernier voyage ? » Note sa réponse. Tu as le droit de la discuter avant de partir.
+#Ce que tu dis à la table
+Décris ce que tu veux obtenir et ce que tu y consacres. « Je tends la gaffe » ne dit pas encore si tu veux rapprocher une barque ou la tenir à distance. La différence vaut parfois un voyageur à l’eau.
+Le meneur décrit ce qui résiste. Si ton idée suffit, agis. Quand tu risques quelque chose, demande ce qu’un échec va te coûter. Tu peux encore changer de plan avant de lancer le dé.
+!Essai de table · Deux joueurs et un meneur. Ce premier chapitre couvre un sauvetage et ses suites. Les budgets et coûts servent à cet essai, pas à une campagne définitive.
+%Créer un voyageur|Le métier avant le profil
+#Qui t’a appris le geste ?
+Pour cette traversée, joue un jeune adulte de 16 à 24 ans. Répartis 21 points entre les sept caractéristiques, de 2 à 5 chacune (3 en moyenne). Elles mesurent tes moyens ; tes compétences indiquent ce que tu as appris à en faire.
+La Force soulève la charge. L’Agilité te garde sur la planche ; la Dextérité guide tes doigts. L’Endurance soutient l’effort. L’Intellect rapproche les indices, la Volonté maintient la concentration et le Charisme rallie les hésitants. La Perception s’apprend.
+#Dépenser 24 XP
+Sans-Art, prends six gestes à 4 XP. Avec une formation d’Art ou de chevaucheur, dépense 8 XP pour la formation et sa première pratique, puis choisis quatre gestes. Pour cette soirée, puise dans les deux fiches fournies. Garde les conditions du métier : qui t’a confié tes outils ?
+Les six classes d’Art sont le Prêtre lumineux, le Sorcier, le Naturel, le Maître runique, le Shaman et l’Astrologue. Les deux autres formations reposent sur un condor ou un triton. Un Sans-Art peut rester spécialiste de son métier ou apprendre un Art en chemin.
+!Valeurs de séance · Défense = 10 + Agilité. PV = 11 + deux fois l’Endurance. Pour cet essai, réserve énergétique (RE) de 6, ou 12 pour le Sorcier. Affinité tellurique et Sensibilité énergétique restent distinctes, inutilisées ici.
+%Quand le temps presse|Aide de jeu
+#Une passe à la fois
+À chaque passe, chacun joue une fois, dans l’ordre convenu. Tu peux parcourir 10 m, faire une action et garder une réaction pour intervenir hors tour. Pour aider, dépense ton action et dis comment tu facilites le prochain geste d’un allié.
+!Jet sous pression · 1d20 + caractéristique + bonus du geste. Atteins 12 sous pression, 16 pour un exploit, 20 pour une prouesse. Avec avantage, garde le meilleur de deux dés ; avec désavantage, le pire. Ils s’annulent. Une aide adaptée donne avantage.
+Mira veut accoster de travers. Elle obtient 7, ajoute sa Dextérité de 4 et son geste de Batellerie à +1. Avec 12, elle réussit de justesse. Sans formation, une action ordinaire reste possible, sans le bonus. L’Escrime règle ta posture ; l’arme donne ses manœuvres. Ne cumule pas les deux bonus.
+#Ce qui restera de toi
+Initié +1, Praticien +2, Expert +3 : le bonus appartient au geste. Maître et Grand maître ouvrent chacun une action à +3, une fois par scène. Note tes apprentissages et ce qu’ils t’ont coûté.
+Dès Expert, la chronique garde un signe reconnaissable. À Maître, elle reçoit un +2 situationnel sans cumul, une fois par scène. À Grand maître, un successeur formé peut reprendre l’action de Maître sans son +3. Aucun Écho ne donne un Art. Un ami peut transmettre autant qu’un parent.

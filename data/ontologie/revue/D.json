@@ -1,0 +1,2212 @@
+[
+ {
+  "message": 8505,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runiques",
+    "Tribune de l’Orateur",
+    "héritée_du",
+    "prophète runique",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Tribune de l’Orateur",
+    "limite",
+    "fin du monde lorsque plus aucune place à graver",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Tribune de l’Orateur",
+    "inspire",
+    "compteurs de jours et petites écritures",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Clans",
+    "cultivent",
+    "sous terre",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Clans",
+    "dépendent",
+    "importations alimentaires massives",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Clans",
+    "goût",
+    "gourmets et gourmands",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Clans",
+    "tradition",
+    "concours de la consigne parfaite du Farceur",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8513,
+  "classe": "monde",
+  "faits": [
+   [
+    "Éloquence",
+    "Prophètes",
+    "nombre",
+    "sept",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Prophètes",
+    "partagent",
+    "Éloquence",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Prophètes",
+    "excluent",
+    "huitième prophète spécifique",
+    "rejet"
+   ],
+   [
+    "Runiques",
+    "Prophète-runique",
+    "amitiés",
+    "Sorcier et Lumineux",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Prophète-runique",
+    "proximité_moindre",
+    "Astrologue",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8529,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runiques",
+    "Orateur",
+    "appellation",
+    "propre aux Runiques pour leur prophète",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8545,
+  "classe": "technique",
+  "faits": []
+ },
+ {
+  "message": 8551,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runiques",
+    "Chercheur de mot",
+    "installation_autonome",
+    "rarissime",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Chercheur de mot",
+    "rejoint",
+    "clan proche par adoption après des années d’apprentissage",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Chercheur de mot",
+    "exemple",
+    "exilé reçu par un clan de la Mer",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Mariage",
+    "prime_sur",
+    "adoption",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Mariage",
+    "unit",
+    "clans de statut comparable habituellement",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Mariage",
+    "exception",
+    "amants désavoués fondant un clan",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Mariage",
+    "mot_nouveau",
+    "union des mots familiaux reniés",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Mariage",
+    "réhabilitation",
+    "après plusieurs générations si le clan prend",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Mariage",
+    "exemple",
+    "Vent et Mer donnent Écume ou Vague",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8559,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runiques",
+    "Clans du même mot",
+    "connaissent",
+    "rivalités",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Clans du même mot",
+    "préfèrent_après_querelles",
+    "alliance ou fusion à la destruction réciproque",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8568,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runiques",
+    "Graveur",
+    "murmure_parle_chante",
+    "souvenirs et histoires durant le tracé",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Graveur",
+    "puissance",
+    "qualité du récit et force intime des histoires",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Graveur",
+    "tabou",
+    "meilleures gravures pour étrangers",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Graveur",
+    "tabou_renforcé",
+    "associations et runes secrètes",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8583,
+  "classe": "roman",
+  "faits": [
+   [
+    "Roman",
+    "Garçon",
+    "oppose_au_secret_familial",
+    "une armée entière de récits personnels",
+    "auteur"
+   ],
+   [
+    "Roman",
+    "Garçon",
+    "propose",
+    "production presque industrielle des gravures",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8592,
+  "classe": "roman",
+  "faits": [
+   [
+    "Roman",
+    "Veillées",
+    "cadre",
+    "confidences autour d’une bière, sans procédure",
+    "auteur"
+   ],
+   [
+    "Roman",
+    "Veillées",
+    "matière",
+    "perte douleur sang résilience endurance protection",
+    "auteur"
+   ],
+   [
+    "Roman",
+    "Veillées",
+    "coût",
+    "épreuves vécues par chaque soldat",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8601,
+  "classe": "roman",
+  "faits": [
+   [
+    "Roman",
+    "Veillées",
+    "forme",
+    "chapitre ou interchapitre approuvé",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8610,
+  "classe": "technique",
+  "faits": []
+ },
+ {
+  "message": 8624,
+  "classe": "monde",
+  "faits": [
+   [
+    "Nomades",
+    "Sang",
+    "transmet",
+    "physiologie seulement",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Sang",
+    "limite",
+    "deuil sans partage direct de l’émotion",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 8633,
+  "classe": "monde",
+  "faits": [
+   [
+    "Nomades",
+    "Femmes",
+    "sont",
+    "fortes et libres",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Femmes",
+    "contexte",
+    "grande variété tribale",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8642,
+  "classe": "monde",
+  "faits": [
+   [
+    "Nomades",
+    "Shamanes",
+    "statut",
+    "rares et sacrées",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Shamanes",
+    "enfants",
+    "destinés à être de grands shamans",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Shamanes",
+    "traditions",
+    "distinctes dans certaines tribus",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Art du Sang",
+    "modifie",
+    "corps et hybridations animales",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8655,
+  "classe": "monde",
+  "faits": [
+   [
+    "Nomades",
+    "Shamanes",
+    "rôle",
+    "direction spirituelle",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Shamanes",
+    "forment",
+    "filles comme apprenties",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Shamanes",
+    "convoquent",
+    "fils et neveux autrement autonomes",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Shamanes",
+    "migration_lointaine",
+    "fonde un foyer nomade régional",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Hybridation",
+    "entraîne",
+    "progression comportementale bestiale",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Hybridation",
+    "peut_toucher",
+    "tribu entière",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8664,
+  "classe": "monde",
+  "faits": [
+   [
+    "Bestiaire",
+    "Lycanthropie",
+    "origine",
+    "rituel du Sang",
+    "auteur"
+   ],
+   [
+    "Bestiaire",
+    "Lycanthropie",
+    "transmission",
+    "morsure",
+    "auteur"
+   ],
+   [
+    "Bestiaire",
+    "Lycanthropie",
+    "effet_morsure",
+    "stade féral immédiat",
+    "auteur"
+   ],
+   [
+    "Bestiaire",
+    "Lycanthropie",
+    "diffusion",
+    "étendue mais rare à l’époque moderne",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8673,
+  "classe": "monde",
+  "faits": [
+   [
+    "Bestiaire",
+    "Contaminés féraux",
+    "apaisés_par",
+    "Animalistes expérimentés",
+    "auteur"
+   ],
+   [
+    "Bestiaire",
+    "Contaminés féraux",
+    "guéris_par",
+    "shamans notamment des lignées originelles",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8682,
+  "classe": "monde",
+  "faits": [
+   [
+    "Bestiaire",
+    "Féraux",
+    "rencontre",
+    "binôme itinérant de guérisseurs",
+    "piste"
+   ],
+   [
+    "Bestiaire",
+    "Féraux",
+    "mémoire",
+    "souvenirs après guérison",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 8690,
+  "classe": "monde",
+  "faits": [
+   [
+    "Nomades",
+    "Transformations",
+    "durée",
+    "temporaire ou permanente",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Transformations",
+    "dépendent",
+    "rites complexes et répétés avec composants de l’animal",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Transformations",
+    "exemples",
+    "jambes de bouc ou vision de chouette",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Transformations",
+    "favorisent",
+    "chasse et raids sur les marchés",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Shamans",
+    "issue_bestiale",
+    "hybridation jusqu’à la mort animale",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Shamans",
+    "issue_des_sages",
+    "rites cannibales pour le clan ou le successeur",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8699,
+  "classe": "monde",
+  "faits": [
+   [
+    "Nomades",
+    "Dernier partage",
+    "transmet",
+    "physiologie et non souvenirs",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Dernier partage",
+    "fonction",
+    "limite la dispersion du clan à la mort du chef",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Relations aux Naturels",
+    "tension",
+    "composants animaux des potions",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Relations aux Naturels",
+    "symbiose",
+    "animaux partagés avec des clans moins extrêmes",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8708,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Animal mort",
+    "laisse",
+    "trace fongique tout au plus ténue",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Animal mort",
+    "devient",
+    "ancêtre ordinairement consultable",
+    "rejet"
+   ],
+   [
+    "Naturels",
+    "Humains",
+    "concentration",
+    "exceptionnelle d’énergie, exceptions possibles",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8717,
+  "classe": "monde",
+  "faits": [
+   [
+    "Nomades",
+    "Troupeaux migrateurs",
+    "coopération",
+    "occasionnelle avec les Naturels",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Troupeaux migrateurs",
+    "usages",
+    "caravanes et montures guerrières",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8726,
+  "classe": "monde",
+  "faits": [
+   [
+    "Nomades",
+    "Animalisation finale",
+    "aboutit",
+    "bête presque ordinaire, cochon ou âne",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Animalisation finale",
+    "perd",
+    "concentration énergétique humaine",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8735,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8751,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8760,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8769,
+  "classe": "monde",
+  "faits": [
+   [
+    "Bestiaire",
+    "Marcheurs des brumes",
+    "restent",
+    "faune",
+    "auteur"
+   ],
+   [
+    "Bestiaire",
+    "Marcheurs des brumes",
+    "fondent",
+    "société spécifique",
+    "rejet"
+   ],
+   [
+    "Nomades",
+    "Caravaniers",
+    "forment",
+    "culture autonome déduite des montures",
+    "rejet"
+   ],
+   [
+    "Nomades",
+    "Nomades",
+    "majorité",
+    "pillards vivant nus dans la steppe et pratiquant les excès sensoriels",
+    "auteur"
+   ],
+   [
+    "Nomades",
+    "Nomades",
+    "métiers",
+    "pasteurs herboristes mercenaires surtout parmi les groupes tolérés ou établis en terres administrées",
+    "auteur"
+   ],
+   [
+    "Cavaliers",
+    "Cavaliers d’Automne",
+    "motivation",
+    "reconquête",
+    "auteur"
+   ],
+   [
+    "Cavaliers",
+    "Cavaliers d’Automne",
+    "alliés",
+    "Nomades pillards",
+    "auteur"
+   ],
+   [
+    "Bestiaire",
+    "Béliers de roche",
+    "descendent",
+    "tribu animalisée intégrée à la faune régionale",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8786,
+  "classe": "monde",
+  "faits": [
+   [
+    "Bestiaire",
+    "Béliers de roche",
+    "coexistent",
+    "tribus humaines non transformées",
+    "auteur"
+   ],
+   [
+    "Cavaliers",
+    "Cavaliers d’Automne",
+    "persistent",
+    "depuis la première Grande Chevauchée",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8795,
+  "classe": "monde",
+  "faits": [
+   [
+    "Cavaliers",
+    "Amitié des deux femmes",
+    "donne_naissance",
+    "mouvement de reconquête",
+    "auteur"
+   ],
+   [
+    "Cavaliers",
+    "Amitié des deux femmes",
+    "devient",
+    "symbole de rébellion largement repris",
+    "auteur"
+   ],
+   [
+    "Cavaliers",
+    "Amitié des deux femmes",
+    "succès",
+    "traités de réserve",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8804,
+  "classe": "monde",
+  "faits": [
+   [
+    "Cavaliers",
+    "Rébellion",
+    "devise",
+    "L’automne viendra",
+    "auteur"
+   ],
+   [
+    "Cavaliers",
+    "Rébellion",
+    "emblèmes",
+    "feuille rousse et bois de cerf",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8814,
+  "classe": "monde",
+  "faits": [
+   [
+    "Cavaliers",
+    "Maëlys et Orga",
+    "sont",
+    "Animaliste et grande shamane",
+    "auteur"
+   ],
+   [
+    "Cavaliers",
+    "Maëlys et Orga",
+    "amitié",
+    "une quarantaine d’automnes",
+    "auteur"
+   ],
+   [
+    "Cavaliers",
+    "Maëlys et Orga",
+    "déclic",
+    "les deux grand-mères cessent de retenir les jeunes",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8823,
+  "classe": "roman",
+  "faits": [
+   [
+    "Roman",
+    "Imagerie des Cavalières",
+    "rajeunit",
+    "les deux amies",
+    "auteur"
+   ],
+   [
+    "Roman",
+    "Imagerie des Cavalières",
+    "ressort",
+    "un ingénu remarque l’âge incohérent des fils d’Orga",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8832,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Féodalités",
+    "issues_de",
+    "annexions négociées ou subies",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Féodalités",
+    "anciens_chefs",
+    "ducs ou comtes contre soumission et vie sauve",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Féodalités",
+    "reculent",
+    "devant l’administration centrale",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Propriété centrale",
+    "acquéreurs",
+    "aristocrates non féodaux et marchands",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Propriété centrale",
+    "origine",
+    "terres perdues par l’ancienne noblesse",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8843,
+  "classe": "monde",
+  "faits": [
+   [
+    "Tisserrands",
+    "Infiltration",
+    "exploite",
+    "rivalités foncières et institutionnelles humaines",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8852,
+  "classe": "monde",
+  "faits": [
+   [
+    "Roman",
+    "Famille du garçon",
+    "mentor",
+    "mage noir qui rendrait le héros prédestiné",
+    "rejet"
+   ],
+   [
+    "Tisserrands",
+    "Infiltration",
+    "apparence",
+    "beaux livres de comptes maquillés plutôt que messes noires",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8861,
+  "classe": "technique",
+  "faits": []
+ },
+ {
+  "message": 8872,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8888,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8897,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8980,
+  "classe": "technique",
+  "faits": []
+ },
+ {
+  "message": 8990,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "Soins",
+    "universels",
+    "voyageurs compris",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Soins",
+    "intérêts_locaux",
+    "complicités hôtelières et auberges de pèlerins",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Temple",
+    "abrite",
+    "petit puits rituel souvent en forme de coupole ou vasque",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9740,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "Puits local",
+    "base",
+    "eau",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Puits local",
+    "reçoit",
+    "réponse à la prière",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Puits local",
+    "facultatif",
+    "prêtre lui-même comme canal",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Puits local",
+    "eau_bénite",
+    "purifications et bénédictions ultérieures",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9749,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "Bénédiction",
+    "nature",
+    "prière déposée et consumée en s’exauçant",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Bénédiction",
+    "commerce",
+    "vente culturellement inacceptable",
+    "rejet"
+   ],
+   [
+    "Lumière",
+    "Bénédiction",
+    "structures",
+    "solidité",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Bénédiction",
+    "corps",
+    "eau et linges",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Bénédiction",
+    "encens",
+    "recueillement et soin des troubles énergétiques de l’esprit",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9758,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "Encens",
+    "limite",
+    "ne supprime pas le chagrin",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Encens",
+    "indice",
+    "rechutes inexpliquées avant les Secondes Guerres sans diagnostic du lien",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9767,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "Intronisations",
+    "autorité",
+    "interne à l’Église",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Intronisations",
+    "poids",
+    "voix au conclave",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Intronisations",
+    "reflètent",
+    "ascension magique théorique ou politique",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9782,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "Prêtre",
+    "part_discrétionnaire",
+    "selon rang et maîtrise",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Prêtre",
+    "renouvellement",
+    "entre les Veillées",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Prêtre",
+    "don",
+    "forces propres régulières",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Prêtre",
+    "urgence",
+    "agit sur son accès personnel",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Rondes",
+    "horaires",
+    "fixés par l’Église",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Rondes",
+    "alternance",
+    "officiants et soutien en méditation",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Rondes",
+    "arbitrage",
+    "flux orientés vers les prières des pairs",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Rondes",
+    "communion",
+    "communication à distance",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Rondes",
+    "avantage",
+    "logistique et discipline martiale",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9791,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "Communion",
+    "permet",
+    "amitiés durables à distance",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Communion",
+    "novice",
+    "reçoit mieux qu’il ne transmet",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Communion",
+    "risque",
+    "message confié au clergé potentiellement divulgué",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Communion",
+    "asymétrie",
+    "Église parfois moins tenue par ses propres règles",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Deux trônes",
+    "relations",
+    "s’entraident et se surveillent",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Nobles et marchands",
+    "messagers",
+    "discrets et rapides",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Nobles et marchands",
+    "usage_nobiliaire",
+    "poste impériale ou réseau privé même pour le courrier banal",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Nobles et marchands",
+    "raison",
+    "ne pas singulariser les plis douteux",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9800,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Maisons ducales",
+    "héritage",
+    "clans du prophète, annexions et arrangements",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Maisons ducales",
+    "éligibles",
+    "chefs et fils",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Maisons ducales",
+    "renouvellement",
+    "quand l’empereur vieillit ou se meurt",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Élection",
+    "couple",
+    "homme d’une maison et fille d’une autre",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Élection",
+    "filtrage",
+    "Église",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Élection",
+    "électeurs",
+    "ducs",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Élection",
+    "candidature_unique",
+    "possible et commentée",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Élection",
+    "continuité",
+    "souvent enfant impérial marié à l’enfant d’un allié ou rival",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Élection",
+    "parenté",
+    "presque toutes les maisons se réclament du trône",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Élection",
+    "prépondérance",
+    "quelques familles fournissent la plupart des souverains",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Élection",
+    "climat",
+    "peu de rébellions et de meurtres comparé à Byzance",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9809,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Porte-Flamme",
+    "élu_par",
+    "hauts dignitaires parmi leurs pairs",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Porte-Flamme",
+    "reconnaissance_impériale",
+    "cérémonielle et systématique",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Église",
+    "sélection",
+    "politique des couples présentée comme épreuve de lumière et pureté",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Impératrice",
+    "régence",
+    "du veuvage à la nomination du successeur",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Impératrice",
+    "peut",
+    "se représenter, précédent attesté",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9820,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Dignité ducale",
+    "assise",
+    "famille et non territoire",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Dignité ducale",
+    "usage_narratif",
+    "retracer les sous-cultures provinciales",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9830,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Grande Astrid",
+    "institutionnalise",
+    "maisons de soins",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Grande Astrid",
+    "garantit",
+    "gratuité aux étrangers",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Premiers Lumineux",
+    "entraide",
+    "agricole",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Premiers Lumineux",
+    "diversité",
+    "précoce par expansion",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Premiers Lumineux",
+    "provinces",
+    "Haut Plateau, Vallées nourricières, Hautes Marches, Lisières, Marches rouges, Provinces du Levant, Terres du Couchant",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9839,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Terres du Couchant",
+    "héritage",
+    "refuges et phares montagnards",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Terres du Couchant",
+    "maison",
+    "Hauterive, origine d’Astrid",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9848,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Vallées nourricières",
+    "paysans",
+    "propriétaires libres louant aussi des terres nobles ou ecclésiastiques",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Vallées nourricières",
+    "batellerie",
+    "Tailleurs de gestes et transport du grain",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9870,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Rive sourde",
+    "communion",
+    "possible mais coûteuse",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Rive sourde",
+    "au-delà",
+    "plus marchands que pieux",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Rive sourde",
+    "îles",
+    "forte atténuation de toutes les magies par l’eau environnante",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Rive sourde",
+    "lieux",
+    "Guinguette muette et salons de négociations à faible confiance",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9879,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Rive sourde",
+    "origine",
+    "ancien sort de défense",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Rive sourde",
+    "généralisation",
+    "effet universel de l’eau courante",
+    "rejet"
+   ]
+  ]
+ },
+ {
+  "message": 9888,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Autres Arts",
+    "droit",
+    "pratiques autorisées hors Art interdit",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Autres Arts",
+    "attitude",
+    "méfiance ou incompréhension et attente sincère de conversion",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Autres Arts",
+    "abus",
+    "spoliations et bannissements locaux",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Autres Arts",
+    "taxes",
+    "surtaxes régionales possibles",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Autres Arts",
+    "entretien_des_temples",
+    "impôt de tous les citadins",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9897,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "Autres artistes",
+    "admis",
+    "fidèles et croyants au projet",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Autres artistes",
+    "prêtres",
+    "normalement consacrés au seul Art lumineux",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9906,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runiques",
+    "Hautes Marches",
+    "clans",
+    "Pont, Gel et Cloche",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Hautes Marches",
+    "forum",
+    "voix conservée à l’étranger",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9915,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Tolérance",
+    "varie",
+    "règne dignitaires besoins pragmatiques",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Tolérance",
+    "fonction",
+    "levier de négociation politique",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Controverse de la Cloche",
+    "conflit",
+    "Porte-Flamme contre cloches runiques",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Controverse de la Cloche",
+    "propriété",
+    "communale rappelée par les Rochefer",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Controverse de la Cloche",
+    "réplique",
+    "attribuée et non certifiée",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Controverse de la Cloche",
+    "trace",
+    "heures de marché",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9924,
+  "classe": "monde",
+  "faits": [
+   [
+    "Arts",
+    "Multi-artistes",
+    "rareté",
+    "extrême",
+    "auteur"
+   ],
+   [
+    "Arts",
+    "Multi-artistes",
+    "puissance",
+    "pas nécessairement supérieure",
+    "auteur"
+   ],
+   [
+    "Arts",
+    "Multi-artistes",
+    "singularité",
+    "constante",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Cloches",
+    "maturation",
+    "siècles de sonneries",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Cloches",
+    "runes",
+    "Portée Clarté Éveil Souvenir",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Cloches",
+    "préservation",
+    "clocher parfois maintenu pendant la reconstruction",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 9933,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 9949,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 9978,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 9990,
+  "classe": "technique",
+  "faits": [
+   [
+    "Projet",
+    "Plume",
+    "cartes",
+    "anecdotes et détails soumis plus tard",
+    "projet"
+   ],
+   [
+    "Projet",
+    "Plume",
+    "garder",
+    "alimenter le lore",
+    "projet"
+   ],
+   [
+    "Projet",
+    "Plume",
+    "préférences",
+    "orienter les propositions sans prescrire le monde",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 10020,
+  "classe": "technique",
+  "faits": [
+   [
+    "Projet",
+    "Plume",
+    "mobile",
+    "atelier hébergé et autonome",
+    "projet"
+   ],
+   [
+    "Projet",
+    "Plume",
+    "classement",
+    "catégorie lieu période personnages",
+    "projet"
+   ],
+   [
+    "Projet",
+    "Plume",
+    "éditeur",
+    "notes personnelles et transmission",
+    "projet"
+   ],
+   [
+    "Projet",
+    "Plume",
+    "simulation",
+    "effets après revue",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 10101,
+  "classe": "technique",
+  "faits": [
+   [
+    "Projet",
+    "Terres",
+    "ordre",
+    "grande séance narrative avant recalage puis petites chroniques et séances détaillées",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 10113,
+  "classe": "technique",
+  "faits": []
+ },
+ {
+  "message": 10122,
+  "classe": "technique",
+  "faits": [
+   [
+    "Projet",
+    "Narration",
+    "priorité",
+    "lacunes empêchant une simulation cohérente et homogène",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 10161,
+  "classe": "monde",
+  "faits": [
+   [
+    "Empire",
+    "Assurance alimentaire",
+    "gestion",
+    "Église et Couronne",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Assurance alimentaire",
+    "importance",
+    "pilier de légitimité avec l’armée",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Assurance alimentaire",
+    "risque",
+    "faim et révolte",
+    "auteur"
+   ],
+   [
+    "Empire",
+    "Assurance alimentaire",
+    "anecdote",
+    "Sommerive et renseignements sur les grains",
+    "piste"
+   ],
+   [
+    "Lumière",
+    "Agriculture",
+    "aide",
+    "indirecte",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 10193,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Jardins",
+    "emploi",
+    "auxiliaires agricoles dans les domaines des nobles",
+    "rejet"
+   ],
+   [
+    "Naturels",
+    "Jardins",
+    "localisation",
+    "strictement intra-urbaine",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Jardins",
+    "habitat",
+    "communautés dans leurs parcs entretenus, quartiers verdoyants",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Jardins",
+    "statut",
+    "tous forêts ancestrales",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Jardins",
+    "prix_de_survie",
+    "abandon de la souveraineté et des forêts alentour par les chefs",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 10212,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Jardins",
+    "accès",
+    "espaces publics et espaces réservés aux résidents",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Jardins",
+    "vie",
+    "à part mais économiquement intégrée",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Jardins",
+    "richesse",
+    "haut niveau de vie et équipement",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Jardins",
+    "stigmate",
+    "quasi-anathème chez de nombreux cousins belliqueux et indépendants",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 10233,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Communautés forestières",
+    "habitat",
+    "collectif évoluant avec la forêt, sans notion urbaine",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Communautés forestières",
+    "forêt",
+    "aménage des espaces adaptés",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Communautés forestières",
+    "chasse",
+    "respectueuse et complémentaire",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Communautés forestières",
+    "base",
+    "légumes fruits graines céréales entretenus",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Communautés forestières",
+    "botanistes",
+    "agroforesterie dans tous les milieux",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Communautés forestières",
+    "désert",
+    "baies de cactus et dattes",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Communautés forestières",
+    "Grand_Nord",
+    "racines très énergétiques",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Communautés forestières",
+    "récit",
+    "les terres incultes d’un arpenteur",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 10254,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Premier Retour",
+    "connu_de",
+    "tous les Naturels",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Premier Retour",
+    "transfert",
+    "conscience au réseau fongique local",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Premier Retour",
+    "voyage",
+    "rite de la Graine",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Solitaire",
+    "statut",
+    "forêt ancestrale d’un dès implantation du champignon nourri par la dépouille",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Solitaire",
+    "durée",
+    "décennies possibles",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Solitaire",
+    "isolement",
+    "accélère folie ou effacement",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Solitaire",
+    "récit",
+    "la meunière et le pommier",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Solitaire",
+    "site",
+    "forêt née sur un ancien champ de bataille",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 10269,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Peuple",
+    "artistes",
+    "tous sans exception",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Peuple",
+    "voyage",
+    "immense majorité redoute la vraie mort",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Peuple",
+    "expansion",
+    "peu spontanée",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Peuple",
+    "sauvetage",
+    "peu probable durant la fenêtre de transport de la Graine éclose",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Guerre des forêts",
+    "fréquence",
+    "rare voire unique",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Guerre des forêts",
+    "mécanisme",
+    "parasitage symbiotique perpétuel",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Guerre des forêts",
+    "opposition",
+    "deux communautés guerrières et des formes de vie différentes",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Guerre des forêts",
+    "noms",
+    "Hautes-Cimes et Profondeurs",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Guerre des forêts",
+    "écologie",
+    "dépendance mutuelle entre canopée et sous-sol",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Conquérants",
+    "attestations",
+    "quelques cas historiques et légendes",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Conquérants",
+    "forêts",
+    "ronces géantes au galop près des armées",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Conquérants",
+    "sort",
+    "anéantis ou neutralisés",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Conquérants",
+    "récit",
+    "la colline du fils du gouverneur",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 10278,
+  "classe": "technique",
+  "faits": [
+   [
+    "Projet",
+    "Continuité",
+    "vérifier",
+    "gouvernance vivants et anciens déjà tranchée, sources et diffusion",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 10297,
+  "classe": "technique",
+  "faits": [
+   [
+    "Projet",
+    "Continuité",
+    "reprise",
+    "activation de la mémoire ontologique dans un nouveau chat",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 10346,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 10358,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 10367,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 10386,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 10427,
+  "classe": "technique",
+  "faits": [
+   [
+    "Projet",
+    "Audit",
+    "priorité",
+    "comparer échanges et systèmes avant mise à jour expérimentale",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 10503,
+  "classe": "technique",
+  "faits": [
+   [
+    "Projet",
+    "Phase 2",
+    "classement",
+    "toutes les conversations narratives",
+    "projet"
+   ],
+   [
+    "Projet",
+    "Phase 2",
+    "ordre",
+    "tableau avant wiki avec transitions et navigation repliable",
+    "projet"
+   ],
+   [
+    "Projet",
+    "Phase 2",
+    "suite",
+    "phases 3 et 4 dans autre chat",
+    "projet"
+   ],
+   [
+    "Projet",
+    "Phase 2",
+    "Plume",
+    "réserve d’idées liées aux discussions",
+    "projet"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,365 @@
+{
+ "by_lore_id": {
+  "les-naturels": {
+   "id": "peuple-naturels",
+   "src": "assets/illus/peuple-naturels.webp",
+   "alt": "a forest community seen from a low bank: spruce trunks",
+   "caption": "Planche · Les Naturels"
+  },
+  "dragons": {
+   "id": "bestiaire-dragons",
+   "src": "assets/illus/bestiaire-dragons.webp",
+   "alt": "an old dragon curled on a bare rock shelf above a pine forest",
+   "caption": "Planche · Dragons"
+  },
+  "cosmogonie": {
+   "id": "cosmogonie",
+   "src": "assets/illus/cosmogonie.webp",
+   "alt": "a colossal dead god's body become landscape: ribs as mountain ridges",
+   "caption": "Planche · Cosmogonie"
+  },
+  "l-énergie-divine": {
+   "id": "energie-divine",
+   "src": "assets/illus/energie-divine.webp",
+   "alt": "a still black reservoir in a stone basin",
+   "caption": "Planche · L’énergie divine"
+  },
+  "les-huit-prophètes": {
+   "id": "sept-prophets",
+   "src": "assets/illus/sept-prophets.webp",
+   "alt": "seven standing figures of different peoples around a low stone table",
+   "caption": "Planche · Les sept prophètes"
+  },
+  "le-continent-et-ses-routes": {
+   "id": "continent-et-routes",
+   "src": "assets/illus/continent-et-routes.webp",
+   "alt": "a cartographer's table in a frontier relay",
+   "caption": "Planche · Le continent et ses routes"
+  },
+  "chronologie": {
+   "id": "chronologie",
+   "src": "assets/illus/chronologie.webp",
+   "alt": "a tall rack of carved wooden calendar rods in a watching tower",
+   "caption": "Planche · Chronologie"
+  },
+  "les-guerres-de-l-éloquence": {
+   "id": "guerres",
+   "src": "assets/illus/guerres.webp",
+   "alt": "a ruined amphitheatre battlefield",
+   "caption": "Planche · Les Guerres de l’Éloquence"
+  },
+  "les-guerres-tisserrandes": {
+   "id": "guerres-tisserrandes",
+   "src": "assets/illus/guerres-tisserrandes.webp",
+   "alt": "night over a walled city",
+   "caption": "Planche · Les Guerres Tisserrandes"
+  },
+  "l-art-lumineux": {
+   "id": "art-lumineux",
+   "src": "assets/illus/art-lumineux.webp",
+   "alt": "a priest lifting a flame over a vast dark reservoir in an asymmetric hall with one off-centre tower",
+   "caption": "Planche · L’Art lumineux"
+  },
+  "la-sorcellerie": {
+   "id": "art-sorcellerie",
+   "src": "assets/illus/art-sorcellerie.webp",
+   "alt": "a sorcerer's citadel of articulated crystal spires above a bazaar of artefacts",
+   "caption": "Planche · La Sorcellerie"
+  },
+  "l-art-naturel": {
+   "id": "art-naturel",
+   "src": "assets/illus/art-naturel.webp",
+   "alt": "a cutaway of forest soil: roots",
+   "caption": "Planche · L’Art naturel"
+  },
+  "l-art-runique": {
+   "id": "art-runique",
+   "src": "assets/illus/art-runique.webp",
+   "alt": "a granite engraver's workshop",
+   "caption": "Planche · L’Art runique"
+  },
+  "l-art-du-sang": {
+   "id": "art-du-sang",
+   "src": "assets/illus/art-du-sang.webp",
+   "alt": "shamans at a steppe fire at dusk",
+   "caption": "Planche · L’Art du Sang"
+  },
+  "l-astrologie": {
+   "id": "art-astrologie",
+   "src": "assets/illus/art-astrologie.webp",
+   "alt": "astrologer engineers working on a colossal stone observatory at night",
+   "caption": "Planche · L’Astrologie"
+  },
+  "les-tisseurs-de-rangs": {
+   "id": "art-tisserrand",
+   "src": "assets/illus/art-tisserrand.webp",
+   "alt": "a counting house by lamplight",
+   "caption": "Planche · Les Tisseurs de Rangs"
+  },
+  "l-éloquence": {
+   "id": "art-eloquence",
+   "src": "assets/illus/art-eloquence.webp",
+   "alt": "a ruined scriptorium",
+   "caption": "Planche · L’Éloquence"
+  },
+  "l-empire-lumineux": {
+   "id": "peuple-empire-lumineux",
+   "src": "assets/illus/peuple-empire-lumineux.webp",
+   "alt": "a walled imperial city on rising ground",
+   "caption": "Planche · L’Empire Lumineux"
+  },
+  "les-sorciers-de-la-citadelle": {
+   "id": "peuple-sorciers-citadelle",
+   "src": "assets/illus/peuple-sorciers-citadelle.webp",
+   "alt": "the citadel of the sorcerers seen from a cliff path",
+   "caption": "Planche · Les Sorciers de la Citadelle"
+  },
+  "les-clans-runiques": {
+   "id": "peuple-clans-runiques",
+   "src": "assets/illus/peuple-clans-runiques.webp",
+   "alt": "an underground clan hall carved in stone",
+   "caption": "Planche · Les clans runiques"
+  },
+  "les-nomades-du-sang": {
+   "id": "peuple-nomades-du-sang",
+   "src": "assets/illus/peuple-nomades-du-sang.webp",
+   "alt": "herders of the steppe at dawn",
+   "caption": "Planche · Les Nomades du Sang"
+  },
+  "les-cités-états-astrologues": {
+   "id": "peuple-cites-etats-astrologues",
+   "src": "assets/illus/peuple-cites-etats-astrologues.webp",
+   "alt": "a desert city of domes and crystal rods at dusk",
+   "caption": "Planche · Les cités-États astrologues"
+  },
+  "la-diaspora-tisserrande": {
+   "id": "peuple-diaspora-tisserrande",
+   "src": "assets/illus/peuple-diaspora-tisserrande.webp",
+   "alt": "a family in exile arriving at a harbour",
+   "caption": "Planche · La diaspora tisserrande"
+  },
+  "le-peuple-de-l-éloquence": {
+   "id": "peuple-eloquence",
+   "src": "assets/illus/peuple-eloquence.webp",
+   "alt": "a circle of pupils in a dark hall",
+   "caption": "Planche · Le peuple de l’Éloquence"
+  },
+  "les-chevaucheurs-de-condors": {
+   "id": "peuple-chevaucheurs-de-condors",
+   "src": "assets/illus/peuple-chevaucheurs-de-condors.webp",
+   "alt": "a hidden cliff village above the desert",
+   "caption": "Planche · Les Chevaucheurs de Condors"
+  },
+  "les-commerçants-maritimes-et-les-chevaucheurs-de-tritons": {
+   "id": "peuple-commercants-maritimes",
+   "src": "assets/illus/peuple-commercants-maritimes.webp",
+   "alt": "a merchant galley at anchor in a rocky cove",
+   "caption": "Planche · Les Commerçants maritimes et les Chevaucheurs de Tritons"
+  },
+  "les-cités-libres-—-proposition": {
+   "id": "peuple-cites-libres",
+   "src": "assets/illus/peuple-cites-libres.webp",
+   "alt": "a free city's assembly on a stepped square",
+   "caption": "Planche · Les Cités Libres — proposition"
+  },
+  "les-cités-marchandes-de-l-est-—-proposition": {
+   "id": "peuple-cites-marchandes-est",
+   "src": "assets/illus/peuple-cites-marchandes-est.webp",
+   "alt": "a caravan city on an eastern road",
+   "caption": "Planche · Les Cités Marchandes de l'Est — proposition"
+  },
+  "les-territoires-frontières-—-proposition": {
+   "id": "peuple-territoires-frontieres",
+   "src": "assets/illus/peuple-territoires-frontieres.webp",
+   "alt": "a border village between two realms",
+   "caption": "Planche · Les Territoires Frontières — proposition"
+  },
+  "les-royaumes-assimilés-—-proposition": {
+   "id": "peuple-royaumes-assimilies",
+   "src": "assets/illus/peuple-royaumes-assimilies.webp",
+   "alt": "a provincial court under imperial administration",
+   "caption": "Planche · Les Royaumes Assimilés — proposition"
+  },
+  "wyvernes": {
+   "id": "bestiaire-wyvernes",
+   "src": "assets/illus/bestiaire-wyvernes.webp",
+   "alt": "a lean wyvern the size of a horse on a cliff ledge",
+   "caption": "Planche · Wyvernes"
+  },
+  "griffons": {
+   "id": "bestiaire-griffons",
+   "src": "assets/illus/bestiaire-griffons.webp",
+   "alt": "a griffon perched on a shattered tower",
+   "caption": "Planche · Griffons"
+  },
+  "hippogriffes": {
+   "id": "bestiaire-hippogriffes",
+   "src": "assets/illus/bestiaire-hippogriffes.webp",
+   "alt": "a hippogriff drinking at a mountain tarn",
+   "caption": "Planche · Hippogriffes"
+  },
+  "géants": {
+   "id": "bestiaire-geants",
+   "src": "assets/illus/bestiaire-geants.webp",
+   "alt": "two enormous humanoid figures walking a stony desert",
+   "caption": "Planche · Géants"
+  },
+  "bêtes-de-guerre-du-sang": {
+   "id": "bestiaire-betes-de-guerre-du-sang",
+   "src": "assets/illus/bestiaire-betes-de-guerre-du-sang.webp",
+   "alt": "a shaman's war beast with hides sewn and horns bound",
+   "caption": "Planche · Bêtes de guerre du Sang"
+  },
+  "chevaux-des-steppes": {
+   "id": "bestiaire-chevaux-des-steppes",
+   "src": "assets/illus/bestiaire-chevaux-des-steppes.webp",
+   "alt": "a herd of small hardy steppe horses and riders at a river crossing",
+   "caption": "Planche · Chevaux des steppes"
+  },
+  "chiens-de-guerre": {
+   "id": "bestiaire-chiens-de-guerre",
+   "src": "assets/illus/bestiaire-chiens-de-guerre.webp",
+   "alt": "huge mastiff-like war dogs with spiked collars asleep by a fire",
+   "caption": "Planche · Chiens de guerre"
+  },
+  "hommes-bêtes": {
+   "id": "bestiaire-hommes-betes",
+   "src": "assets/illus/bestiaire-hommes-betes.webp",
+   "alt": "a beast-man herder at the edge of a village",
+   "caption": "Planche · Hommes-bêtes"
+  },
+  "centaures": {
+   "id": "bestiaire-centaures",
+   "src": "assets/illus/bestiaire-centaures.webp",
+   "alt": "a centaur archer crossing open grass",
+   "caption": "Planche · Centaures"
+  },
+  "satyres": {
+   "id": "bestiaire-satyres",
+   "src": "assets/illus/bestiaire-satyres.webp",
+   "alt": "a satyr perched on a fallen trunk playing a pipe at dusk",
+   "caption": "Planche · Satyres"
+  },
+  "hommes-boucs": {
+   "id": "bestiaire-hommes-boucs",
+   "src": "assets/illus/bestiaire-hommes-boucs.webp",
+   "alt": "goat-legged shepherds on a high pasture",
+   "caption": "Planche · Hommes-boucs"
+  },
+  "chèvres-de-guerre": {
+   "id": "bestiaire-chevres-de-guerre",
+   "src": "assets/illus/bestiaire-chevres-de-guerre.webp",
+   "alt": "armoured war goats harnessed to a small cart on a rock path",
+   "caption": "Planche · Chèvres de guerre"
+  },
+  "lézards-de-traîneau": {
+   "id": "bestiaire-lezards-de-traineau",
+   "src": "assets/illus/bestiaire-lezards-de-traineau.webp",
+   "alt": "a line of huge geckos harnessed to sleds crossing hot sand at speed",
+   "caption": "Planche · Lézards de traîneau"
+  },
+  "raies-des-dunes": {
+   "id": "bestiaire-raies-des-dunes",
+   "src": "assets/illus/bestiaire-raies-des-dunes.webp",
+   "alt": "a vast dune ray breaching out of the sand beside a caravan",
+   "caption": "Planche · Raies des dunes"
+  },
+  "poissons-volants-sableux": {
+   "id": "bestiaire-poissons-volants-sableux",
+   "src": "assets/illus/bestiaire-poissons-volants-sableux.webp",
+   "alt": "a shoal of sand-fish leaping over a caravan in the desert",
+   "caption": "Planche · Poissons volants sableux"
+  },
+  "condors-géants": {
+   "id": "bestiaire-condors-geants",
+   "src": "assets/illus/bestiaire-condors-geants.webp",
+   "alt": "giant condors landing on a cliff ledge",
+   "caption": "Planche · Condors géants"
+  },
+  "ratopieds-ou-taupes-géantes": {
+   "id": "bestiaire-ratopieds",
+   "src": "assets/illus/bestiaire-ratopieds.webp",
+   "alt": "huge burrowing moles with horned snouts breaking the soil in a field",
+   "caption": "Planche · Ratopieds ou taupes géantes"
+  },
+  "tritons": {
+   "id": "bestiaire-tritons",
+   "src": "assets/illus/bestiaire-tritons.webp",
+   "alt": "a triton surfacing beside a fishing boat",
+   "caption": "Planche · Tritons"
+  },
+  "anges": {
+   "id": "bestiaire-anges",
+   "src": "assets/illus/bestiaire-anges.webp",
+   "alt": "immobile living angels squatting on the buttresses of a great hall like gargoyles",
+   "caption": "Planche · Anges"
+  },
+  "golems": {
+   "id": "bestiaire-golems",
+   "src": "assets/illus/bestiaire-golems.webp",
+   "alt": "a stone golem carrying loads through a rocky clan town",
+   "caption": "Planche · Golems"
+  },
+  "zombies": {
+   "id": "bestiaire-zombies",
+   "src": "assets/illus/bestiaire-zombies.webp",
+   "alt": "bodies standing at the edge of a marsh",
+   "caption": "Planche · Zombies"
+  },
+  "corben-et-ses-voyages": {
+   "id": "recit-corben",
+   "src": "assets/illus/recit-corben.webp",
+   "alt": "a travelling writer at a roadside inn writing in a journal",
+   "caption": "Planche · Corben et ses Voyages"
+  },
+  "tserand": {
+   "id": "recit-isandre",
+   "src": "assets/illus/recit-isandre.webp",
+   "alt": "a cloaked prophet at a loom in a dark hall",
+   "caption": "Planche · Isandre"
+  },
+  "les-deux-héros": {
+   "id": "recit-deux-heros",
+   "src": "assets/illus/recit-deux-heros.webp",
+   "alt": "a young man and a young woman on a steppe ridge at dusk",
+   "caption": "Planche · Les deux héros"
+  },
+  "le-garçon": {
+   "id": "recit-le-garcon",
+   "src": "assets/illus/recit-le-garcon.webp",
+   "alt": "a young man speaking on a low rock to a crowd of armed strangers",
+   "caption": "Planche · Le garçon"
+  },
+  "la-fille": {
+   "id": "recit-la-fille",
+   "src": "assets/illus/recit-la-fille.webp",
+   "alt": "a young woman standing over a fallen forest",
+   "caption": "Planche · La fille"
+  },
+  "la-trilogie-—-secondes-guerres-tisserrandes": {
+   "id": "trilogie",
+   "src": "assets/illus/trilogie.webp",
+   "alt": "an imperial road under a column of smoke",
+   "caption": "Planche · La trilogie — Secondes Guerres Tisserrandes"
+  },
+  "la-marche-des-cendres-—-variante": {
+   "id": "variante-marche-des-cendres",
+   "src": "assets/illus/variante-marche-des-cendres.webp",
+   "alt": "a long exile column crossing ash-coloured fields",
+   "caption": "Planche · La Marche des Cendres — variante"
+  },
+  "le-concert-des-astres-—-variante": {
+   "id": "variante-concert-des-astres",
+   "src": "assets/illus/variante-concert-des-astres.webp",
+   "alt": "a great alignment of stars over a circle of astrologer towers",
+   "caption": "Planche · Le Concert des Astres — variante"
+  },
+  "le-sel-et-le-sang-—-variante": {
+   "id": "variante-sel-et-sang",
+   "src": "assets/illus/variante-sel-et-sang.webp",
+   "alt": "salt pans on a cliff coast",
+   "caption": "Planche · Le Sel et le Sang — variante"
+  }
+ },
+ "by_url": {}
+}

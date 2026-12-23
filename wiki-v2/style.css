@@ -1,0 +1,367 @@
+/* ===== Les Chroniques des Arts — Warhammer RPG 1st Ed Style ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IM+Fell+English:ital@0;1&display=swap');
+
+:root {
+  --bg-dark: #0d0a08;
+  --bg-panel: #1a1510;
+  --bg-content: #221b14;
+  --bg-parchment: #2a2018;
+  --text-main: #d4c5a9;
+  --text-muted: #8a7a65;
+  --text-bright: #e8dcc8;
+  --accent-gold: #c5a050;
+  --accent-red: #8b2020;
+  --accent-dark-red: #5a1010;
+  --border-dark: #3a2a1a;
+  --border-light: #5a4a30;
+  --shadow: rgba(0, 0, 0, 0.6);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Cormorant Garamond', 'Times New Roman', serif;
+  font-size: 16px;
+  line-height: 1.7;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* === Sidebar === */
+#sidebar {
+  width: 280px;
+  min-width: 280px;
+  background: var(--bg-panel);
+  border-right: 2px solid var(--border-dark);
+  padding: 0;
+  overflow-y: auto;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#sidebar-header {
+  padding: 24px 20px 16px;
+  border-bottom: 1px solid var(--border-dark);
+  text-align: center;
+}
+
+#sidebar-header h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--accent-gold);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  text-shadow: 0 0 10px rgba(197, 160, 80, 0.3);
+}
+
+#sidebar-header .subtitle {
+  font-family: 'IM Fell English', serif;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+#sidebar-nav {
+  padding: 12px 0;
+  flex: 1;
+}
+
+#sidebar-nav ul {
+  list-style: none;
+}
+
+#sidebar-nav > ul > li {
+  margin: 0;
+}
+
+#sidebar-nav a {
+  display: block;
+  padding: 6px 20px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+#sidebar-nav a:hover {
+  color: var(--text-bright);
+  background: rgba(197, 160, 80, 0.08);
+  border-left-color: var(--accent-gold);
+}
+
+#sidebar-nav a.active {
+  color: var(--accent-gold);
+  border-left-color: var(--accent-gold);
+}
+
+#sidebar-nav .nav-section {
+  padding: 10px 20px 4px;
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent-red);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border-top: 1px solid var(--border-dark);
+  margin-top: 8px;
+}
+
+#sidebar-nav .nav-sub a {
+  padding-left: 36px;
+  font-size: 13px;
+}
+
+#sidebar-nav .nav-subsub a {
+  padding-left: 52px;
+  font-size: 12px;
+  color: #6a5a45;
+}
+
+#sidebar-footer {
+  padding: 12px 20px;
+  border-top: 1px solid var(--border-dark);
+  font-size: 11px;
+  color: var(--text-muted);
+  text-align: center;
+  font-style: italic;
+}
+
+/* === Main Content === */
+#content {
+  flex: 1;
+  padding: 40px 60px 80px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#content-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+/* === Typography === */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cinzel', serif;
+  color: var(--accent-gold);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 50px 0 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--accent-dark-red);
+  text-shadow: 0 0 20px rgba(197, 160, 80, 0.2);
+}
+
+h2 {
+  font-size: 24px;
+  margin: 36px 0 16px;
+  color: var(--accent-gold);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+h3 {
+  font-size: 19px;
+  margin: 28px 0 12px;
+  color: var(--text-bright);
+}
+
+h4 {
+  font-size: 16px;
+  margin: 22px 0 10px;
+  color: var(--text-bright);
+  font-weight: 600;
+}
+
+h5 {
+  font-size: 14px;
+  margin: 18px 0 8px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+p {
+  margin-bottom: 14px;
+  text-align: justify;
+  hyphens: auto;
+}
+
+strong {
+  color: var(--text-bright);
+  font-weight: 600;
+}
+
+em {
+  color: var(--accent-gold);
+  font-style: italic;
+}
+
+a {
+  color: var(--accent-gold);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(197, 160, 80, 0.4);
+}
+
+a:hover {
+  color: var(--text-bright);
+  border-bottom-color: var(--text-bright);
+}
+
+/* === Blockquotes (annotations) === */
+blockquote {
+  margin: 16px 0;
+  padding: 12px 20px;
+  background: rgba(139, 32, 32, 0.1);
+  border-left: 3px solid var(--accent-red);
+  font-style: italic;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* === Tables === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+th {
+  background: var(--bg-parchment);
+  color: var(--accent-gold);
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-light);
+  text-align: left;
+}
+
+td {
+  padding: 8px 12px;
+  border: 1px solid var(--border-dark);
+  color: var(--text-main);
+}
+
+tr:nth-child(even) td {
+  background: rgba(42, 32, 24, 0.3);
+}
+
+/* === Lists === */
+ul, ol {
+  margin: 12px 0 16px;
+  padding-left: 28px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* === Horizontal rules === */
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+  margin: 36px 0;
+}
+
+/* === Code === */
+code {
+  font-family: 'Courier New', monospace;
+  background: var(--bg-parchment);
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-size: 13px;
+  color: var(--accent-gold);
+}
+
+/* === Decorative elements === */
+.ornament {
+  text-align: center;
+  margin: 30px 0;
+  color: var(--accent-gold);
+  font-size: 20px;
+  opacity: 0.5;
+}
+
+.section-icon {
+  display: inline-block;
+  margin-right: 8px;
+  opacity: 0.7;
+}
+
+/* === Art cards === */
+.art-card {
+  background: var(--bg-parchment);
+  border: 1px solid var(--border-light);
+  border-radius: 4px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+/* === Scrollbar === */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-gold);
+  opacity: 0.5;
+}
+
+/* === Map === */
+#map-container {
+  text-align: center;
+  margin: 30px 0;
+}
+
+#map-container img {
+  max-width: 100%;
+  border: 2px solid var(--border-light);
+  border-radius: 4px;
+  box-shadow: 0 8px 24px var(--shadow);
+}
+
+/* === Responsive === */
+@media (max-width: 900px) {
+  body { flex-direction: column; }
+  #sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border-right: none;
+    border-bottom: 2px solid var(--border-dark);
+  }
+  #content { padding: 24px 20px 60px; }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "sans-condors",
+  "nom": "Sans condors",
+  "description": "Les chevaucheurs de condors disparaissent ; la reconnaissance aerienne est reprise par des vigies cotieres et les routes basculent.",
+  "seed": 1707,
+  "delta": {
+    "regions": {
+      "empire": {
+        "population_initiale": 255000,
+        "stabilite": 0.66,
+        "dominance": 0.79
+      },
+      "ports": {
+        "population_initiale": 390000,
+        "richesse_initiale": 3620000,
+        "capacite": 640000,
+        "stabilite": 0.72,
+        "dominance": 1.38
+      },
+      "desert": {
+        "population_initiale": 108000,
+        "richesse_initiale": 1360000,
+        "stabilite": 0.49,
+        "dominance": 0.68
+      },
+      "condors": {
+        "population_initiale": 12000,
+        "richesse_initiale": 120000,
+        "stabilite": 0.32
+      }
+    },
+    "factions": {
+      "supprimer": ["chevaucheurs-condors"],
+      "ajouter": [
+        {
+          "id": "vigies-cotieres",
+          "nom": "Vigies cotieres",
+          "mobile": true,
+          "territoire": "ports",
+          "couloirs_de_raid": [],
+          "mobilite": 0.69,
+          "agressivite": 0.27,
+          "regions_visitees": ["ports", "desert", "cites-califat", "ordres-frontiere"]
+        }
+      ]
+    },
+    "creatures": {
+      "supprimer": ["condor-geant"]
+    },
+    "routes": {
+      "supprimer": ["route-ciel-1", "route-ciel-2"],
+      "ajouter": [
+        {"id": "route-littorale-1", "de": "ports", "vers": "cites-califat", "capacite": 17600, "risque": 0.21},
+        {"id": "route-littorale-2", "de": "ports", "vers": "ordres-frontiere", "capacite": 8900, "risque": 0.18}
+      ]
+    },
+    "chronologie_base": {
+      "modifier": {
+        "concorde-ciel": {
+          "type": "reforme",
+          "titre": "Charte des Vigies Cotieres",
+          "cause": "La reconnaissance aerienne est remplacee par un reseau de balises et de guetteurs marins.",
+          "consequence": "La guerre desertique ralentit, mais la cote controle l'information strategique.",
+          "region": "ports",
+          "regions": ["ports", "desert", "cites-califat"],
+          "factions": ["vigies-cotieres"],
+          "creatures": [],
+          "lieu": "darse-argent"
+        },
+        "table-astrale": {
+          "factions": ["vigies-cotieres"],
+          "creatures": [],
+          "consequence": "Les caravanes s'appuient sur les relais marins plutot que sur les routes aeriennes.",
+          "amplitude": 44
+        }
+      },
+      "ajouter": [
+        {
+          "id": "guerre-balises",
+          "year": -1498,
+          "type": "guerre",
+          "titre": "Guerre des Balises",
+          "cause": "Les tours de signaux des vigies sont capturees puis retournees contre les convois.",
+          "consequence": "Un camp desertique perd l'avantage et les routes basculent vers la cote.",
+          "region": "ports",
+          "regions": ["ports", "desert", "ordres-frontiere"],
+          "factions": ["vigies-cotieres", "nomades"],
+          "macro": true,
+          "amplitude": 51
+        },
+        {
+          "id": "rupture-filons",
+          "year": -1420,
+          "type": "catastrophe",
+          "titre": "Rupture des Filons Sacres",
+          "cause": "Sans veille aerienne, les puits de cristaux sont pilles puis perdus en chaine.",
+          "consequence": "Le desert perd le controle de ses filons et la richesse bascule vers les ports.",
+          "region": "desert",
+          "regions": ["desert", "cites-califat", "ports"],
+          "factions": ["vigies-cotieres"],
+          "macro": true,
+          "amplitude": 59
+        }
+      ]
+    }
+  }
+}

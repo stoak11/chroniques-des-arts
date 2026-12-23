@@ -1,0 +1,216 @@
+{
+  "id": "diaspora-tisserrande",
+  "titre": "LA DIASPORA TISSERRANDE",
+  "sous_titre": "Carte de La Diaspora Tisserrande",
+  "figure": "Pl. 37",
+  "seed": 86427,
+  "echelle_denom": 250000,
+  "monde": {
+    "lon": 4.2755,
+    "lat": 44.36,
+    "systeme": "coordonnees-monde v1"
+  },
+  "etendue_m": [
+    26427,
+    35809
+  ],
+  "alt_max_m": 2100,
+  "relief": [
+    {
+      "type": "crest",
+      "x": 0.34,
+      "y": 0.62,
+      "h": 1890,
+      "sx": 0.1,
+      "sy": 0.3,
+      "rot": -28
+    },
+    {
+      "type": "crest",
+      "x": 0.62,
+      "y": 0.3,
+      "h": 1722,
+      "sx": 0.09,
+      "sy": 0.26,
+      "rot": 22
+    },
+    {
+      "type": "peak",
+      "x": 0.42,
+      "y": 0.44,
+      "h": 2100,
+      "sx": 0.06,
+      "sy": 0.06
+    },
+    {
+      "type": "peak",
+      "x": 0.2,
+      "y": 0.24,
+      "h": 1428,
+      "sx": 0.07,
+      "sy": 0.07
+    },
+    {
+      "type": "plain",
+      "x": 0.72,
+      "y": 0.82,
+      "h": 120,
+      "sx": 0.16,
+      "sy": 0.1
+    }
+  ],
+  "cols": [
+    {
+      "nom": "Col du Guet",
+      "x": 0.714,
+      "y": 0.693,
+      "alt": 2222
+    },
+    {
+      "nom": "Nœud d'Arkhel",
+      "x": 0.322,
+      "y": 0.708,
+      "alt": 2068
+    },
+    {
+      "nom": "Col des Veilleurs",
+      "x": 0.766,
+      "y": 0.685,
+      "alt": 2613
+    }
+  ],
+  "cours_eau": [
+    {
+      "nom": "Rivière 1 de La",
+      "source": [
+        0.363,
+        0.241
+      ],
+      "embouchure": [
+        0.899,
+        0.837
+      ],
+      "delta": false
+    }
+  ],
+  "bois": [
+    {
+      "nom": "Bois 1 de La",
+      "x": 0.509,
+      "y": 0.397,
+      "rx": 0.096,
+      "ry": 0.08
+    }
+  ],
+  "lieux": [
+    {
+      "nom": "Relais Haut",
+      "x": 0.8,
+      "y": 0.9,
+      "type": "texte"
+    },
+    {
+      "nom": "Camp de Route",
+      "x": 0.31,
+      "y": 0.4,
+      "type": "tour"
+    },
+    {
+      "nom": "Maisons De Nœud",
+      "x": 0.66,
+      "y": 0.6,
+      "type": "texte"
+    },
+    {
+      "nom": "Relais Sans Enseigne",
+      "x": 0.72,
+      "y": 0.46,
+      "type": "texte"
+    }
+  ],
+  "toponymes": {
+    "cols": [
+      {
+        "nom": "Col du Guet",
+        "x": 0.714,
+        "y": 0.693,
+        "alt": 2222,
+        "importance": 9
+      },
+      {
+        "nom": "Nœud d'Arkhel",
+        "x": 0.322,
+        "y": 0.708,
+        "alt": 2068,
+        "importance": 9
+      },
+      {
+        "nom": "Col des Veilleurs",
+        "x": 0.766,
+        "y": 0.685,
+        "alt": 2613,
+        "importance": 9
+      }
+    ],
+    "bois": [
+      {
+        "nom": "Bois 1 de La",
+        "x": 0.509,
+        "y": 0.397,
+        "rx": 0.096,
+        "ry": 0.08,
+        "importance": 8
+      }
+    ],
+    "cours_eau": [
+      {
+        "nom": "Rivière 1 de La",
+        "source": [
+          0.363,
+          0.241
+        ],
+        "embouchure": [
+          0.899,
+          0.837
+        ],
+        "delta": false,
+        "importance": 7
+      }
+    ],
+    "lieux": [
+      {
+        "nom": "Relais Haut",
+        "x": 0.8,
+        "y": 0.9,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Camp de Route",
+        "x": 0.31,
+        "y": 0.4,
+        "type": "tour",
+        "importance": 6
+      },
+      {
+        "nom": "Maisons De Nœud",
+        "x": 0.66,
+        "y": 0.6,
+        "type": "texte",
+        "importance": 6
+      },
+      {
+        "nom": "Relais Sans Enseigne",
+        "x": 0.72,
+        "y": 0.46,
+        "type": "texte",
+        "importance": 6
+      }
+    ]
+  },
+  "profil_region": {
+    "stabilite": 0.48,
+    "militarisme": 0.37,
+    "ouverture": 0.75
+  }
+}

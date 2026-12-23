@@ -1,0 +1,44 @@
+Prêtre lumineux|La seconde veille|Un allié consacré rate un jet pour rester debout.|Réaction|Dépense son jeton de Veillée. Il relance le d20 immédiatement. Le jeton est perdu même en cas d’échec.
+Sorcier|La marge du copiste|Tu rates de 1 ou 2 un sort inscrit sur ton parchemin.|Libre|Paie 1 RE de plus pour relancer le d20 sans repayer le sort. Le procédé et la cible restent les mêmes.
+Naturel|Le chemin rendu|Tu as satisfait le besoin du lieu et il accepte de guider le groupe.|Action|Désigne un compagnon. Il ignore le désavantage du terrain sur sa prochaine traversée de ce lieu avant la fin de la scène.
+Maître runique|Le mot de secours|Le porteur rate un geste conforme à la vocation de l’objet.|Libre|Avec son accord, il dépense la dernière charge pour relancer son d20. Le mot reste gravé, l’objet est vide.
+Shaman|L’oreille du chasseur|Ton sens emprunté te permettrait de repérer une embuscade que tu viens de manquer.|Réaction|Mets fin à la préparation pour relancer ton jet de Perception. Tu perds ce sens même si tu échoues.
+Astrologue|La mesure témoin|Ton dé est en réserve et tu peux refaire la mesure depuis un autre point.|Action|Le MJ dit si la condition tient encore. Si elle a changé, efface le dé ; sinon conserve sa valeur et sa cible. Aucun nouveau lancer.
+Chevaucheur de condor|Le crochet de retour|Tu rates la prise d’un objet en vol ou au grappin.|Libre|Dépense 1 élan pour relancer le d20. Dans les deux cas, poursuis ta sortie sans t’arrêter.
+Chevaucheur de triton|L’écume au visage|Un projectile touche un voisin à moins de 2 m et ta gourde contient une dose.|Réaction|Dépense 1 dose pour réduire de 2 les dégâts avant armure. La dose ne régénère personne.
+Perception|Le mot manquant|Tu as raté l’écoute d’une phrase et la même voix reprend la parole.|Réaction|Relance le d20 d’écoute. Sur réussite, le MJ restitue les mots couverts par le bruit, sans révéler l’intention.
+Pistage|La double empreinte|Tu perds la piste à une bifurcation mais un allié garde la dernière trace.|Action|Reviens à sa hauteur et relance ton d20. Sur réussite, identifie la bonne sortie du carrefour.
+Discrétion|Dans son ombre|Tu viens de franchir un passage sans être vu.|Libre|Donne +2 au prochain jet de Discrétion d’un allié qui suit exactement ton trajet avant ton prochain tour.
+Escrime|La garde offerte|Un adversaire au contact manque sa frappe contre toi.|Réaction|Renonce à riposter. Donne +2 au prochain jet de désarmement contre lui avant ton prochain tour.
+Lutte|La clé courte|Tu tiens encore le poignet saisi à ton tour précédent.|Action|Sur réussite contre sa Défense, il lâche l’objet à tes pieds. Libère le poignet, même sur un échec. Aucun dégât.
+Athlétisme|Le dernier appui|Ton saut échoue de 1 ou 2 et tu as une main libre.|Réaction|Tu restes suspendu au bord opposé. Dépense ton prochain mouvement pour te hisser ou lâche prise.
+Escalade|Le second piton|Tu as posé un ancrage et tu rates la montée juste au-dessus.|Réaction|Arrête ta chute à l’ancrage. Tu perds le reste de ton déplacement mais ne subis aucun dégât de chute.
+Natation|Le sac à la dérive|Tu rates un jet pour franchir un courant avec ton sac.|Libre|Abandonne le sac au courant pour relancer le d20. Même sur réussite, tu dois le retrouver en aval.
+Marche en charge|À deux épaules|Un compagnon au contact doit franchir une pente en surcharge.|Action|Prends 2 points de sa charge jusqu’au sommet. Recalculez tous les deux la surcharge avant la montée.
+Batellerie|La seconde amarre|Tu rates un accostage de 1 ou 2 et une corde libre atteint le quai.|Réaction|Laisse la corde à quai et relance ton d20. En cas de nouvel échec, applique une seule fois le choc annoncé.
+Lecture des courants|La veine calme|Ton flotteur vient de révéler le courant sous la rive.|Libre|Désigne un nageur qui t’entend. Il gagne +2 sur son premier jet de Natation dans cette veine avant ton prochain tour.
+Orientation|Le troisième repère|Tu rates ton jet de cap et trouves un troisième repère indépendant.|Action|Relance ton d20 avant de repartir. Si tu rates encore, le MJ élimine une direction fausse sans indiquer la bonne.
+Survie|Le côté sous le vent|Ton abri est prêt avant la pluie.|Libre|Choisis deux occupants. Ils ignorent le prochain désavantage dû au froid jusqu’à l’aube.
+Dressage|Le rappel familier|Une bête que tu as dressée fuit un bruit et peut encore t’entendre.|Réaction|Sur 12 ou plus, elle s’immobilise jusqu’à ton tour. Elle ne revient pas d’elle-même.
+Équitation|Le genou au mur|Ta monture rate un virage et tu peux lâcher un objet tenu.|Réaction|Laisse tomber l’objet pour relancer le d20 du virage. Il reste sur place même si tu chutes.
+Médecine|La dernière compresse|Tu rates de 1 ou 2 une stabilisation et disposes d’un pansement neuf.|Libre|Consomme le pansement pour relancer le d20. Atteins 12 pour stabiliser, sans rendre de PV.
+Herboristerie|La feuille témoin|Tu as identifié la plante et gardé une feuille intacte.|Action|Consomme la feuille pour donner +2 au prochain jet d’identification de la même espèce par un allié pendant la scène.
+Artisanat|La pièce sacrifiée|Ta réparation de fortune échoue et tu as un second outil compatible.|Libre|Démonte cet outil pour relancer le d20. Il reste inutilisable jusqu’à la halte, même sur réussite.
+Serrurerie|Le crochet tordu|Tu rates de 1 ou 2 une serrure ordinaire avec un crochet de rechange.|Libre|Brise ton premier crochet et relance le d20 avec l’autre. Si tu rates encore, la serrure reste fermée.
+Comptabilité|La quittance|Tu as isolé la somme manquante et le créancier reconnaît le reçu.|Libre|Donne +2 au prochain jet de Négociation sur cette dette durant l’entretien. Le reçu ne prouve pas la fraude.
+Négociation|La concession|Ton offre échoue et tu peux satisfaire une condition déjà nommée.|Libre|Accorde cette concession pour relancer le d20. Même si l’accord échoue, ta promesse tient.
+Commandement|Le point fixe|Tu as rallié les volontaires et l’un d’eux rate un jet pour tenir sa position.|Réaction|S’il t’entend, il relance ce d20 sans changer de poste. Tu renonces à toute autre réaction cette passe.
+Enseignement|L’erreur utile|L’élève a raté le geste que tu viens de lui montrer.|Action|Désigne l’erreur. Son prochain essai du même geste avant la halte gagne +2, sans avantage d’enseignement.
+Interprétation|Le geste en retour|Ton interlocuteur reproduit ton signe après un malentendu.|Libre|Relance ton d20 pour corriger une seule information : lieu, heure ou nombre. Les autres ambiguïtés subsistent.
+Épée à une main|Le contretemps|La cible vient de dépenser sa réaction contre un allié et ta seconde main est libre.|Frappe|Sur une touche, ajoute 2 dégâts avant armure. Tu dois frapper pendant la même passe.
+Épée à deux mains|Le pas lourd|Tu as repoussé cette cible à ton tour précédent et elle est toujours à portée.|Frappe|Renonce à tout déplacement ce tour. Sur une touche, relance le plus faible des deux d6 de dégâts.
+Dague|Sous la garde|Un allié maintient la cible en lutte au moment du coup.|Frappe|Sur une touche, ajoute 2 dégâts avant armure. Si la prise cesse avant le jet, frappe sans ce bonus.
+Hache à une main|Le retour du fer|Un allié a écarté l’écu de ta cible pendant cette passe.|Frappe|Sur une touche, ajoute 2 dégâts avant armure. Cette frappe ne crochète pas l’écu.
+Grande hache|Le bois qui cède|Tu frappes une porte de bois sans te déplacer ce tour.|Frappe|Si ton d12 de dégâts donne 1, 2 ou 3, relance-le avant de doubler les dégâts sur le bois.
+Masse|Le défaut du métal|La cible porte une cuirasse rigide et a déjà paré cette passe.|Frappe|Sur une touche, ajoute 1 dégât avant armure. La masse ignore toujours 1 point de protection rigide.
+Armes d’hast|La lance calée|Une cible entre à portée de ta lance après au moins 4 m en ligne droite vers toi.|Riposte|Sur une touche, ajoute 2 dégâts avant armure. Tu ne stoppes pas sa course. Impossible avec une gaffe.
+Bouclier|Tenir le bord|Ta parade au bouclier vient de faire manquer une attaque de mêlée.|Libre|Recule de 1 m sans riposte avec un allié adjacent consentant. La parade a déjà consommé ta réaction.
+Bâton|Le coup de talon|La cible est encore à terre quand tu frappes.|Frappe|Sur une touche, ajoute 2 dégâts avant armure. Ce coup ne maintient pas la cible au sol.
+Arc|La respiration|Tu manques de 1 ou 2 un tir ordinaire sans avoir bougé ce tour.|Libre|Renonce au reste de ton mouvement et dépense une seconde flèche pour relancer le d20. Une seule touche possible, sans bonus de geste.
+Arbalète|La fenêtre étroite|Tu as mis cette ouverture en joue au tour précédent et gardé ton appui.|Frappe|Sur une touche à travers cette ouverture, ajoute 2 dégâts au total du carreau avant armure. Recharge normalement.
+Armes de jet|À bout de course|Tu as parcouru au moins 5 m vers ta cible et tu lances à 3 m ou moins.|Frappe|Sur une touche, relance le d6 de dégâts s’il donne 1 ou 2. Un seul projectile dépensé.

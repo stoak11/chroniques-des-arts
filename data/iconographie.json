@@ -1,0 +1,52 @@
+{
+  "_doc": "Iconographie canonique. Deux usages : (1) mémoire du monde, (2) source des contraintes de génération d'images — tout prompt d'illustration doit être construit en ajoutant les symboles et en excluant les interdits. Décision de Stan, 16/12/2026.",
+  "version": 1,
+  "mis_a_jour": "2026-12-16",
+  "interdits_globaux": [
+    "croix chrétienne, crucifix, chrisme",
+    "mitre épiscopale, crosse pastorale, anneau épiscopal",
+    "chapelet, rosaire, encensoir d'église",
+    "plan d'église en croix latine",
+    "auréole de saint, nimbe circulaire chrétien",
+    "anges à ailes plumeuses de la peinture religieuse occidentale",
+    "toute inscription latine liturgique"
+  ],
+  "motif": "Le Lumineux n'est pas une Église de notre monde. Aucun de ses emprunts religieux visuels ne doit apparaître dans une gravure, un emblème, un plan ou un décor.",
+  "arts": {
+    "l-art-lumineux": {
+      "nom": "L'Art Lumineux",
+      "symboles": [
+        "le soleil — disque rayonnant, source et mesure de la lumière",
+        "la flamme — cierge, brasier, lanterne",
+        "le phare — la lumière hissée en hauteur, visible de loin",
+        "la torche — la lumière portée à la main",
+        "l'aigle bicéphale impérial — une tête de dragon, une tête d'aigle"
+      ],
+      "interdits": [
+        "croix sous toutes ses formes",
+        "mitre épiscopale et crosse",
+        "ornements de chasuble brodés de croix"
+      ],
+      "a_decider": [
+        "signification des deux têtes de l'aigle (dragon / aigle) et leur lien avec les deux trônes",
+        "l'aigle est-il impérial seul, ou aussi porté par l'Église ?"
+      ],
+      "lexique": {
+        "_statut": "tranché par Stan le 16/12/2026 : renommer seulement les mots les plus connotés, garder les autres",
+        "chef du clergé": "le Porte-Flamme — remplace « pape »",
+        "rituel central": "la Veillée — remplace « messe »",
+        "temple de la capitale": "le Grand Phare — remplace « cathédrale »",
+        "conservés tels quels": ["prêtre", "liturgie", "angélisation", "conclave"]
+      },
+      "prompt_positif": "sun disc with straight radiating rays, tall flames, a blazing beacon tower, hand-held torches, a double-headed eagle with one dragon head and one eagle head",
+      "prompt_negatif": "christian cross, crucifix, chi-rho, bishop's mitre, crozier, rosary, church floor plan in latin cross, saint's halo, feathered biblical angels, latin liturgical inscription"
+    }
+  },
+  "emblemes": {
+    "empire-lumineux": {
+      "motif_principal": "aigle bicéphale (tête de dragon + tête d'aigle)",
+      "supports": ["soleil rayonnant", "torches", "flammes"],
+      "lecture": "emblème porté par les deux trônes — sens exact à trancher"
+    }
+  }
+}

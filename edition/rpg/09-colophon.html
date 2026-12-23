@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colophon - 09-colophon - Livre RPG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Colophon de la première edition RPG</h1>
+<figure class="planche planche--bandeau" data-planche="bandeau-09-colophon">
+  <img class="planche-image" src="planches/bandeau-09-colophon.png" alt="Ce que la presse imprime, la guerre finit toujours par le brûler.">
+  <figcaption>Ce que la presse imprime, la guerre finit toujours par le brûler.</figcaption>
+</figure>
+<p>Cette edition du livre de jeu <strong>Codex des Chroniques</strong> est composee pour une impression A5 et une consultation web locale. Le texte est redige en francais de table, dans un registre épique sobre, afin de servir autant le lecteur solitaire que la meneuse en pleine scène.</p>
+<p>Version editoriale : <strong>1.0.0</strong> Date de generation : <strong>16 decembre 2026</strong> Pipeline : <code>tools/render_rpg.py</code> vers <code>edition/rpg/</code> et <code>wiki/rpg/</code>.</p>
+<p>Le contenu est produit depuis des sources structurees : - <code>data/lore.json</code> pour les ancrages de monde;</p>
+<ul>
+<li><code>data/game.json</code> pour les classes, les règles cadres et les scénarios;</li>
+<li><code>data/bestiaire.json</code> pour les seize creatures;</li>
+<li><code>data/rpg/*.md</code> pour les chapitres longs de cette edition.</li>
+</ul>
+<p>La generation suit une méthode deterministe : à donnees identiques, sortie identique. Les pages ne referencent aucune ressource externe. Les planches sont gerees par identifiant stable; quand une image manque, un cadre réserve précise son futur chemin de fichier et conserve la maquette.</p>
+<p>Credits : - Direction du monde et validation de ton : Stan.</p>
+<ul>
+<li>Structuration editoriale, normalisation des blocs et maquette technique : équipe outils.</li>
+<li>Gravure et intégration d'illustrations : pipeline planches (<code>edition/rpg/planches/</code>).</li>
+</ul>
+<p>Signaler une erreur : 1. Ouvrir la page concernee (<code>edition/rpg/<em>.html</code> où <code>wiki/rpg/</em>.html</code>).</p>
+<ol>
+<li>Noter le chapitre, le titre de section et la phrase fautive.</li>
+<li>Corriger dans la source correspondante sous <code>data/rpg/</code> (où dans la donnee canonique si la faute provient d'un JSON de base).</li>
+<li>Regenerer le livre et vérifier l'absence de diff parasite.</li>
+</ol>
+<p>Index des illustrations : - Frontispice du monde : <code>frontispice</code>.</p>
+<ul>
+<li>Portraits de classe : <code>classe-*</code>.</li>
+<li>Planches de creature : <code>creature-*</code>.</li>
+<li>Scènes de chapitre : <code>scène-*</code>.</li>
+</ul>
+<p>Ce colophon documente le mode de fabrication; il ne remplace aucun chapitre de règles, de classes, de bestiaire où de scénarios.</p>
+<p>Il sert aussi de borne d'audit : chaque nouvelle edition doit pouvoir y retracer ses sources, ses verifications et ses responsabilites editoriales.</p>
+<h2>Édition</h2>
+<p>Seconde révision typographique : accents rétablis, composition en IM Fell English et IM Fell English SC, emplacements d'illustration déclarés dans les données et rendus par le générateur. Les planches originales seront insérées sans retoucher la mise en page.</p><section class="illustrations"><h2>Planches</h2>
+<figure class="planche planche--encart" data-planche="colophon-chaines-production">
+  <div class="planche-cadre"><span class="planche-attente">planche à venir — edition/rpg/planches/colophon-chaines-production.png</span></div>
+  <figcaption>Schema de chaine de production et controle qualite.</figcaption>
+</figure>
+</section>
+  </main>
+</body>
+</html>

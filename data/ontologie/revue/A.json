@@ -1,0 +1,7184 @@
+[
+ {
+  "message": 3270,
+  "classe": "mixte",
+  "faits": [
+   [
+    "JDR",
+    "Extension",
+    "illustrer",
+    "classes jouables",
+    "projet"
+   ],
+   [
+    "JDR",
+    "Extension",
+    "présenter",
+    "exemples de sorts",
+    "projet"
+   ],
+   [
+    "édition",
+    "Codex",
+    "exiger",
+    "style et design soignés",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 3441,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 3450,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 3805,
+  "classe": "mixte",
+  "faits": [
+   [
+    "édition",
+    "Codex",
+    "destination",
+    "site en ligne",
+    "projet"
+   ],
+   [
+    "édition",
+    "Codex",
+    "multiplier",
+    "encres noir et blanc",
+    "projet"
+   ],
+   [
+    "édition",
+    "Codex",
+    "multiplier",
+    "propositions de lieux et de cultures",
+    "projet"
+   ],
+   [
+    "atlas",
+    "contour",
+    "éviter",
+    "continent trop rond",
+    "rejet"
+   ],
+   [
+    "atlas",
+    "contour",
+    "prolonger",
+    "chaîne centrale par volcans puis îles volcaniques",
+    "piste"
+   ],
+   [
+    "atlas",
+    "contour",
+    "ajouter",
+    "péninsules",
+    "piste"
+   ],
+   [
+    "atlas",
+    "animation",
+    "inspiration",
+    "Kings and Generals",
+    "projet"
+   ],
+   [
+    "atlas",
+    "animation",
+    "montrer",
+    "frontières lisibles",
+    "projet"
+   ],
+   [
+    "atlas",
+    "animation",
+    "montrer",
+    "populations identifiables",
+    "projet"
+   ],
+   [
+    "atlas",
+    "animation",
+    "montrer",
+    "progression chronologique plus fluide",
+    "projet"
+   ],
+   [
+    "atlas",
+    "animation",
+    "ponctuer",
+    "vignettes récurrentes de siège, famine ou invention",
+    "piste"
+   ],
+   [
+    "atlas",
+    "scénario",
+    "retenir",
+    "Les Cendres de Silencium",
+    "projet"
+   ],
+   [
+    "atlas",
+    "scénario",
+    "différer",
+    "détail des intervalles entre grandes guerres",
+    "projet"
+   ],
+   [
+    "magie",
+    "Éloquence",
+    "est",
+    "un Art perdu",
+    "auteur"
+   ],
+   [
+    "JDR",
+    "Éloquence",
+    "classe",
+    "jouable",
+    "rejet"
+   ]
+  ]
+ },
+ {
+  "message": 3940,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Images",
+    "rendu",
+    "trop IA",
+    "rejet"
+   ],
+   [
+    "illustration",
+    "Images",
+    "références brutes",
+    "Magic première édition",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Images",
+    "références brutes",
+    "Warhammer première édition",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 3956,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Images",
+    "style",
+    "cartoon",
+    "rejet"
+   ],
+   [
+    "illustration",
+    "Images",
+    "privilégier",
+    "visages réalistes et noirs profonds",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 4011,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 4028,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Épreuves",
+    "comparer quatre variantes sombres et fantastiques par sujet",
+    "chevaucheurs",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Épreuves",
+    "comparer quatre variantes sombres et fantastiques par sujet",
+    "Citadelle",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Épreuves",
+    "comparer quatre variantes sombres et fantastiques par sujet",
+    "Aethelar",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4036,
+  "classe": "monde",
+  "faits": [
+   [
+    "lexique",
+    "Montures",
+    "correction",
+    "wyvernes et non vouivres",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 4050,
+  "classe": "technique",
+  "faits": [
+   [
+    "atlas",
+    "Frontières",
+    "tracé",
+    "fixe",
+    "rejet"
+   ],
+   [
+    "atlas",
+    "Frontières",
+    "animer",
+    "expansions et reculs",
+    "projet"
+   ],
+   [
+    "atlas",
+    "Peuplement",
+    "multiplier",
+    "villes majeures et mineures",
+    "projet"
+   ],
+   [
+    "atlas",
+    "Peuplement",
+    "accroître fortement",
+    "populations représentées",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4092,
+  "classe": "mixte",
+  "faits": [
+   [
+    "illustration",
+    "Sélection",
+    "retenir",
+    "wyvernes 1 et 2",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Sélection",
+    "retenir",
+    "Citadelle 2",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Sélection",
+    "retenir",
+    "Aethelar 3",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Citadelle",
+    "montrer",
+    "cristaux",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Citadelle",
+    "montrer",
+    "mécanismes magiques articulés",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Citadelle",
+    "montrer",
+    "ville alentour",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Citadelle",
+    "montrer",
+    "arène",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Paysages",
+    "épurer",
+    "composition",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Paysages",
+    "assombrir",
+    "légèrement",
+    "projet"
+   ],
+   [
+    "bestiaire",
+    "Wyverne",
+    "possède",
+    "seules pattes arrière et ailes",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "Wyverne",
+    "confusion",
+    "dragon quadrupède",
+    "rejet"
+   ]
+  ]
+ },
+ {
+  "message": 4492,
+  "classe": "mixte",
+  "faits": [
+   [
+    "bestiaire",
+    "Wyverne",
+    "allure",
+    "malingre",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "Wyverne",
+    "taille",
+    "environ un cheval",
+    "auteur"
+   ],
+   [
+    "illustration",
+    "Citadelle",
+    "masse urbaine",
+    "Dalaran de Warcraft",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Aethelar",
+    "aspect",
+    "gothique monumental terrestre",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Aethelar",
+    "aspect",
+    "cité céleste mystique",
+    "rejet"
+   ],
+   [
+    "illustration",
+    "Aethelar",
+    "distinguer en profondeur",
+    "reliefs urbains",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Aethelar",
+    "distinguer en profondeur",
+    "palais impérial",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Aethelar",
+    "distinguer en profondeur",
+    "Grand Phare alors appelé cathédrale de la Lumière",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Anges",
+    "surveillent",
+    "sanctuaire comme des gargouilles silencieuses",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 4529,
+  "classe": "mixte",
+  "faits": [
+   [
+    "atlas",
+    "Départ",
+    "montrer",
+    "territoire quasi vierge ou influences diffuses comme Celtes et Hittites",
+    "projet"
+   ],
+   [
+    "atlas",
+    "Départ",
+    "faire émerger au fil des événements",
+    "villes",
+    "projet"
+   ],
+   [
+    "atlas",
+    "Départ",
+    "faire émerger au fil des événements",
+    "entités politiques",
+    "projet"
+   ],
+   [
+    "peuples",
+    "Nomades",
+    "répartition",
+    "un peu partout",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 4544,
+  "classe": "mixte",
+  "faits": [
+   [
+    "illustration",
+    "Aethelar",
+    "reprendre",
+    "deuxième vue avec anges capuchonnés",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Wyverne du postier",
+    "conserver à l’identique",
+    "illustration du quotidien",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Monture de garde",
+    "varier depuis le postier",
+    "plus massive",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Monture de garde",
+    "varier depuis le postier",
+    "plus disciplinée",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Monture de garde",
+    "varier depuis le postier",
+    "chevauchée par un chevalier d’élite",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4565,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Citadelle 2",
+    "exposer",
+    "bibliothèques à ciel ouvert",
+    "rejet"
+   ],
+   [
+    "illustration",
+    "Citadelle 2",
+    "laisser deviner",
+    "rayonnages derrière grandes fenêtres",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Citadelle 2",
+    "conserver",
+    "arène",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Citadelle 2",
+    "animer",
+    "duel par manifestations magiques",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4574,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Anges",
+    "retouche",
+    "capuchon grossier et absent au fond",
+    "rejet"
+   ],
+   [
+    "illustration",
+    "Anges",
+    "uniformiser",
+    "capuchons sans changer la scène",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Anges",
+    "essayer",
+    "ailes de lumière plutôt que plumes",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4576,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Citadelle",
+    "rétablir",
+    "tour derrière arène dans composition initiale",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4591,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Cité",
+    "conserver",
+    "vue obtenue",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Cité",
+    "corriger",
+    "ailes lumineuses manquantes en fond",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4598,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Wyverne de guerre",
+    "accentuer",
+    "carrure",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4600,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Chevalier",
+    "figurer",
+    "avec lance et bouclier",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Chevalier",
+    "figurer",
+    "fermement harnaché à sa monture",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4614,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Citadelle",
+    "version",
+    "sans arène",
+    "rejet"
+   ],
+   [
+    "illustration",
+    "Citadelle",
+    "préserver",
+    "proportions du modèle",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Citadelle",
+    "substituer aux bibliothèques de la tour",
+    "balcons et fenêtres",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4621,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Wyverne",
+    "erreurs",
+    "lance mal placée",
+    "rejet"
+   ],
+   [
+    "illustration",
+    "Wyverne",
+    "erreurs",
+    "ailes absentes",
+    "rejet"
+   ],
+   [
+    "illustration",
+    "Wyverne",
+    "erreurs",
+    "quatre pattes",
+    "rejet"
+   ]
+  ]
+ },
+ {
+  "message": 4640,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Wyverne",
+    "valide",
+    "dernière version",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4642,
+  "classe": "technique",
+  "faits": [
+   [
+    "illustration",
+    "Cité",
+    "ajouter",
+    "ailes lumineuses au troisième ange au fond",
+    "projet"
+   ],
+   [
+    "illustration",
+    "Citadelle",
+    "demander",
+    "nouvelle proposition",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 4671,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 6786,
+  "classe": "mixte",
+  "faits": [
+   [
+    "édition",
+    "Illustrations",
+    "suspendre",
+    "jusqu’à disposer de textes plus riches pour les traiter séparément",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Priorité",
+    "intégrer",
+    "gisements localisés",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Priorité",
+    "intégrer",
+    "composition des sols",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Priorité",
+    "intégrer",
+    "fertilité",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Priorité",
+    "intégrer",
+    "impact des milieux sur les migrations",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Priorité",
+    "intégrer",
+    "impact des milieux sur l’histoire",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Priorité",
+    "évaluer",
+    "réemploi de l’existant",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Priorité",
+    "séparer",
+    "contraintes canoniques et intervalles libres",
+    "piste"
+   ],
+   [
+    "politique",
+    "Citadelle",
+    "réduire",
+    "territoire directement administré",
+    "auteur"
+   ],
+   [
+    "politique",
+    "Citadelle",
+    "laisser place à",
+    "sociétés indépendantes",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 6859,
+  "classe": "mixte",
+  "faits": [
+   [
+    "simulation",
+    "Population cible",
+    "vers la trilogie",
+    "environ 100 millions",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Géographie",
+    "garder",
+    "grande silhouette et reliefs avec libertés",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Géographie",
+    "reconstruire",
+    "sous-sol et hydrographie",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Création",
+    "autoriser",
+    "fantastique ponctuel sans envahir le quotidien",
+    "projet"
+   ],
+   [
+    "géographie",
+    "Guerres de l’Éloquence",
+    "laissent",
+    "balafres enchantées ou maudites",
+    "auteur"
+   ],
+   [
+    "géographie",
+    "Balafres",
+    "peuvent attirer ou repousser",
+    "peuplements",
+    "auteur"
+   ],
+   [
+    "géographie",
+    "Balafres",
+    "peuvent engendrer",
+    "sous-cultures",
+    "auteur"
+   ],
+   [
+    "géographie",
+    "Courants telluriques",
+    "importent aux",
+    "grands lieux magiques notamment naturels",
+    "auteur"
+   ],
+   [
+    "géographie",
+    "Courants telluriques",
+    "peuvent favoriser",
+    "jungle luxuriante",
+    "auteur"
+   ],
+   [
+    "géographie",
+    "Courants telluriques",
+    "peuvent favoriser",
+    "volcan actif",
+    "auteur"
+   ],
+   [
+    "politique",
+    "Citadelle",
+    "est",
+    "petite cité-État",
+    "auteur"
+   ],
+   [
+    "politique",
+    "Citadelle",
+    "vocation première",
+    "recherche",
+    "auteur"
+   ],
+   [
+    "politique",
+    "Citadelle",
+    "vocation première",
+    "rassemblement des sorciers",
+    "auteur"
+   ],
+   [
+    "politique",
+    "Citadelle",
+    "commerce",
+    "puissance de fait",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 6938,
+  "classe": "doublon",
+  "faits": [
+   [
+    "politique",
+    "Sept-Lacets",
+    "gouverné par",
+    "familles des cols",
+    "piste"
+   ],
+   [
+    "politique",
+    "Encrier",
+    "conserve",
+    "brouillons des sorciers",
+    "piste"
+   ],
+   [
+    "politique",
+    "Trois-Piles",
+    "contrôle",
+    "passages fluviaux par une ligue de bateliers",
+    "piste"
+   ],
+   [
+    "politique",
+    "Grand Van",
+    "royaume",
+    "agricole des terres noires",
+    "piste"
+   ],
+   [
+    "politique",
+    "Solde",
+    "regroupe",
+    "compagnies libres",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "Cerfs à verrières",
+    "révèlent",
+    "racines profondes dans leurs bois",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "Escarbilles de roche",
+    "annoncent",
+    "éruptions",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "Hirondelles de chaux",
+    "nichent",
+    "bouches des statues de Silencium",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "Cloches de glaise",
+    "signalent",
+    "eau aux Nomades",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7024,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7033,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7191,
+  "classe": "monde",
+  "faits": [
+   [
+    "balafres",
+    "Exemples lisibles",
+    "retenus",
+    "Verger des lendemains",
+    "auteur"
+   ],
+   [
+    "balafres",
+    "Exemples lisibles",
+    "retenus",
+    "Plateau des Famines",
+    "auteur"
+   ],
+   [
+    "balafres",
+    "Exemples lisibles",
+    "retenus",
+    "Rive sourde",
+    "auteur"
+   ],
+   [
+    "balafres",
+    "Cascade renversée",
+    "monte depuis",
+    "lac sans fond",
+    "auteur"
+   ],
+   [
+    "balafres",
+    "Cascade renversée",
+    "alimente",
+    "une rivière",
+    "auteur"
+   ],
+   [
+    "balafres",
+    "Cascade renversée",
+    "nom du fleuve",
+    "Asra",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Cascade renversée",
+    "métiers",
+    "pêcheurs de falaise",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Cascade renversée",
+    "métiers",
+    "sondeurs",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Cascade renversée",
+    "métiers",
+    "meuniers",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Cascade renversée",
+    "faune",
+    "saumons du ciel",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Astrologues",
+    "étudient",
+    "arrêt hypothétique de la remontée",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7198,
+  "classe": "mixte",
+  "faits": [
+   [
+    "simulation",
+    "Peuplement",
+    "ordre",
+    "bassins géographiques avant populations",
+    "projet"
+   ],
+   [
+    "gastronomie",
+    "Saumon du ciel",
+    "est",
+    "mets de luxe extrêmement raffiné et recherché",
+    "auteur"
+   ],
+   [
+    "gastronomie",
+    "Saumon du ciel",
+    "nom",
+    "la Plume",
+    "piste"
+   ],
+   [
+    "gastronomie",
+    "Saumon du ciel",
+    "commercialisation",
+    "salé séché",
+    "piste"
+   ],
+   [
+    "gastronomie",
+    "Saumon du ciel",
+    "commercialisation",
+    "fumé aux bois fruitiers",
+    "piste"
+   ],
+   [
+    "gastronomie",
+    "Saumon du ciel",
+    "commercialisation",
+    "frais",
+    "piste"
+   ],
+   [
+    "gastronomie",
+    "Saumon du ciel",
+    "commercialisation",
+    "vivant",
+    "piste"
+   ],
+   [
+    "gastronomie",
+    "Saumon du ciel",
+    "justifie",
+    "routes spécialisées pour une denrée saisonnière périssable",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7207,
+  "classe": "mixte",
+  "faits": [
+   [
+    "balafres",
+    "Anomalies majeures",
+    "développer",
+    "autres sites",
+    "projet"
+   ],
+   [
+    "balafres",
+    "Anomalies mineures",
+    "présentes",
+    "un peu partout",
+    "auteur"
+   ],
+   [
+    "JDR",
+    "Anomalies mineures",
+    "exploiter",
+    "accroches locales",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 7217,
+  "classe": "mixte",
+  "faits": [
+   [
+    "simulation",
+    "Suite",
+    "avancer",
+    "peuplement et anomalies",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Suite",
+    "distinguer",
+    "pactes de grain et véritables États",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Glacier des moissons",
+    "libère",
+    "blé mûri sous glace réparti selon bornes anciennes",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Baie debout",
+    "à marée basse",
+    "mur de mer et récolte sur les fonds au tambour",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Plaine des chevaux de pierre",
+    "pétrifie",
+    "chevaux de nuit jusqu’au premier rayon",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Col du dégel",
+    "retient",
+    "neige en suspension jusqu’au solstice",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Forêt haute",
+    "rapprochement des jardins flottants",
+    "par leurs racines",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Vignes de braise",
+    "brûlent",
+    "midi puis reverdissent le soir",
+    "piste"
+   ],
+   [
+    "balafres",
+    "Vignes de braise",
+    "vin de cent feux",
+    "goût de poire rôtie",
+    "piste"
+   ],
+   [
+    "JDR",
+    "Anomalies locales",
+    "exemples",
+    "flaque à marée basse",
+    "piste"
+   ],
+   [
+    "JDR",
+    "Anomalies locales",
+    "exemples",
+    "ratures révélées par la rosée",
+    "piste"
+   ],
+   [
+    "JDR",
+    "Anomalies locales",
+    "exemples",
+    "ombres conservées jusqu’à midi",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7264,
+  "classe": "technique",
+  "faits": [
+   [
+    "simulation",
+    "Sept simulations",
+    "nature",
+    "tests d’impact ou ressorts narratifs",
+    "question"
+   ],
+   [
+    "simulation",
+    "Histoire",
+    "un seul scénario",
+    "évolutif après chaque grande séance narrative",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Histoire",
+    "présenter",
+    "variantes concurrentes",
+    "rejet"
+   ],
+   [
+    "simulation",
+    "Histoire",
+    "réserver",
+    "contrefactuels aux tests privés",
+    "piste"
+   ],
+   [
+    "simulation",
+    "Méthode",
+    "avancer par",
+    "périodes et zones",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Méthode",
+    "consulter Stan pour",
+    "arbitrages narratifs",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Méthode",
+    "consulter Stan pour",
+    "créatures",
+    "projet"
+   ],
+   [
+    "simulation",
+    "Méthode",
+    "consulter Stan pour",
+    "cultures",
+    "projet"
+   ],
+   [
+    "Citadelle",
+    "Ville basse",
+    "administration civile",
+    "corporations, familles commerçantes et quartiers",
+    "piste"
+   ],
+   [
+    "Citadelle",
+    "Vallées autonomes",
+    "échangent",
+    "vivres contre savoirs, services et protection",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7304,
+  "classe": "monde",
+  "faits": [
+   [
+    "Citadelle",
+    "Tour",
+    "dépend pour nourrir les apprentis",
+    "négociation avec assemblée des meuniers",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Fils de négociants",
+    "peuvent étudier même peu doués",
+    "contre financement des travaux",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Argent",
+    "achète",
+    "formation et équipement mais pas grade",
+    "piste"
+   ],
+   [
+    "Citadelle",
+    "Sorciers",
+    "doivent leur individualisme",
+    "à la société entière",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Sorciers",
+    "se jaugent obsessionnellement",
+    "selon grade",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Sorciers",
+    "recherchent",
+    "prestige",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Sorciers",
+    "recherchent",
+    "privilèges matériels",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Sorciers",
+    "instrumentalisent souvent",
+    "non-sorciers pour progresser",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Sorciers",
+    "exceptions non rares",
+    "ermites et aventuriers solitaires",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Sorciers",
+    "motivation",
+    "domination hors frime",
+    "rejet"
+   ],
+   [
+    "Citadelle",
+    "Sorciers",
+    "humilient parfois",
+    "qui les provoque",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Sorciers",
+    "raillent",
+    "recours à l’Art contre un profane",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 7320,
+  "classe": "monde",
+  "faits": [
+   [
+    "Citadelle",
+    "Grades",
+    "effectifs distincts",
+    "100 000 puis 10 000 soit 110 000 puis Mille, Cent, Dix et un sommet",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Grades",
+    "dictée répétée",
+    "deux fois mille au lieu du palier des Cent",
+    "dépassé"
+   ],
+   [
+    "Citadelle",
+    "Non-Classés",
+    "accès",
+    "marchés et bibliothèques communes",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Cent Mille",
+    "privilège",
+    "collections réservées et reconnaissance officielle",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Dix Mille",
+    "privilège",
+    "laboratoires collectifs et entraînement spécialisé",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Mille",
+    "privilège",
+    "parchemins rares",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Mille",
+    "privilège",
+    "ateliers et appartements dans la Tour",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Mille",
+    "privilège",
+    "accès privilégié aux composants",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Cent",
+    "privilège",
+    "laboratoires privés, personnel et financement",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Cent",
+    "dirigent",
+    "expéditions",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Cent",
+    "participent aux",
+    "dossiers des Onze sauf secrets",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Dix",
+    "accès",
+    "secrets et artefacts",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Onze",
+    "représentent",
+    "Citadelle à l’international",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Onze",
+    "traitent",
+    "urgences du monde",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Onze",
+    "fixent",
+    "règles entre sorciers",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Sommet",
+    "titre",
+    "Archi-sorcier",
+    "rejet"
+   ],
+   [
+    "Citadelle",
+    "Sommet",
+    "peut privilégier",
+    "recherches personnelles",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Sommet",
+    "peut privilégier",
+    "développement de la Citadelle",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Administration",
+    "souvent dilettante",
+    "sauf spécialistes passionnés",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Administration",
+    "continuité assurée par",
+    "secrétaires et intendants profanes",
+    "piste"
+   ],
+   [
+    "duels",
+    "Grands grades",
+    "égalité",
+    "interne",
+    "auteur"
+   ],
+   [
+    "duels",
+    "promotion",
+    "défier",
+    "n’importe quel membre du grade supérieur",
+    "auteur"
+   ],
+   [
+    "duels",
+    "promotion",
+    "victoire",
+    "échange des grades",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Dans les Cent",
+    "ascension",
+    "voisin immédiatement supérieur jusqu’au Conseil",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 7329,
+  "classe": "monde",
+  "faits": [
+   [
+    "duels",
+    "Format",
+    "choisi par",
+    "accord des deux candidats",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Format",
+    "variantes",
+    "avec ou sans artefacts",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Format",
+    "variantes",
+    "réserves fixes dans deux cristaux géants de part et d’autre de l’arène",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Format",
+    "désaccord",
+    "planification et arbitre",
+    "question"
+   ],
+   [
+    "duels",
+    "Format",
+    "défaut souhaité",
+    "avec artefacts",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Format",
+    "variantes nommées",
+    "duel franc",
+    "piste"
+   ],
+   [
+    "duels",
+    "Format",
+    "variantes nommées",
+    "duel nu",
+    "piste"
+   ],
+   [
+    "duels",
+    "Format",
+    "variantes nommées",
+    "duel de cristal",
+    "piste"
+   ],
+   [
+    "duels",
+    "Format",
+    "variantes nommées",
+    "duel d’épuisement",
+    "piste"
+   ],
+   [
+    "duels",
+    "Format",
+    "variantes nommées",
+    "duel d’orfèvres",
+    "piste"
+   ],
+   [
+    "duels",
+    "Format",
+    "variantes nommées",
+    "duel de convention",
+    "piste"
+   ],
+   [
+    "duels",
+    "Cent",
+    "entrée libre depuis",
+    "Mille",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Dix",
+    "tous prétendants permanents",
+    "au titre de Premier",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Dix",
+    "maintiennent",
+    "classement interne inutile par vanité",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Réforme des Dix",
+    "postérieure à",
+    "fondation de la Citadelle",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Réforme des Dix",
+    "remédie aux",
+    "défis incessants des rangs goulots",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Refus",
+    "déterminer",
+    "conditions et conséquences",
+    "question"
+   ],
+   [
+    "duels",
+    "Refus",
+    "solution",
+    "immunité temporaire puis obligation de défense",
+    "piste"
+   ],
+   [
+    "Citadelle",
+    "Président des Onze",
+    "titre usuel",
+    "Le Premier",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Président des Onze",
+    "style diplomatique",
+    "Le Premier des Artistes",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Président des Onze",
+    "abrégé car",
+    "insultant pour les autres Arts",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Corben",
+    "pourrait rester",
+    "non classé par choix",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7345,
+  "classe": "monde",
+  "faits": [
+   [
+    "duels",
+    "Greffe",
+    "enregistre",
+    "défis, conventions, immunités et résultats",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Greffe",
+    "tenu surtout par",
+    "profanes",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Arbitres",
+    "sorciers avec recours final",
+    "Onze",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Victoire",
+    "ouvre",
+    "repos sans empêcher une rencontre volontaire",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Défi recevable",
+    "impose",
+    "délai de réponse logistique et ponctualité",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Retard",
+    "intrigues",
+    "renseignement coûteux",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Retard",
+    "intrigues",
+    "rétention clandestine du titulaire",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Forfait",
+    "libère",
+    "place disputée par deux prétendants",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Forfait",
+    "gain automatique",
+    "du demandeur",
+    "rejet"
+   ],
+   [
+    "duels",
+    "Artefacts",
+    "condition impérative",
+    "homologation de sécurité par la Citadelle",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Onze",
+    "accordent",
+    "immunités de mission à valeur politique",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Soins",
+    "possibles par",
+    "manifestation sorcière",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Soins",
+    "possibles par",
+    "experts lumineux",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Soins",
+    "dépendance institutionnelle",
+    "Église lumineuse",
+    "rejet"
+   ],
+   [
+    "duels",
+    "Mort",
+    "à éviter et suspecte",
+    "notamment après reddition",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Mort",
+    "cause fréquente",
+    "orgueil poussant à vider sa réserve",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Sauvetage",
+    "retour immédiat d’énergie brute",
+    "cristal ou sorcier prêt à canaliser",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Sauvetage",
+    "séquelles",
+    "coma bref",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Sauvetage",
+    "séquelles",
+    "céphalées sévères",
+    "auteur"
+   ],
+   [
+    "duels",
+    "Sauvetage",
+    "séquelles",
+    "amaigrissement",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Fêtes",
+    "instituer",
+    "manifestations récurrentes autour des duels",
+    "projet"
+   ],
+   [
+    "duels",
+    "Duel franc",
+    "format par défaut sans convention contraire",
+    "réserve personnelle et artefacts homologués",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 7347,
+  "classe": "doublon",
+  "faits": [
+   [
+    "duels",
+    "Défi recevable",
+    "notification",
+    "au greffe via mandataires",
+    "piste"
+   ],
+   [
+    "duels",
+    "Défi recevable",
+    "échéances proposées",
+    "candidatures sept jours",
+    "piste"
+   ],
+   [
+    "duels",
+    "Défi recevable",
+    "échéances proposées",
+    "réponse trente jours",
+    "piste"
+   ],
+   [
+    "duels",
+    "Défi recevable",
+    "échéances proposées",
+    "négociation quinze jours",
+    "piste"
+   ],
+   [
+    "duels",
+    "Défi recevable",
+    "échéances proposées",
+    "duel sous quatre-vingt-dix jours",
+    "piste"
+   ],
+   [
+    "duels",
+    "Artefacts",
+    "n’implique pas",
+    "publicité des propriétés",
+    "piste"
+   ],
+   [
+    "duels",
+    "Sauvetage",
+    "termes proposés",
+    "Saigne",
+    "piste"
+   ],
+   [
+    "duels",
+    "Sauvetage",
+    "termes proposés",
+    "Creux",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7355,
+  "classe": "monde",
+  "faits": [
+   [
+    "Citadelle",
+    "Jours de la Fondation",
+    "annuels",
+    "maîtres, mécènes et familles d’apprentis",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Grande Exhibition",
+    "tous les quatre ans",
+    "découvertes et artefacts",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Jeux des Cent",
+    "tous les dix ans",
+    "duels classés ou amicaux et épreuves",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Anniversaire du Premier",
+    "complète",
+    "calendrier",
+    "auteur"
+   ],
+   [
+    "Citadelle",
+    "Fêtes",
+    "ajouter",
+    "autres événements",
+    "rejet"
+   ],
+   [
+    "magie",
+    "Sorcellerie",
+    "peut manifester",
+    "virtuellement tout effet imaginé",
+    "auteur"
+   ],
+   [
+    "magie",
+    "Sorcellerie",
+    "transfère",
+    "énergie à bien moindre rendement que Lumière ou Art tisserrand",
+    "auteur"
+   ],
+   [
+    "magie",
+    "Sorcellerie",
+    "reproduit",
+    "mécanismes profonds des autres Arts",
+    "rejet"
+   ],
+   [
+    "magie",
+    "Zombification par volonté brute",
+    "vide",
+    "sorcier en une fraction de seconde",
+    "auteur"
+   ],
+   [
+    "magie",
+    "Golem imité",
+    "nécessite",
+    "manifestation entretenue",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7363,
+  "classe": "monde",
+  "faits": [
+   [
+    "économie",
+    "Énergie",
+    "commerce majeur",
+    "avec cristalliers astrologues",
+    "auteur"
+   ],
+   [
+    "économie",
+    "Énergie",
+    "distinguer",
+    "vente du cristal et de sa charge",
+    "piste"
+   ],
+   [
+    "économie",
+    "Énergie",
+    "acteurs",
+    "maisons astrologues en Ville basse",
+    "piste"
+   ],
+   [
+    "économie",
+    "Énergie",
+    "acteurs",
+    "sorciers expatriés",
+    "piste"
+   ],
+   [
+    "économie",
+    "Énergie",
+    "acteurs",
+    "chargeurs",
+    "piste"
+   ],
+   [
+    "économie",
+    "Cristaux",
+    "marchés",
+    "bruts ou calibrés",
+    "piste"
+   ],
+   [
+    "économie",
+    "Cristaux",
+    "marchés",
+    "teintés rares",
+    "piste"
+   ],
+   [
+    "économie",
+    "Cristaux",
+    "marchés",
+    "réserves de secours",
+    "piste"
+   ],
+   [
+    "économie",
+    "Cristaux",
+    "marchés",
+    "monumentaux collectifs",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7373,
+  "classe": "monde",
+  "faits": [
+   [
+    "énergie",
+    "Énergie",
+    "nature",
+    "fondamentalement identique",
+    "auteur"
+   ],
+   [
+    "énergie",
+    "Cristal préparé",
+    "teinte par",
+    "cycles d’exposition à certains astres",
+    "auteur"
+   ],
+   [
+    "énergie",
+    "Cristal préparé",
+    "influence",
+    "généralement légère variable selon cristal",
+    "auteur"
+   ],
+   [
+    "énergie",
+    "Cristal préparé",
+    "effets possibles",
+    "très régénérateurs",
+    "auteur"
+   ],
+   [
+    "énergie",
+    "Cristal préparé",
+    "effets possibles",
+    "dévastateurs",
+    "auteur"
+   ],
+   [
+    "énergie",
+    "Catalogues astrologues",
+    "décrivent sans le savoir",
+    "propriétés individuelles des dieux",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7383,
+  "classe": "monde",
+  "faits": [
+   [
+    "astrologie",
+    "Teintage",
+    "traduit",
+    "propriétés des astres divins à l’insu des Astrologues",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Commerce",
+    "itinéraire",
+    "Port-Salé, Tel-Azir, Zahir, Grand Van, Citadelle",
+    "piste"
+   ],
+   [
+    "astrologie",
+    "Géants",
+    "déterminer",
+    "conscience et modalités de récolte",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 7396,
+  "classe": "monde",
+  "faits": [
+   [
+    "géants",
+    "Géants",
+    "conscience",
+    "échelle géologique",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Géants",
+    "nature",
+    "organique",
+    "rejet"
+   ],
+   [
+    "géants",
+    "Géants",
+    "naissent de",
+    "roche notamment lors d’éruptions",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Géants",
+    "croissent pendant",
+    "plusieurs siècles en se cristallisant",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Géants",
+    "entament migration",
+    "quand presque immobiles",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Géants",
+    "peuvent échouer et grandir sur place",
+    "montagnes cristallines de tailles variables",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Géants",
+    "communiquent peu",
+    "dialogue cryptique avec Naturels",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Naturels",
+    "peuvent",
+    "transposer les géants",
+    "rejet"
+   ],
+   [
+    "géants",
+    "Géants",
+    "peu belliqueux envers",
+    "Astrologues",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Géants",
+    "combattent",
+    "pour la Coalition",
+    "rejet"
+   ],
+   [
+    "géants",
+    "Extraction à vif",
+    "possible mais provoque",
+    "agressivité",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Élevage",
+    "éthiquement",
+    "limite sans être monstrueux",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Exploitation",
+    "autres sources",
+    "cimetières",
+    "piste"
+   ],
+   [
+    "géants",
+    "Exploitation",
+    "autres sources",
+    "montagnes cristallines",
+    "piste"
+   ],
+   [
+    "géants",
+    "Migration",
+    "destinations",
+    "nœuds telluriques",
+    "piste"
+   ],
+   [
+    "géants",
+    "Migration",
+    "destinations",
+    "sites d’exposition astrale",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7417,
+  "classe": "monde",
+  "faits": [
+   [
+    "astrologie",
+    "Géants",
+    "migrent vers",
+    "nœuds telluriques",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Astrologues",
+    "orientent",
+    "traîneaux à lézards caravaniers par ciel étoilé du désert",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Astrologues",
+    "croisent deux repères indépendants",
+    "étoiles et migrations des géants",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Astrologues",
+    "deviennent",
+    "grands cartographes puis marins hors pair",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Cartographie",
+    "trois cartes",
+    "céleste",
+    "piste"
+   ],
+   [
+    "astrologie",
+    "Cartographie",
+    "trois cartes",
+    "terrestre",
+    "piste"
+   ],
+   [
+    "astrologie",
+    "Cartographie",
+    "trois cartes",
+    "profonde",
+    "piste"
+   ],
+   [
+    "astrologie",
+    "Océan",
+    "explorer",
+    "archipels volcaniques et concentrations telluriques sous-marines",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7427,
+  "classe": "monde",
+  "faits": [
+   [
+    "astrologie",
+    "Astrologues",
+    "premiers à accomplir",
+    "tour du monde",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Rivalité des cités",
+    "se mesure par",
+    "chantiers pluriséculaires et lignées d’architectes",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7439,
+  "classe": "monde",
+  "faits": [
+   [
+    "astrologie",
+    "Cités",
+    "compétition",
+    "non guerrière sauf rares exceptions et petits pillages désertiques",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Architectes",
+    "prestige par",
+    "conception des plans",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Architectes",
+    "prestige par",
+    "améliorations ultérieures",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Architectes",
+    "prestige par",
+    "valorisation des cycles faibles",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Architectes",
+    "prestige par",
+    "surexploitation des cycles forts ou soudains",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Architectes",
+    "prestige par",
+    "réputation internationale sur constructions mineures",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Cités",
+    "régime",
+    "monarchie élective technocratique",
+    "piste"
+   ],
+   [
+    "astrologie",
+    "Califat",
+    "origine",
+    "restauration ou création",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 7450,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7478,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7488,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7496,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7511,
+  "classe": "mixte",
+  "faits": [
+   [
+    "astrologie",
+    "Cités",
+    "régime",
+    "monarchie élective",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Non-Architectes",
+    "essentiels mais",
+    "moins prestigieux",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Cristalliers",
+    "position singulière",
+    "gardiens des traditions et innovateurs de l’élevage cristallin",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Cités",
+    "précédent",
+    "unification passée",
+    "rejet"
+   ],
+   [
+    "trilogie",
+    "Calife",
+    "entreprise du livre III",
+    "naissance d’une seconde coalition",
+    "auteur"
+   ],
+   [
+    "peuples",
+    "Chevaucheurs de condors",
+    "origine",
+    "dissidence face à l’exploitation des géants",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7524,
+  "classe": "monde",
+  "faits": [
+   [
+    "peuples",
+    "Chevaucheurs de condors",
+    "descendent de",
+    "ceux qui n’ont pas suivi le prophète astrologue",
+    "auteur"
+   ],
+   [
+    "peuples",
+    "Chevaucheurs de condors",
+    "conservent",
+    "traditions antérieures à l’Art",
+    "auteur"
+   ],
+   [
+    "peuples",
+    "Chevaucheurs de condors",
+    "hypothèse abandonnée",
+    "anciens praticiens ayant délaissé leur Art",
+    "dépassé"
+   ],
+   [
+    "peuples",
+    "Proto-culture astrologue",
+    "utilisait déjà",
+    "étoiles",
+    "auteur"
+   ],
+   [
+    "peuples",
+    "Proto-culture astrologue",
+    "révérait",
+    "géants",
+    "auteur"
+   ],
+   [
+    "peuples",
+    "Prophète astrologue",
+    "crée",
+    "source d’eau intarissable",
+    "piste"
+   ],
+   [
+    "peuples",
+    "Prophètes",
+    "laissent chacun",
+    "première merveille",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7538,
+  "classe": "monde",
+  "faits": [
+   [
+    "balafres",
+    "Cascade originelle",
+    "œuvre du",
+    "prophète astrologue",
+    "auteur"
+   ],
+   [
+    "balafres",
+    "Cascade originelle",
+    "eau",
+    "pure",
+    "auteur"
+   ],
+   [
+    "balafres",
+    "Guerres de l’Éloquence",
+    "altèrent",
+    "salinité non mouvement ascendant",
+    "auteur"
+   ],
+   [
+    "balafres",
+    "Adoucir la Cascade",
+    "mythe quasi religieux",
+    "réparer l’œuvre du prophète",
+    "auteur"
+   ],
+   [
+    "balafres",
+    "Astrologues",
+    "dépendent du fleuve grâce à",
+    "dessalinisation tout au long du cours",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Dieux",
+    "choisissent des prophètes représentant",
+    "proto-cultures déjà distinctes",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Éloquence",
+    "Art premier",
+    "exigeant accessible à peu de disciples",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Minorité capable de l’assimiler",
+    "reste à",
+    "Symphonie future Silencium",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Autres Arts",
+    "naissent alors pour",
+    "rendre l’énergie accessible aux moins doués",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Autres Arts",
+    "essor fulgurant",
+    "pendant les Guerres de l’Éloquence",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Instruction",
+    "nombre proposé dans la réponse",
+    "huit au lieu des sept prophètes",
+    "dépassé"
+   ],
+   [
+    "trilogie",
+    "Garçon",
+    "pourrait",
+    "Adoucir la Cascade",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7552,
+  "classe": "mixte",
+  "faits": [
+   [
+    "trilogie",
+    "Garçon",
+    "grand geste",
+    "Adoucir la Cascade",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Garçon",
+    "signifie",
+    "changer les règles du jeu pour le bien de tous",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Garçon",
+    "conséquence locale",
+    "disparition du sel sans arrêt de la montée",
+    "piste"
+   ],
+   [
+    "astrologie",
+    "Guerres de l’Éloquence",
+    "frappent particulièrement",
+    "Astrologues",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Guerres de l’Éloquence",
+    "entraînent",
+    "recul démographique limité",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Dessalinisation",
+    "assure",
+    "survie et structuration des cités",
+    "auteur"
+   ],
+   [
+    "astrologie",
+    "Mer",
+    "voie commerciale",
+    "objets et surtout sel",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Origine",
+    "proposition",
+    "pêcheurs et chevaucheurs de tritons antérieurs aux prophètes mêlés aux réfugiés",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7564,
+  "classe": "monde",
+  "faits": [
+   [
+    "Comptoirs",
+    "Origine",
+    "socle",
+    "civilisation côtière préprophétique",
+    "rejet"
+   ],
+   [
+    "Comptoirs",
+    "Origine",
+    "résulte",
+    "troubles successifs du monde",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Comptoirs",
+    "refuge",
+    "non-alignés",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Comptoirs",
+    "refuge",
+    "brigands et escrocs",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Comptoirs",
+    "refuge",
+    "nombreux Tisserrands",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Comptoirs",
+    "identité",
+    "refus de l’appartenance plutôt qu’ascendance",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Comptoirs",
+    "possibilité",
+    "Tisserrands ouvertement déclarés",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7573,
+  "classe": "monde",
+  "faits": [
+   [
+    "Comptoirs",
+    "Peuplement",
+    "vagues de réfugiés",
+    "Guerres de l’Éloquence",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Peuplement",
+    "vagues de réfugiés",
+    "expansion lumineuse",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Peuplement",
+    "vagues de réfugiés",
+    "survivants des Premières Guerres Tisserrandes",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Entre-deux-guerres",
+    "essor",
+    "immigration volontaire et fortunes maritimes",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Secondes Guerres",
+    "mettent à l’épreuve",
+    "neutralité",
+    "auteur"
+   ],
+   [
+    "Comptoirs",
+    "Tisserrands",
+    "statut",
+    "reconnaissance officielle",
+    "question"
+   ],
+   [
+    "Comptoirs",
+    "Tisserrands",
+    "distinguer",
+    "descendance",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Tisserrands",
+    "distinguer",
+    "dépositaires du savoir",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Tisserrands",
+    "distinguer",
+    "praticiens modérés",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Tisserrands",
+    "distinguer",
+    "prédateurs",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Tisserrands",
+    "distinguer",
+    "héritiers politiques",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Tisserrands",
+    "distinguer",
+    "agents du Maître",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Tisserrands",
+    "régimes possibles",
+    "lois différentes par port",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Tisserrands",
+    "régimes possibles",
+    "un seul grand port légalisant la pratique",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Consentement",
+    "fragilité",
+    "un praticien peut fabriquer les conditions de légalité",
+    "piste"
+   ],
+   [
+    "Comptoirs",
+    "Art tisserrand",
+    "symétrie",
+    "donner aussi facilement que prendre",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 7583,
+  "classe": "monde",
+  "faits": [
+   [
+    "magie",
+    "Éloquence noire",
+    "école véritable de",
+    "l’Éloquence",
+    "auteur"
+   ],
+   [
+    "magie",
+    "Éloquence noire",
+    "impose au réel",
+    "volonté par ordre, cri ou aboiement",
+    "auteur"
+   ],
+   [
+    "magie",
+    "Éloquence noire",
+    "coût",
+    "quantités colossales d’énergie vitale puisée",
+    "auteur"
+   ],
+   [
+    "magie",
+    "Éloquence noire",
+    "effets souvent",
+    "plus spectaculaires mais moins contrôlés que la classique poétique ou chantée",
+    "auteur"
+   ],
+   [
+    "magie",
+    "Tisserrand gorgé d’énergie",
+    "accède à",
+    "Éloquence noire",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Praticien",
+    "rompt à volonté",
+    "ses propres liens ordinaires",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Praticien",
+    "rompt plus difficilement",
+    "liens d’autrui",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Praticien",
+    "donne ou restitue facilement",
+    "énergie par les fils",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Surplus",
+    "permet",
+    "prolongation de vie",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Surplus",
+    "permet",
+    "renforcement physique",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Surplus",
+    "permet",
+    "renforcement intellectuel",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Surplus",
+    "permet",
+    "animation d’esclaves",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Praticien",
+    "peut diviser",
+    "énergie et éventuellement conscience entre ses liés",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Tisserrands anciens",
+    "presque toujours",
+    "maîtres martiaux exceptionnels",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Garde personnelle",
+    "exemple",
+    "quinzaine de serviteurs richement équipés animés simultanément et coordonnés",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Garde personnelle",
+    "peut masquer",
+    "maître resté en retrait",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Diaspora",
+    "mesure de la puissance des anciens",
+    "petits usages autour des poissons et enfants",
+    "rejet"
+   ],
+   [
+    "liens",
+    "Survivants du réseau",
+    "méprisent",
+    "descendants jugés dégénérés",
+    "auteur"
+   ],
+   [
+    "liens",
+    "Fondateur",
+    "renommer",
+    "en référence à son caractère",
+    "question"
+   ],
+   [
+    "liens",
+    "Réseau",
+    "distinguer",
+    "appartenance politique et connexion énergétique",
+    "piste"
+   ],
+   [
+    "liens",
+    "Réseau",
+    "noms explorés",
+    "Premier Refus",
+    "piste"
+   ],
+   [
+    "liens",
+    "Réseau",
+    "noms explorés",
+    "Réplique",
+    "piste"
+   ],
+   [
+    "liens",
+    "Réseau",
+    "noms explorés",
+    "Contrechant",
+    "piste"
+   ],
+   [
+    "liens",
+    "Réseau",
+    "noms explorés",
+    "Déshérités",
+    "piste"
+   ],
+   [
+    "liens",
+    "Réseau",
+    "noms explorés",
+    "Appel",
+    "piste"
+   ],
+   [
+    "liens",
+    "Réseau",
+    "noms explorés",
+    "Seconde Création",
+    "piste"
+   ],
+   [
+    "liens",
+    "Réseau",
+    "noms explorés",
+    "Ingrats",
+    "piste"
+   ],
+   [
+    "liens",
+    "Réseau",
+    "noms explorés",
+    "Revers",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7605,
+  "classe": "monde",
+  "faits": [
+   [
+    "Tisserrands",
+    "Premier Refus",
+    "est",
+    "texte fondateur",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Premier Refus",
+    "est",
+    "acte d’Éloquence contre les dieux",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Toile",
+    "appellation populaire et policière",
+    "réseau lors des Secondes Guerres Tisserrandes",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Réplique",
+    "nom du",
+    "cercle intime",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Fondateur",
+    "nom",
+    "Tserand",
+    "rejet"
+   ],
+   [
+    "Tisserrands",
+    "Fondateur",
+    "est",
+    "maître éloquent",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Fondateur",
+    "invente",
+    "liens dont découle tout l’Art tisserrand",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Premier Refus",
+    "facilite l’Art en substituant à la richesse infinie du réel",
+    "vision simple et définie du fondateur",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Premier Refus",
+    "unifie l’humanité sous",
+    "volonté du seul fondateur et non de ses amis",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Chaque fil",
+    "reste relié même ténu",
+    "créateur de l’Art",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Premier lien du praticien",
+    "noue simultanément",
+    "lien permanent au fondateur utilisable à sa discrétion",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Dernier Mot",
+    "sort projeté d’Éloquence noire",
+    "renverser les dieux",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Dernier Mot",
+    "nécessite",
+    "concentration d’énergie de toute l’humanité",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Fondateur",
+    "nom",
+    "Isandre",
+    "piste"
+   ],
+   [
+    "Tisserrands",
+    "Premier Refus",
+    "chute",
+    "toutes les voix trouvent en moi de quoi vous répondre",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7623,
+  "classe": "mixte",
+  "faits": [
+   [
+    "Tisserrands",
+    "Fondateur",
+    "nom retenu",
+    "Isandre",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Fondateur",
+    "évoque",
+    "Mysandre",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Fondateur",
+    "asservissement délibéré",
+    "en pleine connaissance de cause",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Premier Refus",
+    "version provisoirement retenue",
+    "texte proposé avec refus de gratitude et réponse « en moi »",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Première Réplique",
+    "origine",
+    "disciples de l’Éloquence sympathisants puis amis",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Première Réplique",
+    "deviennent",
+    "généraux et lieutenants principaux",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Première Réplique",
+    "sort à la trilogie",
+    "tous morts au fil des âges",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Isandre",
+    "a aimé",
+    "certains compagnons dont la perte l’a aigri",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Isandre",
+    "voit chez les Lumineux",
+    "perversion de sa thèse unificatrice",
+    "auteur"
+   ],
+   [
+    "Tisserrands",
+    "Isandre",
+    "voit chez les sorciers",
+    "égoïsme destructeur et division ultime",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Relation aux proches",
+    "référence",
+    "Malcador et l’Empereur de l’humanité",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Premiers amis",
+    "fidélité libre",
+    "Éloquents classiques sans emprise magique",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7639,
+  "classe": "mixte",
+  "faits": [
+   [
+    "Réplique",
+    "Cercle initial",
+    "petit groupe majeur",
+    "Éloquents classiques sauf le premier Tisserrand",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Premier Tisserrand",
+    "le plus faible",
+    "incapable de pratiquer l’Éloquence",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Isandre",
+    "aveuglé par son mépris",
+    "coopération réelle des sorciers",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Confident",
+    "caractère",
+    "ami authentique très sensible et bon",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Confident",
+    "fait germer par l’ironie",
+    "doutes d’Isandre sur l’enseignement divin",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Confident",
+    "noms",
+    "Aubin",
+    "piste"
+   ],
+   [
+    "Réplique",
+    "Confident",
+    "noms",
+    "Éloi",
+    "piste"
+   ],
+   [
+    "Réplique",
+    "Confident",
+    "noms",
+    "Nélian",
+    "piste"
+   ],
+   [
+    "Réplique",
+    "Confident",
+    "noms",
+    "Amiel",
+    "piste"
+   ],
+   [
+    "roman",
+    "Maison",
+    "contraste",
+    "douze ans de travail d’un mourant contre temps divin consacré aux montagnes",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7654,
+  "classe": "mixte",
+  "faits": [
+   [
+    "roman",
+    "Amiel",
+    "nom retenu",
+    "confident d’Isandre",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Amiel",
+    "reste",
+    "adhérent souffrant de la tournure du projet",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Amiel",
+    "contraste",
+    "aimer les hommes ou aimer l’humanité",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Dialogue de la maison",
+    "conserver mot pour mot",
+    "enchaînement conversation, deux vers et Premier Refus",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Amiel",
+    "évoque",
+    "père mourant bâtissant depuis douze ans pour ses enfants",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Amiel",
+    "propose ironiquement",
+    "une matinée de moins aux montagnes et quelques années de plus à cet homme",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Vers inspirés",
+    "texte",
+    "Vous nous avez donné des mains pour bâtir, et si peu de jours pour habiter nos maisons.",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Amiel",
+    "mort précoce pendant les Guerres de l’Éloquence",
+    "par le prophète sorcier ou lumineux",
+    "piste"
+   ],
+   [
+    "Réplique",
+    "Premier Tisserrand",
+    "fonction",
+    "maître recruteur et plus zélé du groupe",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Premier Tisserrand",
+    "nom",
+    "Savin",
+    "piste"
+   ],
+   [
+    "Réplique",
+    "Isandre",
+    "découvre tragiquement",
+    "portée réelle du lien en effaçant son ami sur une impulsion",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Isandre",
+    "conserve",
+    "copie parlante sans personnalité originelle",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Isandre",
+    "ordre fatal",
+    "Savin, par pitié, tais-toi et laisse-moi penser.",
+    "piste"
+   ],
+   [
+    "Réplique",
+    "Isandre",
+    "illusion de pardon",
+    "main sur sa propre épaule posée par la copie",
+    "piste"
+   ],
+   [
+    "Réplique",
+    "Amiel",
+    "pardonne à Isandre",
+    "après effacement de Savin avant sa propre mort",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7673,
+  "classe": "mixte",
+  "faits": [
+   [
+    "géographie",
+    "Symphonie",
+    "nom avant chute",
+    "ville d’Isandre, Amiel et Savin",
+    "auteur"
+   ],
+   [
+    "géographie",
+    "Symphonie",
+    "est",
+    "cœur vivant de l’Éloquence et des Arts",
+    "auteur"
+   ],
+   [
+    "géographie",
+    "Silencium",
+    "nom uniquement",
+    "après la chute",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Savin",
+    "nom du",
+    "premier Tisserrand",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Savin",
+    "effacé avant",
+    "confession d’Isandre à Amiel",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Amiel",
+    "pardonne à",
+    "Isandre",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Amiel",
+    "meurt ensuite de la main du",
+    "prophète lumineux",
+    "auteur"
+   ],
+   [
+    "Réplique",
+    "Amiel",
+    "autre assassin envisagé",
+    "prophète sorcier",
+    "dépassé"
+   ],
+   [
+    "roman",
+    "Isandre",
+    "réponse à la fille au III",
+    "Elle s’appelait Symphonie.",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7688,
+  "classe": "roman",
+  "faits": [
+   [
+    "trilogie",
+    "Isandre",
+    "refuse le nom de Silencium",
+    "« Elle s’appelait Symphonie. »",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Savin après effacement",
+    "avatar personnel",
+    "Isandre",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Savin après effacement",
+    "dirige à plusieurs reprises",
+    "opérations de la cabale",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Isandre",
+    "cache même aux Tisserrands",
+    "substitution grâce à des millénaires d’expérience",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Savin",
+    "crédibilité",
+    "critique parfois Isandre voire le contredit devant ses subordonnés",
+    "piste"
+   ],
+   [
+    "trilogie",
+    "Savin",
+    "apparence au I",
+    "chef de la Toile",
+    "piste"
+   ],
+   [
+    "trilogie",
+    "Savin",
+    "apparence au II",
+    "dernier lieutenant de la première Réplique",
+    "piste"
+   ],
+   [
+    "trilogie",
+    "Savin",
+    "révélation au III",
+    "dialogues avec Isandre en réalité solitaires",
+    "piste"
+   ],
+   [
+    "trilogie",
+    "Savin",
+    "motif",
+    "main rassurante sur l’épaule",
+    "piste"
+   ],
+   [
+    "trilogie",
+    "Savin",
+    "rôle",
+    "capture de la fille et première parole d’Isandre",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7698,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "Savin",
+    "capture",
+    "la fille",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Savin",
+    "sert de voix au",
+    "premier échange d’Isandre avec elle",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Maître recruteur",
+    "accomplit après sa disparition",
+    "recrutement décisif",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Maître recruteur",
+    "écho",
+    "Viens. Je vais te présenter quelqu’un.",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7710,
+  "classe": "roman",
+  "faits": [
+   [
+    "roman",
+    "Savin",
+    "reprend à des millénaires d’intervalle",
+    "« Viens. Je vais te présenter quelqu’un. »",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Écho",
+    "ne pas expliciter",
+    "présentateur et interlocuteur sont désormais le même homme",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Symphonie",
+    "roman possible",
+    "Isandre, Amiel et Savin",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7715,
+  "classe": "mixte",
+  "faits": [
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "style",
+    "dark fantasy animée des années 1990",
+    "projet"
+   ],
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "diffuser",
+    "courts sur réseaux sociaux",
+    "projet"
+   ],
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "attirer par",
+    "thèmes secondaires des grands épisodes historiques",
+    "projet"
+   ],
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "sujets",
+    "Voyages de Corben",
+    "piste"
+   ],
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "sujets",
+    "Derniers Pas des Géants",
+    "piste"
+   ],
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "sujets",
+    "Onze",
+    "piste"
+   ],
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "sujets",
+    "Enfants de la Cascade",
+    "piste"
+   ],
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "sujets",
+    "Ingrats",
+    "piste"
+   ],
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "sujets",
+    "Comptoirs",
+    "piste"
+   ],
+   [
+    "audiovisuel",
+    "Mini-séries",
+    "sujets",
+    "Symphonie",
+    "piste"
+   ],
+   [
+    "audiovisuel",
+    "Long format",
+    "financer",
+    "films animés sur les Premières Guerres Tisserrandes",
+    "projet"
+   ],
+   [
+    "édition",
+    "Audience",
+    "mobiliser",
+    "Kickstarter du JDR papier et figurines",
+    "projet"
+   ],
+   [
+    "édition",
+    "Tome I",
+    "sortie",
+    "en parallèle du film",
+    "projet"
+   ],
+   [
+    "édition",
+    "Tome II",
+    "sortie",
+    "après film au maximum un an après le premier",
+    "projet"
+   ],
+   [
+    "édition",
+    "Histoire",
+    "priorité",
+    "prendre le temps de la construire",
+    "projet"
+   ],
+   [
+    "jeu",
+    "Simulation",
+    "développer",
+    "monde 3D et RPG dynamique inspiré de Grimcampaign",
+    "projet"
+   ],
+   [
+    "jeu",
+    "Simulation",
+    "développer",
+    "immersion en réalité virtuelle",
+    "projet"
+   ],
+   [
+    "jeu",
+    "Campagnes",
+    "bifurquer depuis",
+    "instant choisi de l’histoire commune",
+    "projet"
+   ],
+   [
+    "jeu",
+    "Campagnes",
+    "attribuer à chaque groupe",
+    "monde alternatif persistant modifié par ses actes",
+    "projet"
+   ],
+   [
+    "jeu",
+    "Campagnes",
+    "permettre",
+    "invitation de nouveaux joueurs",
+    "projet"
+   ],
+   [
+    "jeu",
+    "MJ IA local",
+    "gérer",
+    "séance",
+    "projet"
+   ],
+   [
+    "jeu",
+    "MJ IA local",
+    "gérer",
+    "comptabilité des conséquences simulées",
+    "projet"
+   ],
+   [
+    "jeu",
+    "Monde commun",
+    "rythme",
+    "une décennie fictive par année réelle",
+    "projet"
+   ],
+   [
+    "jeu",
+    "Monde commun",
+    "évoluer selon",
+    "choix collectifs des abonnés",
+    "projet"
+   ],
+   [
+    "jeu",
+    "Expérience",
+    "associer",
+    "physique et numérique",
+    "projet"
+   ],
+   [
+    "jeu",
+    "Moteur vidéo",
+    "commercialiser",
+    "films des campagnes privées créés par joueur assisté ou IA",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 7740,
+  "classe": "roman",
+  "faits": [
+   [
+    "poétique",
+    "Cycle",
+    "ambition",
+    "épopée de l’union et de l’unification",
+    "auteur"
+   ],
+   [
+    "poétique",
+    "Cycle",
+    "se distingue de",
+    "quête d’acquisition traditionnelle",
+    "auteur"
+   ],
+   [
+    "poétique",
+    "Cycle",
+    "se distingue de",
+    "renonciation au pouvoir chez Tolkien",
+    "auteur"
+   ],
+   [
+    "poétique",
+    "Messages cachés",
+    "primauté",
+    "Éloquence comme puissance de parole accessible à chacun",
+    "auteur"
+   ],
+   [
+    "poétique",
+    "Arts mineurs",
+    "obstacle possible",
+    "abandon de la parole commune",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7751,
+  "classe": "roman",
+  "faits": [
+   [
+    "poétique",
+    "Cycle",
+    "filiation",
+    "Dune",
+    "auteur"
+   ],
+   [
+    "poétique",
+    "Isandre et garçon",
+    "même idéal",
+    "unifier l’humanité par des moyens opposés",
+    "piste"
+   ],
+   [
+    "poétique",
+    "Garçon",
+    "déjà éloquent",
+    "avant la magie",
+    "piste"
+   ],
+   [
+    "poétique",
+    "Garçon",
+    "faille",
+    "besoin d’être aimé",
+    "piste"
+   ],
+   [
+    "poétique",
+    "Garçon",
+    "épreuve",
+    "respecter la liberté de la fille sans pouvoir la faire revenir",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7759,
+  "classe": "roman",
+  "faits": [
+   [
+    "personnage",
+    "Garçon",
+    "départ",
+    "assez pur malgré besoin d’amour",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "défauts",
+    "jalousie",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "défauts",
+    "entêtement",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "parcours",
+    "clairvoyance personnelle payée d’incompréhension",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "anticipe souvent",
+    "désastre provoqué par points de vue contraires",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "tente de",
+    "réconcilier les parties",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "rarement écouté avant",
+    "catastrophe",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "gagne après coup",
+    "légitimité parmi survivants ou soupçons de complicité",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "persiste",
+    "pas systématiquement",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "tentation",
+    "préférer avoir raison à voir le désastre évité",
+    "piste"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "apprentissage",
+    "médiation des disputes familiales",
+    "piste"
+   ],
+   [
+    "personnage",
+    "Fille",
+    "exception",
+    "seule auprès de qui il n’a pas à concilier",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7770,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7787,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7799,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7804,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7821,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7832,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7840,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 7851,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 7853,
+  "classe": "roman",
+  "faits": [
+   [
+    "personnage",
+    "Garçon",
+    "risque",
+    "préférer avoir raison au salut des autres",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "ressent",
+    "satisfaction honteuse devant les réfugiés",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "renonce une fois à",
+    "prévenir un désastre",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "Livre III",
+    "tentation du pouvoir enfin acquis",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "naît dans",
+    "petite noblesse de quatrième catégorie",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "famille",
+    "nombreuse se disputant les miettes",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "apprend",
+    "médiation dans les querelles familiales",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "propose avec quelques mentors",
+    "développer la maison au lieu de s’entredéchirer",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "quasi-exil avec",
+    "ses très proches déclenchant intrigue personnelle",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Mentors",
+    "profils",
+    "grand-oncle ancien administrateur impérial",
+    "piste"
+   ],
+   [
+    "personnage",
+    "Mentors",
+    "profils",
+    "tante gestionnaire de fait",
+    "piste"
+   ],
+   [
+    "personnage",
+    "Domaine",
+    "opposition",
+    "rente ou commerce étranger sur ancienne route",
+    "piste"
+   ],
+   [
+    "personnage",
+    "Fille",
+    "amie depuis",
+    "l’enfance",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Fille",
+    "parents",
+    "serviteurs de la maisonnée principale",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Fille",
+    "fuit avec",
+    "garçon exilé par choix",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 7865,
+  "classe": "mixte",
+  "faits": [
+   [
+    "personnage",
+    "Garçon",
+    "origine",
+    "exceptionnelle",
+    "rejet"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "est",
+    "un peu bien né et lettré",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "admire sans réserve",
+    "Les Voyages de Corben",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "penchant durable",
+    "ivresses de rencontre sans substance exclusive",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "risque de sombrer",
+    "un ou deux arcs",
+    "piste"
+   ],
+   [
+    "personnage",
+    "Domaine",
+    "près de",
+    "ancienne route marchande",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Domaine",
+    "produit",
+    "vin médiocre",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Domaine",
+    "perte récente de",
+    "prestigieuse appellation accélérant la ruine",
+    "auteur"
+   ],
+   [
+    "économie",
+    "Stupéfiants",
+    "développer",
+    "usages par culture et économies parallèles",
+    "projet"
+   ],
+   [
+    "économie",
+    "Stupéfiants",
+    "déclinaisons",
+    "encens euphorisants lumineux",
+    "piste"
+   ],
+   [
+    "économie",
+    "Stupéfiants",
+    "déclinaisons",
+    "stimulants de la Citadelle",
+    "piste"
+   ],
+   [
+    "économie",
+    "Stupéfiants",
+    "déclinaisons",
+    "mousses hallucinogènes runiques",
+    "piste"
+   ],
+   [
+    "économie",
+    "Stupéfiants",
+    "déclinaisons",
+    "sèves oniriques des Naturels",
+    "piste"
+   ],
+   [
+    "économie",
+    "Stupéfiants",
+    "déclinaisons",
+    "mixtures sensorielles nomades",
+    "piste"
+   ],
+   [
+    "économie",
+    "Stupéfiants",
+    "déclinaisons",
+    "résines d’éveil astrologues",
+    "piste"
+   ],
+   [
+    "économie",
+    "Stupéfiants",
+    "déclinaisons",
+    "contrebande des Comptoirs",
+    "piste"
+   ],
+   [
+    "roman",
+    "Dépendance",
+    "parler aux lecteurs contemporains",
+    "les aider à retrouver leur voix",
+    "projet"
+   ],
+   [
+    "roman",
+    "Dépendance",
+    "progression",
+    "convivialité, soulagement, reconquête",
+    "piste"
+   ],
+   [
+    "roman",
+    "Shaman",
+    "question près du feu",
+    "bonne soirée ou envie qu’elle se termine",
+    "piste"
+   ],
+   [
+    "roman",
+    "Fille",
+    "souhaite",
+    "partir plutôt que voyager",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7885,
+  "classe": "roman",
+  "faits": [
+   [
+    "dépendance",
+    "Livre I",
+    "motif",
+    "plaisir de prolonger les soirées",
+    "auteur"
+   ],
+   [
+    "dépendance",
+    "Livre II",
+    "recherche",
+    "sommeil puis oubli",
+    "auteur"
+   ],
+   [
+    "dépendance",
+    "Livre II",
+    "chute précipitée par",
+    "trahison et perte de la forêt",
+    "auteur"
+   ],
+   [
+    "dépendance",
+    "Shaman nomade rallié",
+    "aide sans juger",
+    "garçon près du feu",
+    "auteur"
+   ],
+   [
+    "dépendance",
+    "Shaman nomade rallié",
+    "demande",
+    "« Tu veux passer une bonne soirée ou tu veux que celle-ci se termine ? »",
+    "auteur"
+   ],
+   [
+    "dépendance",
+    "Livre III",
+    "reconquête progressive",
+    "liberté sans exiger guérison parfaite",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Fond",
+    "narrateur",
+    "omniscient",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Livres I et II",
+    "chapitres ponctuellement narrés par",
+    "l’un ou l’autre ami",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Livres I et II",
+    "chronologies initialement",
+    "peu ou pas de chevauchement",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Livres I et II",
+    "exceptions possibles",
+    "séparation en pleine action",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Livres I et II",
+    "exceptions possibles",
+    "interchapitres plus calmes",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Fille",
+    "raconte aussi",
+    "depuis le camp d’Isandre",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Fille",
+    "lecteur sait",
+    "adhésion libre",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Livre III",
+    "retire",
+    "accès narratif à ses pensées sans la rendre muette",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Livre III",
+    "laisse soupçonner",
+    "emprise",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Livre III",
+    "retour de sa voix",
+    "quelques chapitres très tard avant confrontation",
+    "question"
+   ],
+   [
+    "narration",
+    "Duel final",
+    "morts",
+    "fille",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Duel final",
+    "morts",
+    "Isandre",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Duel final",
+    "survit",
+    "garçon",
+    "auteur"
+   ],
+   [
+    "narration",
+    "Fille",
+    "moteur",
+    "voir les siens servir des gens qui ne les valent pas",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7901,
+  "classe": "roman",
+  "faits": [
+   [
+    "personnage",
+    "Fille",
+    "révoltée dès",
+    "enfance",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Fille",
+    "premiers épisodes magiques",
+    "rares sans témoins extérieurs",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Fille",
+    "secret partagé uniquement avec",
+    "garçon",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Fille",
+    "dans le duo",
+    "élan et puissance créatrice",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Fille",
+    "agit souvent sur",
+    "plans du garçon",
+    "auteur"
+   ],
+   [
+    "personnage",
+    "Garçon",
+    "premier à croire en",
+    "potentiel de son amie",
+    "piste"
+   ],
+   [
+    "personnage",
+    "Fille",
+    "première création délibérée",
+    "cadeau désintéressé au garçon",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7912,
+  "classe": "roman",
+  "faits": [
+   [
+    "roman",
+    "Cadeau",
+    "fonction",
+    "objet durable que le garçon conserve",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Cadeau",
+    "ton",
+    "farce complice bienveillante à son insu",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Cadeau",
+    "variantes",
+    "médaille du grand explorateur à son profil",
+    "piste"
+   ],
+   [
+    "roman",
+    "Cadeau",
+    "variantes",
+    "boussole aux quatre ouests",
+    "piste"
+   ],
+   [
+    "roman",
+    "Cadeau",
+    "variantes",
+    "sceau parodique de la maison",
+    "piste"
+   ],
+   [
+    "roman",
+    "Cadeau",
+    "variantes",
+    "marque-page de Corben",
+    "piste"
+   ],
+   [
+    "roman",
+    "Chevalière",
+    "motif",
+    "deux oies se disputant un grain de raisin",
+    "piste"
+   ],
+   [
+    "roman",
+    "Chevalière",
+    "propriété",
+    "pas de pouvoir particulier",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7920,
+  "classe": "mixte",
+  "faits": [
+   [
+    "héraldique",
+    "Chevalière",
+    "motif retenu",
+    "deux oies et un grain de raisin",
+    "auteur"
+   ],
+   [
+    "héraldique",
+    "Coalition",
+    "reprend sur sa bannière",
+    "emblème de la chevalière",
+    "auteur"
+   ],
+   [
+    "héraldique",
+    "Illustration",
+    "montrer",
+    "bague et bannière",
+    "projet"
+   ],
+   [
+    "héraldique",
+    "Double lecture",
+    "amis voient",
+    "vol réciproque du grain",
+    "piste"
+   ],
+   [
+    "héraldique",
+    "Double lecture",
+    "public voit",
+    "fruit précieux porté ensemble",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7939,
+  "classe": "roman",
+  "faits": [
+   [
+    "héraldique",
+    "Armes familiales",
+    "motif d’origine",
+    "deux cygnes parmi des vignes entières",
+    "piste"
+   ],
+   [
+    "héraldique",
+    "Trois emblèmes",
+    "conserver",
+    "même composition héraldique",
+    "piste"
+   ],
+   [
+    "héraldique",
+    "Fille",
+    "réplique sur les vignes manquantes",
+    "J’ai rencontré ta famille.",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7947,
+  "classe": "technique",
+  "faits": [
+   [
+    "héraldique",
+    "Études",
+    "styliser et décliner",
+    "original et parodie",
+    "projet"
+   ],
+   [
+    "héraldique",
+    "Études",
+    "quatre versions",
+    "armes ancestrales",
+    "piste"
+   ],
+   [
+    "héraldique",
+    "Études",
+    "quatre versions",
+    "parodie",
+    "piste"
+   ],
+   [
+    "héraldique",
+    "Études",
+    "quatre versions",
+    "sceau personnel",
+    "piste"
+   ],
+   [
+    "héraldique",
+    "Études",
+    "quatre versions",
+    "Coalition",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7966,
+  "classe": "mixte",
+  "faits": [
+   [
+    "roman",
+    "Chevalière",
+    "créée par la fille",
+    "peu après départ en exil",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Chevalière",
+    "nécessite",
+    "début d’apprentissage de ses pouvoirs",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Chevalière",
+    "datation",
+    "manifestation spontanée de l’enfance",
+    "rejet"
+   ],
+   [
+    "héraldique",
+    "Quatrième version Coalition",
+    "corriger seulement",
+    "grain de raisin violet",
+    "projet"
+   ],
+   [
+    "héraldique",
+    "Quatrième version Coalition",
+    "archiver",
+    "études validées",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 7968,
+  "classe": "roman",
+  "faits": [
+   [
+    "roman",
+    "Fille à la Citadelle",
+    "période",
+    "ivresse heureuse et prolongée de sa puissance",
+    "piste"
+   ],
+   [
+    "roman",
+    "Fille à la Citadelle",
+    "effet",
+    "arrogance qui la rend parfois méconnaissable à son ami",
+    "piste"
+   ],
+   [
+    "roman",
+    "Fille à la Citadelle",
+    "renversement",
+    "don magique comme nouvelle injustice de naissance",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 7993,
+  "classe": "roman",
+  "faits": [
+   [
+    "roman",
+    "Fille",
+    "croit profondément au",
+    "mérite",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Fille",
+    "fière de sa puissance comme",
+    "revanche sur son impuissance",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Isandre",
+    "lui présente son don comme",
+    "tricherie imposée à son insu par les dieux",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Victoire volée",
+    "anéantit",
+    "sens de son mérite",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Isandre",
+    "oriente sa rage vers",
+    "vengeance au moment où elle perd but, repères et ami",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Fille",
+    "embrasse volontairement",
+    "vengeance",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Fille",
+    "conversion",
+    "inéluctable",
+    "rejet"
+   ],
+   [
+    "roman",
+    "Chevalière",
+    "contre-argument",
+    "don reçu mais plaisanterie et tendresse créées librement",
+    "piste"
+   ],
+   [
+    "roman",
+    "Garçon",
+    "dernière conversation",
+    "« Ça aussi, c’est eux qui l’ont fait ? »",
+    "piste"
+   ],
+   [
+    "roman",
+    "Isandre",
+    "omet volontairement",
+    "autre lecture qu’Amiel aurait pu lui proposer",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8003,
+  "classe": "roman",
+  "faits": [
+   [
+    "roman",
+    "Fille",
+    "autre lecture possible",
+    "talent reçu ne détermine pas usage choisi",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Conversion",
+    "devient ensuite",
+    "trop tard pour revenir",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Trahison",
+    "point de non-retour",
+    "forêt ancestrale",
+    "piste"
+   ],
+   [
+    "roman",
+    "Trahison",
+    "options",
+    "ignore l’ampleur",
+    "piste"
+   ],
+   [
+    "roman",
+    "Trahison",
+    "options",
+    "connaît les conséquences",
+    "piste"
+   ],
+   [
+    "roman",
+    "Trahison",
+    "options",
+    "propose elle-même la forêt",
+    "piste"
+   ],
+   [
+    "roman",
+    "Trahison",
+    "paradoxe",
+    "dispose de vies sans consentement comme les dieux",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8013,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "Fille",
+    "propose elle-même à Isandre",
+    "drainer la forêt pour l’énergie manquante",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Fille",
+    "lui livre",
+    "chemin d’accès",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Fille",
+    "connaît",
+    "identité des ancêtres sacrifiés",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Fille",
+    "trahit",
+    "ceux qui lui ont révélé la vérité sur les dieux",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Première visite",
+    "montrer",
+    "manies et humanité persistante des anciens",
+    "piste"
+   ],
+   [
+    "Livre II",
+    "Rêveur",
+    "contrepoint d’Isandre",
+    "émerveillement plutôt que révolte",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8032,
+  "classe": "monde",
+  "faits": [
+   [
+    "cosmologie",
+    "Rêveur",
+    "ressent",
+    "appel puissant non littéral du dieu mort",
+    "auteur"
+   ],
+   [
+    "cosmologie",
+    "Rêveur",
+    "fonde sur cette expérience",
+    "compréhension du monde",
+    "auteur"
+   ],
+   [
+    "cosmologie",
+    "Rêveur",
+    "rejette",
+    "civilisation comme asservissement déguisé du monde",
+    "auteur"
+   ],
+   [
+    "cosmologie",
+    "Rêveur",
+    "rejette",
+    "projet d’Isandre",
+    "auteur"
+   ],
+   [
+    "cosmologie",
+    "Rêveur",
+    "contraste",
+    "expérience sensible contre compréhension intellectuelle d’Isandre",
+    "piste"
+   ],
+   [
+    "Livre II",
+    "Communion",
+    "fait revivre aux héros",
+    "derniers instants du dieu assassiné du point de vue de la victime",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8041,
+  "classe": "mixte",
+  "faits": [
+   [
+    "Livre II",
+    "Rêveur",
+    "transmet aux deux héros",
+    "Parricide fondateur vécu par la victime",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Rêveur",
+    "accomplit",
+    "sommet de son Art et de sa réponse aux dieux",
+    "auteur"
+   ],
+   [
+    "cosmologie",
+    "Dieu mort",
+    "aime créer",
+    "diversité infinie depuis une même matière",
+    "piste"
+   ],
+   [
+    "cosmologie",
+    "Dieu mort",
+    "explique",
+    "fécondité de sa dépouille",
+    "piste"
+   ],
+   [
+    "cosmologie",
+    "Isandre",
+    "nie la nature de la victime",
+    "unification sous une volonté unique",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8055,
+  "classe": "monde",
+  "faits": [
+   [
+    "cosmologie",
+    "Dieu assassiné",
+    "principe",
+    "diversification infinie à partir du même matériau",
+    "auteur"
+   ],
+   [
+    "cosmologie",
+    "Dieu assassiné",
+    "cadavre",
+    "terreau exceptionnel de vie",
+    "auteur"
+   ],
+   [
+    "cosmologie",
+    "Isandre",
+    "contredit cette diversité",
+    "réduction à une volonté",
+    "auteur"
+   ],
+   [
+    "cosmologie",
+    "Huit Arts",
+    "expression",
+    "diversité issue d’une énergie",
+    "piste"
+   ],
+   [
+    "cosmologie",
+    "Rêveur",
+    "écoute encore après des millénaires",
+    "malheurs d’un seul enfant",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8065,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Anciens",
+    "perdent progressivement",
+    "individualité dans le réseau",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Retour",
+    "seuil",
+    "ne répond plus à son nom",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Retour",
+    "nom alternatif",
+    "seconde mort",
+    "piste"
+   ],
+   [
+    "roman",
+    "Visiteur du matin",
+    "raconte à sa mère",
+    "comment elle l’a rencontré puisqu’elle a oublié l’avoir mis au monde",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8080,
+  "classe": "roman",
+  "faits": [
+   [
+    "roman",
+    "Scène du Retour",
+    "retenir",
+    "visites matinales pour rappeler à la mère la naissance de son enfant",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Fille",
+    "témoin attendri",
+    "première visite de la forêt",
+    "piste"
+   ],
+   [
+    "roman",
+    "Fille",
+    "revient",
+    "lendemain matin accompagner le visiteur",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8092,
+  "classe": "roman",
+  "faits": [
+   [
+    "roman",
+    "Fille",
+    "assiste puis revient",
+    "deux matins du Retour",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Trahison",
+    "rappel explicite",
+    "scène de la mère",
+    "rejet"
+   ],
+   [
+    "roman",
+    "Écriture",
+    "faire confiance",
+    "mémoire émotionnelle du lecteur",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8102,
+  "classe": "roman",
+  "faits": [
+   [
+    "poétique",
+    "Trilogie",
+    "viser",
+    "lecteur averti ou novice devenu passionné",
+    "auteur"
+   ],
+   [
+    "poétique",
+    "Trilogie",
+    "finesse par",
+    "densité des liens",
+    "auteur"
+   ],
+   [
+    "poétique",
+    "Trilogie",
+    "récompenser",
+    "relectures à différents âges",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8111,
+  "classe": "roman",
+  "faits": [
+   [
+    "poétique",
+    "Échos",
+    "expliquer",
+    "ce que le lecteur peut retrouver seul",
+    "rejet"
+   ],
+   [
+    "roman",
+    "Forêt ancestrale",
+    "dissimule ses accès",
+    "géographie vivante mobile",
+    "piste"
+   ],
+   [
+    "roman",
+    "Jeune Mycologue",
+    "rôle",
+    "compagnon guidant le groupe",
+    "piste"
+   ],
+   [
+    "roman",
+    "Jeune Mycologue",
+    "découvre",
+    "silence absolu hors réseau",
+    "piste"
+   ],
+   [
+    "roman",
+    "Jeune Mycologue",
+    "destins possibles",
+    "mort à la bataille",
+    "piste"
+   ],
+   [
+    "roman",
+    "Jeune Mycologue",
+    "destins possibles",
+    "survie à la disparition du réseau",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8117,
+  "classe": "roman",
+  "faits": [
+   [
+    "roman",
+    "Jeune Mycologue",
+    "survit",
+    "destruction du réseau ancestral fin du II",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Jeune Mycologue",
+    "destin",
+    "mort lors de la bataille",
+    "rejet"
+   ],
+   [
+    "roman",
+    "Jeune Mycologue",
+    "motif",
+    "phrases interrompues pour écouter le réseau puis achevées au III",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8129,
+  "classe": "roman",
+  "faits": [
+   [
+    "roman",
+    "Mycologue aux I et II",
+    "s’interrompt constamment",
+    "écouter le réseau au grand agacement de ses compagnons",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Au III",
+    "termine",
+    "toutes ses phrases",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Narration",
+    "souligner",
+    "changement",
+    "rejet"
+   ],
+   [
+    "roman",
+    "Mycologue",
+    "introduction",
+    "tôt au I",
+    "piste"
+   ],
+   [
+    "roman",
+    "Mycologue",
+    "à définir",
+    "nom et rencontre du groupe",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 8137,
+  "classe": "mixte",
+  "faits": [
+   [
+    "roman",
+    "Mycologue",
+    "prénoms possibles",
+    "Orme",
+    "piste"
+   ],
+   [
+    "roman",
+    "Mycologue",
+    "prénoms possibles",
+    "Nélian",
+    "piste"
+   ],
+   [
+    "roman",
+    "Mycologue",
+    "prénoms possibles",
+    "Méril",
+    "piste"
+   ],
+   [
+    "roman",
+    "Mycologue",
+    "prénoms possibles",
+    "Siloën",
+    "piste"
+   ],
+   [
+    "roman",
+    "Mycologue",
+    "prénoms possibles",
+    "Oriel",
+    "piste"
+   ],
+   [
+    "roman",
+    "Mycologue",
+    "prénoms possibles",
+    "Aulne",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Organisation",
+    "explorer",
+    "réserves et traité des lisières",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Organisation",
+    "explorer",
+    "villages de lisière",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Organisation",
+    "explorer",
+    "enracinés et reconquérants",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Organisation",
+    "autorité des morts",
+    "gérontocratie posthume ou conseil",
+    "question"
+   ],
+   [
+    "Naturels",
+    "Organisation",
+    "politique",
+    "sociétés forestières indépendantes et autorité morale du Rêveur",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8155,
+  "classe": "mixte",
+  "faits": [
+   [
+    "Naturels",
+    "Communautés",
+    "répartition",
+    "mondiale",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Communautés",
+    "liées à",
+    "leur terre qui modèle caractère, culture et gouvernement",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Reconquérants",
+    "issus des",
+    "forêts décimées subsistantes",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Naturels de jardin",
+    "habitent",
+    "grands parcs enclavés dans l’Empire préservés par alliances historiques",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Naturels de jardin",
+    "allure apparente",
+    "davantage fleuristes que guerriers",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Naturels des épicéas",
+    "réputés pour",
+    "poisons",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Naturels des canopées",
+    "détestent",
+    "poser pied à terre",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Vivants",
+    "consultent",
+    "anciens",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Vivants",
+    "décident et agissent",
+    "eux-mêmes",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Vivants",
+    "suivent",
+    "presque toujours l’avis des anciens sauf exceptions",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Forêt enchantée",
+    "vivante et cachée",
+    "abrite le Rêveur",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Forêt enchantée",
+    "chercher",
+    "décor distinctif",
+    "projet"
+   ],
+   [
+    "Naturels",
+    "Verger d’un seul arbre",
+    "site",
+    "dépression où les essences diverses sont les branches d’un même arbre",
+    "piste"
+   ],
+   [
+    "roman",
+    "Mycologue survivant",
+    "avenir",
+    "fonder une forêt nouvelle sans retrouver ses anciens",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8165,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Forêts",
+    "suivent",
+    "nœuds telluriques suivant le réseau mycologique",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Réseau mycologique",
+    "toile énergétique",
+    "faible mais réelle",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Réseau mycologique",
+    "relie",
+    "consciences des forêts et donc des morts",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Réseau mycologique",
+    "portée décroissante",
+    "forêt locale, voisines puis continent",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Forêts du monde",
+    "ressentent",
+    "destruction de la forêt ancestrale",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Naturels",
+    "premiers à comprendre",
+    "nature des cimetières de géants",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8175,
+  "classe": "monde",
+  "faits": [
+   [
+    "géants",
+    "Naturels et cristalliers",
+    "frictions ponctuelles",
+    "pillages et quelques drames",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Naturels et cristalliers",
+    "complémentarité",
+    "sensibilité des Naturels et science des Astrologues",
+    "piste"
+   ],
+   [
+    "géants",
+    "Pluie de cristal",
+    "ramassage autorisé",
+    "cristaux détachés spontanément",
+    "piste"
+   ],
+   [
+    "géants",
+    "Dernier témoin",
+    "incident",
+    "pilleurs réveillent un géant pris pour une montagne",
+    "piste"
+   ],
+   [
+    "géants",
+    "Jardins des géants",
+    "collaboration",
+    "Botanistes et Architectes",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Terre natale transportée",
+    "hypothèse",
+    "connexion progressive à distance",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8184,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Fragment de terre et champignons",
+    "permet",
+    "reconnexion au réseau fongique distant",
+    "rejet"
+   ]
+  ]
+ },
+ {
+  "message": 8191,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Réseau fongique",
+    "exige",
+    "continuité physique",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Terre natale emportée",
+    "valeur",
+    "sentimentale sans communion distante",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Terre natale emportée",
+    "se vend",
+    "ports des Comptoirs",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Jardins des géants",
+    "aménagés par",
+    "Botanistes pour élevages astrologues",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Pluie de cristal",
+    "tolérance locale",
+    "chutes spontanées seules",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Pluie de cristal",
+    "dicton",
+    "Il pleut beaucoup de cristal la veille du passage des caravanes.",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Dernier témoin",
+    "ancien perd au Retour",
+    "capacité exclusive de distinguer la réponse du géant",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Cristalliers",
+    "suspendent",
+    "travaux",
+    "auteur"
+   ],
+   [
+    "géants",
+    "Pilleurs",
+    "réveillent",
+    "géant dont le mouvement détruit le village",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8201,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Mort en exil",
+    "possibilité",
+    "rejoindre une forêt étrangère",
+    "question"
+   ],
+   [
+    "Naturels",
+    "Mort en exil",
+    "risque de mort définitive",
+    "mer, désert ou ville minérale",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8208,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Voyageur",
+    "peut rejoindre",
+    "une autre forêt",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Talisman de voyage",
+    "contient",
+    "spores du réseau natal",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Talisman de voyage",
+    "à briser",
+    "mort imminente",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Spores",
+    "envahissent rapidement",
+    "corps",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Spores",
+    "préservent",
+    "conscience dans un réseau local nourri de la dépouille",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Récupération",
+    "fenêtre pour",
+    "rapporter le mort en forêt",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Sans ramassage",
+    "sur sol infertile",
+    "mort définitive",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Sans ramassage",
+    "sur terre fertile",
+    "implantation solitaire durable",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Talisman",
+    "nom",
+    "Graine",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Ramasseurs de morts",
+    "profession",
+    "Mycologues itinérants recherchant disparus et victimes des conquêtes",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Solitaire",
+    "à terme",
+    "amener la forêt à lui plutôt que le déplacer",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8217,
+  "classe": "monde",
+  "faits": [
+   [
+    "Naturels",
+    "Naturels de jardin",
+    "sort lié à",
+    "cité elle-même",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Pillage et destruction",
+    "désastre irrémédiable possible",
+    "là où les autres citadins peuvent reconstruire",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Chaque communauté",
+    "entretient",
+    "tradition guerrière et garde formidable",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Gardes des Jardins",
+    "forces",
+    "combattants puissants",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Gardes des Jardins",
+    "forces",
+    "équipement exceptionnel",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Gardes des Jardins",
+    "forces",
+    "animaux",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Gardes des Jardins",
+    "franchissent",
+    "murs de la cité",
+    "rejet"
+   ],
+   [
+    "Naturels",
+    "Gardes des Jardins",
+    "allégeance",
+    "ville plutôt que souverain",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Gardes des Jardins",
+    "réplique",
+    "« Qu’il y déplace la ville. »",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Graine",
+    "nom du",
+    "talisman de spores",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Ramasseurs de morts",
+    "recherchent",
+    "disparus pour les ramener en forêt",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Solitaires",
+    "deviennent progressivement",
+    "irrécupérables avec fortunes diverses",
+    "auteur"
+   ],
+   [
+    "Naturels",
+    "Verger des noyés",
+    "ancien marin",
+    "fruits abondants les années de tempête",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Bois qui appelle",
+    "Solitaire fou",
+    "imite les voix des voyageurs",
+    "piste"
+   ],
+   [
+    "Naturels",
+    "Chêne du carrefour",
+    "ancien ramasseur",
+    "conseille ses successeurs",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Héritage",
+    "effet de l’âge",
+    "dépassement de la compréhension initiale du maître",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 8226,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8243,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8253,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8263,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8272,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8279,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8289,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8296,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8305,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8318,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runiques",
+    "Patrimoine familial",
+    "renforcé par",
+    "gravures cumulées sur des générations",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Vieux clans",
+    "arborent fièrement",
+    "héritages",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Tenue du chef aux assemblées",
+    "détermine quasi légalement",
+    "droit de parole",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Tenue du chef aux assemblées",
+    "détermine quasi légalement",
+    "influence",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Objets prêtés par d’autres clans",
+    "manifestent publiquement",
+    "soutien proportionnel à leur valeur",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Artefact emblématique familial",
+    "prêt",
+    "sauf serments intergénérationnels exceptionnels",
+    "rejet"
+   ],
+   [
+    "Runiques",
+    "Orateur isolé",
+    "expression",
+    "un homme qui s’habille seul",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Bouclier aux centaines de Fer ou Dur",
+    "devient",
+    "presque incassable",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Hache première lame",
+    "Flamme Brûlante Chaude et Ardente",
+    "feu",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Seconde lame",
+    "Flamme Gelée Froide et Mordante",
+    "glace",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Manche Légère et Fidèle, Loyale Hirondelle",
+    "effets",
+    "poids apparent d’environ un kilo",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Manche Légère et Fidèle, Loyale Hirondelle",
+    "effets",
+    "retour dans la main du propriétaire",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8327,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runes",
+    "Usage de l’objet",
+    "conditionne",
+    "renforcement ou effacement des runes",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Exercice fréquent",
+    "renforce",
+    "rune",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Trésor au coffre",
+    "perd",
+    "valeur",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Apprentis",
+    "utilisent",
+    "héritages irremplaçables pour les maintenir",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8336,
+  "classe": "mixte",
+  "faits": [
+   [
+    "Runes",
+    "Usage bénéfique",
+    "doit respecter",
+    "vocation de l’objet",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Contre-emploi",
+    "draine",
+    "rune",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Prêt de maturation",
+    "peut justifier",
+    "rémunération de l’emprunteur par le propriétaire",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Poésie runique",
+    "naît de",
+    "combinaisons de mots",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Concepts abstraits",
+    "exemples",
+    "Justice des juges",
+    "question"
+   ],
+   [
+    "Runes",
+    "Concepts abstraits",
+    "exemples",
+    "Parole des diplomates",
+    "question"
+   ],
+   [
+    "Runes",
+    "Concepts abstraits",
+    "exemples",
+    "Retour des voyageurs",
+    "question"
+   ],
+   [
+    "JDR",
+    "Golem oublié",
+    "accomplit depuis deux millénaires",
+    "même tâche devenue extraordinairement puissante",
+    "piste"
+   ],
+   [
+    "JDR",
+    "Expéditions",
+    "financement",
+    "clans cherchant leur patrimoine perdu",
+    "piste"
+   ],
+   [
+    "roman",
+    "Assemblée",
+    "retrait silencieux",
+    "broche puis ceinture reprises à un orateur qui dépasse son mandat",
+    "piste"
+   ],
+   [
+    "roman",
+    "Garçon au III",
+    "inverse la scène",
+    "étranger sans patrimoine gagnant les prêts de clans ennemis",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8348,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runes",
+    "Notions abstraites",
+    "maîtrisables",
+    "comme réalités physiques",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Notions abstraites",
+    "développement favorisé par",
+    "métissages avec sociétés moins minières",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Succès commerciaux",
+    "bijoux",
+    "bracelets de Beauté",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Succès commerciaux",
+    "bijoux",
+    "amulettes de Charme",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Succès commerciaux",
+    "bijoux",
+    "boucles d’oreilles de Sensualité",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Chance",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Mémoire",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Justice",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Hospitalité",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Retour",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Solitude",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Deuil",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Peur",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Mensonge",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Oubli",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Autres mots",
+    "pistes",
+    "Liberté",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Seconde main",
+    "valeur accrue",
+    "maturation",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Sens du mot",
+    "universel ou intime",
+    "compréhension propre du graveur",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 8357,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre III",
+    "Discours aux clans",
+    "retenir",
+    "garçon étranger plaidant pour la Coalition",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Premier objet prêté",
+    "lui permet",
+    "prendre la parole",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Chefs même rivaux",
+    "lui confient progressivement",
+    "trésors familiaux en soutien",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Chefs même rivaux",
+    "renversement",
+    "écouté avant le désastre",
+    "piste"
+   ],
+   [
+    "Livre I",
+    "Deux amis",
+    "assistent",
+    "retrait de soutiens préparant la scène inverse",
+    "piste"
+   ],
+   [
+    "Livre III",
+    "Vieux chef hostile",
+    "offre",
+    "manteau au lieu de retirer la broche",
+    "piste"
+   ],
+   [
+    "Livre III",
+    "Chevalière",
+    "seul bijou propre du garçon",
+    "sous les prêts des clans",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8367,
+  "classe": "mixte",
+  "faits": [
+   [
+    "roman",
+    "Livre I",
+    "prépare discours du III",
+    "deux amis témoins d’un retrait progressif des soutiens",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Garçon au III",
+    "écouté avant",
+    "désastre sans son amie",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Garçon au III",
+    "commence à défaire",
+    "broche prêtée à l’approche du chef hostile",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Vieux chef",
+    "retient sa main",
+    "« Ce n’est pas à moi, ça. »",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Vieux chef",
+    "pose son manteau sur lui",
+    "« Continue. »",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Garçon",
+    "fait tourner sans commentaire",
+    "chevalière aux deux oies seul bijou à lui",
+    "auteur"
+   ],
+   [
+    "roman",
+    "Clans",
+    "restent libres",
+    "reprendre leurs prêts",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Puissance",
+    "distincte de",
+    "charge disponible et capacité maximale",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Charge",
+    "se dépense à l’effet puis",
+    "se reconstitue progressivement",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Épuisement conforme",
+    "accroît",
+    "capacité maximale",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Épuisement conforme",
+    "accroît",
+    "puissance de l’effet",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Pleine charge prolongée",
+    "réduit",
+    "capacité",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Pleine charge prolongée",
+    "réduit",
+    "puissance",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Dé de Chance neuf artisanal",
+    "évite",
+    "marcher dans une crotte inaperçue",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Dé ancien de maître très utilisé",
+    "sauve",
+    "accident mortel",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Deux dés",
+    "temps de recharge comparable",
+    "quelques heures",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Dé ancien",
+    "répartit sa charge",
+    "petits incidents ou sauvetage unique",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8376,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runes",
+    "Chance",
+    "agit selon circonstances",
+    "coût proportionné à l’événement",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Dé ancien",
+    "peut épuiser sa réserve",
+    "multiples petits désagréments ou catastrophe unique",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Recharge",
+    "sources",
+    "courants telluriques",
+    "question"
+   ],
+   [
+    "Runes",
+    "Recharge",
+    "sources",
+    "porteur",
+    "question"
+   ],
+   [
+    "Runes",
+    "Recharge",
+    "sources",
+    "énergie ambiante",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 8386,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runes",
+    "Maturation",
+    "développer",
+    "valeur de l’usage attesté",
+    "projet"
+   ],
+   [
+    "Runes",
+    "Maturation",
+    "renforce intérêt des",
+    "certificats d’authenticité runiques et de la Citadelle",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Maisons de maturation",
+    "organisent",
+    "prêt pour usage documenté",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Certificats",
+    "distinguer",
+    "provenance",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Certificats",
+    "distinguer",
+    "expertise",
+    "piste"
+   ],
+   [
+    "Runes",
+    "Certificats",
+    "distinguer",
+    "teintage",
+    "piste"
+   ],
+   [
+    "Arts mêlés",
+    "Recherche",
+    "combiner",
+    "cristaux astrologues, artefacts sorciers et runes",
+    "projet"
+   ],
+   [
+    "Arts mêlés",
+    "Ouvrages",
+    "exemples",
+    "malle aux banquets",
+    "piste"
+   ],
+   [
+    "Arts mêlés",
+    "Ouvrages",
+    "exemples",
+    "lanterne des profondeurs",
+    "piste"
+   ],
+   [
+    "Arts mêlés",
+    "Ouvrages",
+    "exemples",
+    "miroir des absents",
+    "piste"
+   ],
+   [
+    "Arts mêlés",
+    "Ouvrages",
+    "exemples",
+    "golems nouvelle génération",
+    "piste"
+   ],
+   [
+    "Arts mêlés",
+    "Cristal",
+    "fonction",
+    "recharger la rune ou payer l’effet à sa place",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 8394,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runes",
+    "Recharge",
+    "prélèvement passif",
+    "sur porteur",
+    "rejet"
+   ],
+   [
+    "Runes",
+    "Recharge volontaire",
+    "nécessite",
+    "concentration sur un souvenir où le porteur a incarné la qualité",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Recharge volontaire",
+    "coûte",
+    "vitalité personnelle",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Recharge volontaire",
+    "rendement très faible",
+    "sans maîtrise runique",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Recherche",
+    "hypothèse",
+    "mémoires des forêts des Naturels comme ressources de réminiscence",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8408,
+  "classe": "monde",
+  "faits": [
+   [
+    "Arts mêlés",
+    "Procédés",
+    "coexistent",
+    "économie industrielle et commerciale inventive",
+    "auteur"
+   ],
+   [
+    "Arts mêlés",
+    "Réminiscence assistée",
+    "déclenchée par",
+    "souvenir du porteur",
+    "auteur"
+   ],
+   [
+    "Arts mêlés",
+    "Réminiscence assistée",
+    "énergie fournie par",
+    "cristal qui se vide",
+    "auteur"
+   ],
+   [
+    "Arts mêlés",
+    "Réminiscence assistée",
+    "accélère",
+    "maturation par cycles de charge et décharge",
+    "auteur"
+   ],
+   [
+    "Arts mêlés",
+    "Complémentarité",
+    "cas typique",
+    "cristal et rune assurent des fonctions différentes",
+    "auteur"
+   ],
+   [
+    "Arts mêlés",
+    "Surcapacité",
+    "ajoute",
+    "réserve cristalline consommée avant celle de la rune",
+    "auteur"
+   ],
+   [
+    "Arts mêlés",
+    "Surcapacité",
+    "apprentissage",
+    "tant que seul le cristal se vide",
+    "rejet"
+   ],
+   [
+    "Arts mêlés",
+    "Maturation",
+    "requiert",
+    "épuisement de la rune elle-même",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Ordres",
+    "hypothèse",
+    "paragraphes gravés corrigés sur plusieurs générations",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8418,
+  "classe": "monde",
+  "faits": [
+   [
+    "Arts mêlés",
+    "Collaborations avec Naturels",
+    "explorées mais",
+    "rares comme avec les autres peuples",
+    "auteur"
+   ],
+   [
+    "Arts mêlés",
+    "Collaborations avec Naturels",
+    "exception",
+    "Naturels de jardin",
+    "auteur"
+   ],
+   [
+    "Arts mêlés",
+    "Objets expérimentaux",
+    "pistes",
+    "bijoux vivants",
+    "piste"
+   ],
+   [
+    "Arts mêlés",
+    "Objets expérimentaux",
+    "pistes",
+    "serres astrales",
+    "piste"
+   ],
+   [
+    "Arts mêlés",
+    "Objets expérimentaux",
+    "pistes",
+    "prothèses végétales",
+    "piste"
+   ],
+   [
+    "Arts mêlés",
+    "Objets expérimentaux",
+    "pistes",
+    "livres florissants",
+    "piste"
+   ],
+   [
+    "Golems",
+    "Ordre de rapporter du bois",
+    "correctifs successifs",
+    "exclure meubles puis charrette",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8428,
+  "classe": "monde",
+  "faits": [
+   [
+    "Golems",
+    "Golem",
+    "automate",
+    "exécute une tâche",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Moyens physiques",
+    "dépendent de",
+    "composition",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Moyens physiques",
+    "dépendent de",
+    "facture",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Moyens physiques",
+    "dépendent de",
+    "runes",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Ardoise protégée",
+    "équipe",
+    "tous les golems",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Ardoise protégée",
+    "reçoit",
+    "ordres inscrits",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Runes",
+    "déterminent",
+    "manière d’accomplir la tâche",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Farceur ancien",
+    "petit et muet",
+    "couvert de Malice, Farce, Ingéniosité",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Farceur ancien",
+    "exécute toujours",
+    "en faisant du grabuge",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Génie golémique",
+    "fait converger",
+    "fabrication, gravure et programmation des ordres",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Monotâches",
+    "peuvent être",
+    "très puissants sans initiative",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Farceurs saboteurs ou guerriers",
+    "intelligence apparente",
+    "programmation runique et consignes des armateurs",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Farceurs saboteurs ou guerriers",
+    "inférer",
+    "conscience autonome",
+    "rejet"
+   ],
+   [
+    "Golems",
+    "Métiers",
+    "répartition",
+    "facteur",
+    "piste"
+   ],
+   [
+    "Golems",
+    "Métiers",
+    "répartition",
+    "graveur",
+    "piste"
+   ],
+   [
+    "Golems",
+    "Métiers",
+    "répartition",
+    "armateur",
+    "piste"
+   ],
+   [
+    "Golems",
+    "Taille",
+    "limites",
+    "miniatures ou colosses miniers",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 8439,
+  "classe": "monde",
+  "faits": [
+   [
+    "Golems",
+    "Rencontre",
+    "exceptionnelle",
+    "pour tous même en pays runique",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Rencontre",
+    "plus fréquente",
+    "grandes villes à implantation runique et territoires d’origine",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Immense majorité",
+    "type",
+    "mulet de bât",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Domestiques",
+    "déjà très rares",
+    "foyers runiques ou étrangers excentriques très riches",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Familles runiques pauvres",
+    "peuvent avoir",
+    "modèles bricolés",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Guerre ou grande sophistication",
+    "fréquence",
+    "rarissime",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Bricolage",
+    "matériaux",
+    "pièces d’anciens mulets et gravures déclassées",
+    "piste"
+   ],
+   [
+    "faune souterraine",
+    "Ratopieds",
+    "transport",
+    "minerai",
+    "piste"
+   ],
+   [
+    "faune souterraine",
+    "Fouisseurs",
+    "creusent",
+    "terrain meuble",
+    "piste"
+   ],
+   [
+    "faune souterraine",
+    "Coureurs de fond",
+    "montures",
+    "messagers",
+    "piste"
+   ],
+   [
+    "faune souterraine",
+    "Renifleurs",
+    "détectent",
+    "concentrations minérales",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 8448,
+  "classe": "monde",
+  "faits": [
+   [
+    "Golems",
+    "Taille",
+    "variable limitée par",
+    "fabrication humaine même assistée des Arts",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Construction",
+    "contrainte",
+    "rapport coût et efficacité",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Construction",
+    "exemple absurde",
+    "golem d’or pour nettoyer les toilettes",
+    "rejet"
+   ],
+   [
+    "Golems",
+    "Farceur",
+    "clin d’œil",
+    "programmeurs corrigeant les consignes",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Farceur",
+    "succès commercial relatif",
+    "modèle amusant plus diffusé dans une niche",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Farceur",
+    "normalement",
+    "inoffensif",
+    "auteur"
+   ],
+   [
+    "Golems",
+    "Farceur",
+    "exceptions très rares",
+    "modifications pour sabotage ou assassinat",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Réseau souterrain",
+    "relie",
+    "cités runiques",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Voies rapides comparables au métro ou à l’autoroute",
+    "limitées à",
+    "rares tronçons interurbains",
+    "auteur"
+   ],
+   [
+    "Runiques",
+    "Voies rapides comparables au métro ou à l’autoroute",
+    "localisation",
+    "cœur du territoire",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Grande ville souterraine",
+    "fait office de",
+    "capitale des clans",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 8459,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8477,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8486,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 8497,
+  "classe": "doublon",
+  "faits": [
+   [
+    "Golems",
+    "Farceur",
+    "tradition",
+    "concours de la consigne parfaite",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Capitale",
+    "origine",
+    "rencontre progressive des clans sans fondateur unique",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Grandes voies",
+    "aménagements",
+    "galeries où se croisent des convois de ratopieds",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Grandes voies",
+    "aménagements",
+    "wagonnets assistés ponctuellement par runes",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Grandes voies",
+    "aménagements",
+    "monte-charges collectifs",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Grandes voies",
+    "aménagements",
+    "ponts suspendus sur anciens chantiers",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Galeries ordinaires",
+    "contraintes",
+    "ruptures de charge, détours et retours en surface",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Forum suprême",
+    "amphithéâtre",
+    "ancienne excavation aménagée en commun",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Tribune des orateurs",
+    "ouvrage collectif millénaire",
+    "Voix, Portée et Clarté rendent audible une voix naturelle jusqu’au dernier gradin",
+    "piste"
+   ],
+   [
+    "roman",
+    "Garçon",
+    "prononce son discours",
+    "sur l’ouvrage des ancêtres bâti pour s’entendre",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Vie souterraine",
+    "besoins",
+    "alimentation et éclairage",
+    "question"
+   ],
+   [
+    "Runiques",
+    "Vie souterraine",
+    "options",
+    "champignons et élevages souterrains",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Vie souterraine",
+    "options",
+    "collaborations historiques avec des Naturels",
+    "piste"
+   ],
+   [
+    "Runiques",
+    "Vie souterraine",
+    "options",
+    "ancien éclairage runique coexistant avec cristaux selon richesse et âge des quartiers",
+    "piste"
+   ]
+  ]
+ }
+]

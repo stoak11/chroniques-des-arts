@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "source": "plume-review",
+  "revisions": [],
+  "lots": [
+    {"file": "lot-terres01.json", "cartes": 4, "etat": "À lire"},
+    {"file": "lot-terres02.json", "cartes": 12, "etat": "À lire", "ajout": "2026-12-17"}
+  ],
+  "messages": {
+    "T930a72dfac8b": "Crue · Anaphore (-4850) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T0f5b76f40c9f": "Sécheresse · Aethelar (-4750) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T7edf9a498b8f": "Rupture · Le Grand Van (-3530) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T8a5498978907": "Pacte · Le-Refrain (-2370) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T02c57414f16d": "Crue · Zahrâ (-2170) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T7da2c6c5ef34": "Sécheresse · Rive-Sèche (-2100) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T699ec59949b9": "Pacte · Sylvaën (-540) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T71550f7ae7a9": "Rupture · Deux-Ponts (-500) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "Ta1b75a0508aa": "Crue · Saint-Aurèle (-310) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T18cc5661098f": "Sécheresse · Orsenne (-190) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T163f926741d4": "Rupture · Contrejour (-30) — à arbitrer : aucune révision Plume, carte inédite du pool Terres.",
+    "T41e0907c83b8": "Pacte · Souk-des-Vents (-20) — à arbitrer : aucune révision Plume, carte inédite du pool Terres."
+  },
+  "intégré": [],
+  "à_arbitrer": ["T930a72dfac8b", "T0f5b76f40c9f", "T7edf9a498b8f", "T8a5498978907", "T02c57414f16d", "T7da2c6c5ef34", "T699ec59949b9", "T71550f7ae7a9", "Ta1b75a0508aa", "T18cc5661098f", "T163f926741d4", "T41e0907c83b8"]
+}

@@ -1,0 +1,1306 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Livret MJ - Premiere edition</title>
+  <link rel="stylesheet" href="print.css">
+  <style>
+    @font-face { font-family: "Cinzel"; src: url("../cinzel.woff2"); }
+    @font-face { font-family: "EB Garamond"; src: url("../eb.woff2"); }
+    :root {
+      --gold: #c59d57;
+      --red: #821d18;
+      --parchment: #f3e9d2;
+      --ink: #221712;
+      --muted: #5b4636;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      color: var(--ink);
+      background: var(--parchment);
+      font: 18px/1.5 "EB Garamond", serif;
+    }
+    main { max-width: 980px; margin: 0 auto; padding: 24px 30px 70px; }
+    h1, h2, h3, h4 { font-family: "Cinzel", serif; color: #2b1b12; }
+    h1 { font-size: 2.4rem; margin: 0 0 0.4em; }
+    h2 { font-size: 1.8rem; margin: 1.5em 0 0.5em; border-bottom: 1px solid #ac8958; padding-bottom: 0.25em; }
+    h3 { font-size: 1.35rem; margin: 1.2em 0 0.4em; }
+    h4 { font-size: 1.12rem; margin: 1em 0 0.35em; color: var(--red); }
+    a { color: var(--red); }
+    .cover {
+      border: 2px solid var(--gold);
+      padding: 26px;
+      margin: 8px 0 24px;
+      background: linear-gradient(180deg, #f8f1de 0%, #f0e3c5 100%);
+    }
+    .tag { letter-spacing: 0.08em; text-transform: uppercase; color: var(--red); font-family: "Cinzel", serif; }
+    .toc { border: 1px solid #b49361; padding: 12px 16px; background: #f7edda; }
+    .toc li { margin: 0.25em 0; }
+    .note-box { border-left: 4px solid var(--red); padding: 10px 14px; background: #f7ead0; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; }
+    th, td { border: 1px solid #8f7045; padding: 6px 8px; vertical-align: top; }
+    th { background: #ead8b4; font-family: "Cinzel", serif; }
+    .grid-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .card { border: 1px solid #b38f5f; background: #f8efdc; padding: 12px 14px; }
+    .class-sheet, .creature { break-inside: avoid; page-break-inside: avoid; border-top: 2px solid var(--gold); margin-top: 24px; padding-top: 14px; }
+    .quote { color: #4f3d32; font-style: italic; border-left: 3px solid #ad8a5e; padding-left: 10px; }
+    .panel { border: 1px solid #8e6d47; padding: 12px; margin-bottom: 16px; min-height: 240px; background: #f8efdc; }
+    .sheet-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .box { border: 1px solid #8f7048; min-height: 70px; padding: 7px; background: #fffefb; }
+    .small { font-size: 0.92rem; color: #3f3026; }
+    @media (max-width: 860px) {
+      main { padding: 16px; }
+      .grid-two, .sheet-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main>
+<section class="cover">
+  <p class="tag">Livret Meneur</p>
+  <h1>Conduire les Chroniques</h1>
+  <p>Regles avancees, tables, bestiaire complet, adversaires humains et scenarios prets a jouer.</p>
+</section>
+<section>
+  <h2>Mener dans ce monde</h2>
+  <h1>Livret Meneur — Première édition</h1>
+<p>Version <code>1.0 — première édition</code>.</p>
+<h2>Mener dans les Chroniques</h2>
+<p>Vous mettez en scène un monde où tout pouvoir est ambigu : soigner exige une hiérarchie, protéger un territoire implique un autre exil, vaincre l'infiltration suppose parfois des méthodes que l'on jure de combattre.</p>
+<h3>Ligne directrice</h3>
+<ul>
+<li><strong>Épique</strong> : les enjeux dépassent les individus.</li>
+<li><strong>Fataliste</strong> : personne n'en sort intact.</li>
+<li><strong>Jouable</strong> : chaque scène doit proposer au moins deux issues sensées.</li>
+</ul>
+<h3>Économie dramatique</h3>
+<p>Faites alterner trois types de scènes :</p>
+<ol>
+<li><strong>coût</strong> (dette, blessure, concession) ;</li>
+<li><strong>élan</strong> (alliance, découverte, initiative) ;</li>
+<li><strong>retour de flamme</strong> (conséquence politique ou mystique).</li>
+</ol>
+<h2>Construire les scènes</h2>
+<h3>Trois questions avant chaque scène</h3>
+<ol>
+<li>Qui paie si les PJ réussissent ?</li>
+<li>Qui gagne si les PJ échouent ?</li>
+<li>Quelle vérité changera de mains ?</li>
+</ol>
+<h3>Menaces récurrentes</h3>
+<ul>
+<li>effondrement d'institutions ;</li>
+<li>famine ou crise d'approvisionnement ;</li>
+<li>relai tisserrand infiltré ;</li>
+<li>fracture entre arts alliés ;</li>
+<li>témoin impossible à protéger.</li>
+</ul>
+<h2>Difficultés-types</h2>
+<p>Utilisez des seuils constants pour stabiliser la lecture des risques.</p>
+<ul>
+<li>10 : action pressée ;</li>
+<li>12 : difficulté concrète ;</li>
+<li>14 : situation tendue ;</li>
+<li>16 : enjeu dangereux ;</li>
+<li>18 : scène héroïque ;</li>
+<li>20 : scène de légende.</li>
+</ul>
+<p>Augmentez de +2 si :</p>
+<ul>
+<li>le terrain est hostile ;</li>
+<li>l'adversaire a préparé la scène ;</li>
+<li>un secret incomplet gêne les PJ.</li>
+</ul>
+<p>Réduisez de -2 si :</p>
+<ul>
+<li>préparation exemplaire ;</li>
+<li>allié pertinent ;</li>
+<li>usage pertinent de l'environnement.</li>
+</ul>
+<h2>Panique : procédure de table</h2>
+<p>Déclencheur de panique : horreur surnaturelle, massacre public, trahison intime, bascule de foule, présence draconique en pleine ville, attaque de nuée tisserrande.</p>
+<h3>Résolution</h3>
+<ol>
+<li>Test de Volonté.</li>
+<li>Échec : appliquez un effet de panique de niveau approprié.</li>
+<li>Réussite forte : l'acteur peut soutenir un allié (bonus de groupe).</li>
+</ol>
+<h3>Niveaux de panique recommandés</h3>
+<ul>
+<li><strong>I — Trouble</strong> : hésitation, malus bref.</li>
+<li><strong>II — Fracture</strong> : fuite, confusion, perte d'action.</li>
+<li><strong>III — Déroute</strong> : rupture de ligne, abandon de position.</li>
+<li><strong>IV — Effondrement</strong> : auto-préservation extrême, action incohérente.</li>
+</ul>
+<h2>Corruption Tisserrand : cadre MJ</h2>
+<p>La corruption n'est pas une punition ; c'est un thermomètre de compromission.</p>
+<h3>Signaux progressifs</h3>
+<ul>
+<li><strong>Faible</strong> : obsession, insomnie, irritabilité ciblée.</li>
+<li><strong>Moyenne</strong> : langage de domination, dissociation émotionnelle.</li>
+<li><strong>Forte</strong> : justification systématique de la prédation.</li>
+<li><strong>Critique</strong> : renversement des valeurs, loyauté au fil.</li>
+</ul>
+<h3>Utilisation dramatique</h3>
+<ul>
+<li>proposez des bénéfices immédiats liés à des coûts politiques ;</li>
+<li>faites parler les témoins : la corruption est visible socialement ;</li>
+<li>laissez une porte de retour, mais jamais gratuite.</li>
+</ul>
+<h2>Bestiaire en scène : principes</h2>
+<ul>
+<li>Une créature forte n'est pas qu'un sac de PV : donnez-lui un territoire, un rythme, une logique.</li>
+<li>Ajoutez un <strong>signal avant impact</strong> : odeur, vibration, silence, poussière, cri.</li>
+<li>Donnez un <strong>contre-jeu</strong> : détourner, séduire, isoler, ritualiser, contourner.</li>
+</ul>
+<h2>Adversaires humains</h2>
+<h3>Chevaliers lumineux</h3>
+<p>Disciplinés, sincères, parfois pris dans des ordres contradictoires entre trône impérial et trône sacerdotal.</p>
+<h3>Sorciers mercenaires</h3>
+<p>La plupart ne sont pas « mauvais » : ils facturent un risque réel. Leur loyauté suit souvent le contrat le plus clair, pas le plus moral.</p>
+<h3>Shamans nomades</h3>
+<p>Parfois protecteurs farouches de leur clan, parfois prédateurs de frontière. Ne les réduisez pas à des caricatures.</p>
+<h3>Lieutenants Tisserrand</h3>
+<p>Chaque lieutenant a une méthode dominante : manipulation, séduction ou poison verbal. Faites sentir la différence dans leur langage, pas seulement dans leurs jets.</p>
+<h2>PNJ secondaires</h2>
+<p>Créez les secondaires en une ligne :</p>
+<ul>
+<li>besoin ;</li>
+<li>peur ;</li>
+<li>contradiction.</li>
+</ul>
+<p>Exemple : <em>« Archiviste runique : veut sauver les annales, craint les foules, admire secrètement la brutalité des nomades. »</em></p>
+<h2>Tables aléatoires : usage</h2>
+<p>L'aléatoire ne remplace pas votre jugement ; il l'aiguise quand la table part de travers.</p>
+<p>Bon usage :</p>
+<ul>
+<li>un jet quand le monde continue hors champ ;</li>
+<li>un jet pour trancher entre deux conséquences crédibles ;</li>
+<li>un jet pour colorer un voyage sans monopoliser la séance.</li>
+</ul>
+<p>Mauvais usage :</p>
+<ul>
+<li>un jet pour punir sans préavis ;</li>
+<li>un jet qui remplace un choix joueur ;</li>
+<li>un jet qui retire toute information utile.</li>
+</ul>
+<h2>Voyage, front et logistique</h2>
+<p>Le voyage doit peser sans devenir comptabilité :</p>
+<ul>
+<li>notez les réserves globales ;</li>
+<li>matérialisez les points de rupture ;</li>
+<li>montrez ce que coûte un détour.</li>
+</ul>
+<p>Exemples de coûts de voyage :</p>
+<ul>
+<li>retard politique ;</li>
+<li>rationnement ;</li>
+<li>exposition à un territoire hostile ;</li>
+<li>fatigue cumulative ;</li>
+<li>opportunité perdue.</li>
+</ul>
+<h2>Trésors et récompenses</h2>
+<p>Un trésor utile dans ce monde peut être :</p>
+<ul>
+<li>un accès ;</li>
+<li>un nom ;</li>
+<li>une immunité ;</li>
+<li>un témoignage ;</li>
+<li>un artefact incomplet ;</li>
+<li>une dette effacée.</li>
+</ul>
+<h2>Articulation des huit arts en campagne</h2>
+<h3>Règle d'or</h3>
+<p>Aucun art ne doit régler tous les problèmes seul.</p>
+<h3>Découpage pratique</h3>
+<ul>
+<li>Lumineux : cohésion, soin, légitimité.</li>
+<li>Sorcellerie : projection, adaptation, puissance immédiate.</li>
+<li>Naturel : terrain, mémoire, communication avec le vivant.</li>
+<li>Runique : stabilité, outils, ancrage.</li>
+<li>Sang : altération sensorielle, choc, conditionnement.</li>
+<li>Astrologie : anticipation, stockage, architecture énergétique.</li>
+<li>Tisserrand : infiltration, vol, domination.</li>
+<li>Éloquence (perdue) : mythe opérant, horizon de campagne.</li>
+</ul>
+<h2>Équilibrage des 10 classes : doctrine MJ</h2>
+<p>La première édition vise un équilibre de niche :</p>
+<ul>
+<li>chaque classe doit briller au moins dans deux types de scène ;</li>
+<li>aucune classe ne doit dominer simultanément combat, social, exploration et soutien ;</li>
+<li>les classes sans magie (condor, triton) compensent par mobilité, accès et logistique ;</li>
+<li>le Tisserrand est fort mais socialement coûteux et politiquement instable ;</li>
+<li>l'Éloquence reste optionnelle et encadrée (campagnes dédiées).</li>
+</ul>
+<h3>Budget comparatif simplifié</h3>
+<ul>
+<li><strong>Puissance brute</strong> : Sorcier, Shaman, classes martiales lourdes.</li>
+<li><strong>Soutien/contrôle</strong> : Prêtre, Runiste, Astrologue, Naturel.</li>
+<li><strong>Mobilité/accès</strong> : Condor, Triton, classes agiles.</li>
+<li><strong>Intrigue/pression</strong> : Tisserrand, classes sociales.</li>
+</ul>
+<h2>Tempo d'une campagne courte (6 à 10 séances)</h2>
+<ol>
+<li><strong>Session 1-2</strong> : menace locale + dette fondatrice.</li>
+<li><strong>Session 3-4</strong> : élargissement inter-culturel.</li>
+<li><strong>Session 5-6</strong> : révélation tisserrande, choix moral.</li>
+<li><strong>Session 7-8</strong> : coalition ou fracture.</li>
+<li><strong>Session 9-10</strong> : coût final et legs.</li>
+</ol>
+<h2>Conseils de ton et de rythme</h2>
+<ul>
+<li>Évitez la plaisanterie qui casse une scène de deuil.</li>
+<li>Laissez respirer après chaque scène de violence.</li>
+<li>Faites parler les lieux autant que les PNJ.</li>
+<li>Montrez les conséquences sur les civils.</li>
+<li>Récompensez les solutions qui préservent des vies sans nier la dureté du monde.</li>
+</ul>
+<h2>Cadre sécurité de table</h2>
+<p>Ce monde traite de prédation, corruption, guerre et fanatisme. Conservez des outils de sécurité explicites : limites, voile, droit de pause, check-in.</p>
+<h2>Grille de préparation express (avant séance)</h2>
+<p>Remplissez :</p>
+<ul>
+<li>Front actif du jour ;</li>
+<li>Faction qui gagne si les PJ tardent ;</li>
+<li>Victime potentielle ;</li>
+<li>Ressource disputée ;</li>
+<li>Vérité qui peut basculer de camp ;</li>
+<li>Coût moral probable.</li>
+</ul>
+<h2>Fermeture de séance</h2>
+<p>Concluez chaque séance avec :</p>
+<ol>
+<li>une image de conséquence ;</li>
+<li>une question ouverte ;</li>
+<li>un rappel de dette.</li>
+</ol>
+<p>Ainsi, même en victoire, le monde continue de vous regarder.</p>
+</section>
+
+<section>
+  <h2>Tables de resolution avancees</h2>
+  <table>
+    <thead><tr><th>Difficulte</th><th>Seuil</th><th>Usage</th></tr></thead>
+    <tbody>
+      <tr><td>Routine sous tension</td><td>10</td><td>Urgence logistique, foule animee</td></tr>
+      <tr><td>Obstacle net</td><td>12</td><td>Escalade, poursuite courte, negociation ferme</td></tr>
+      <tr><td>Difficulte soutenue</td><td>14</td><td>Scene sociale conflictuelle, infiltration exigeante</td></tr>
+      <tr><td>Dangereux</td><td>16</td><td>Combat serre, magie sous pression, exfiltration</td></tr>
+      <tr><td>Exploit</td><td>18</td><td>Acte heroique, action impossible sans risque majeur</td></tr>
+      <tr><td>Prouesse</td><td>20+</td><td>Legende locale, retournement de front</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>Condition d'opposition</th><th>Modificateur conseille</th></tr></thead>
+    <tbody>
+      <tr><td>Terrain favorable a la defense</td><td>+2 defenseur</td></tr>
+      <tr><td>Preparation tactique avancee</td><td>+2 initiateur</td></tr>
+      <tr><td>Fatigue severe</td><td>-2 a l'acteur fatigue</td></tr>
+      <tr><td>Superiorite numerique nette</td><td>+1 a +3 selon ecart</td></tr>
+      <tr><td>Information partielle</td><td>Desavantage narratif ou +2 seuil</td></tr>
+    </tbody>
+  </table>
+</section>
+<section>
+  <h2>Tables de panique</h2>
+  <table>
+    <thead><tr><th>Niveau</th><th>Declencheur</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>I - Trouble</td><td>Vision de masse blessee, cri surnaturel</td><td>Hesitation, -2 au prochain test</td></tr>
+      <tr><td>II - Fracture</td><td>Horreur intime, revelation de trahison</td><td>Perte d'action ou fuite courte</td></tr>
+      <tr><td>III - Deroute</td><td>Charge monstrueuse, ligne qui cede</td><td>Repli desordonne, rupture d'un plan</td></tr>
+      <tr><td>IV - Effondrement</td><td>Massacre visible, possession</td><td>Action incoherente sous contrainte de survie</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>d6</th><th>Reaction immediate de panique</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Fuite vers la sortie la plus proche</td></tr>
+      <tr><td>2</td><td>Paralysie de quelques secondes</td></tr>
+      <tr><td>3</td><td>Cris et ordres contradictoires</td></tr>
+      <tr><td>4</td><td>Agression defensive aveugle</td></tr>
+      <tr><td>5</td><td>Abandon d'equipement essentiel</td></tr>
+      <tr><td>6</td><td>Fixation sur une personne a sauver</td></tr>
+    </tbody>
+  </table>
+</section>
+<section>
+  <h2>Tables de corruption Tisserrand</h2>
+  <table>
+    <thead><tr><th>Jauge</th><th>Etat</th><th>Effets suggerees</th></tr></thead>
+    <tbody>
+      <tr><td>0-2</td><td>Trace</td><td>Rumeurs, fatigue, envies de controle</td></tr>
+      <tr><td>3-5</td><td>Alteration</td><td>Mensonge reflexe, regard vide en stress</td></tr>
+      <tr><td>6-8</td><td>Emprise</td><td>Voix parasite, pertes de memoire courtes</td></tr>
+      <tr><td>9-11</td><td>Servitude</td><td>Ordres interieurs, priorite au fil</td></tr>
+      <tr><td>12</td><td>Rupture</td><td>Passage en controle narratif ou pacte irreparable</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>d8</th><th>Symptome visible</th><th>Piste de remediation</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Veines assombries</td><td>Rituel lumineux public</td></tr>
+      <tr><td>2</td><td>Voix double</td><td>Silence guide + coupe runique</td></tr>
+      <tr><td>3</td><td>Insomnie rageuse</td><td>Repos naturel en foret consciente</td></tr>
+      <tr><td>4</td><td>Compulsion de domination</td><td>Pacte de service inverse</td></tr>
+      <tr><td>5</td><td>Perte d'empathie</td><td>Confession temoin et dette reelle</td></tr>
+      <tr><td>6</td><td>Crises de drain involontaire</td><td>Confinement astrologique</td></tr>
+      <tr><td>7</td><td>Hallucinations de fils</td><td>Sevrage et surveillance de groupe</td></tr>
+      <tr><td>8</td><td>Signature du maitre</td><td>Exorcisme combine des six arts</td></tr>
+    </tbody>
+  </table>
+</section>
+<section>
+  <h2>Tables aleatoires</h2>
+  <table>
+    <thead><tr><th>d10</th><th>Rencontre de voyage</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Patrouille lumineuse a court de rations</td></tr>
+      <tr><td>2</td><td>Convoi runique endommage</td></tr>
+      <tr><td>3</td><td>Nomades du Sang en pourparlers</td></tr>
+      <tr><td>4</td><td>Sorcier mercenaire sans employeur</td></tr>
+      <tr><td>5</td><td>Temoin de corruption en fuite</td></tr>
+      <tr><td>6</td><td>Condor blessé et chevaucheur disparu</td></tr>
+      <tr><td>7</td><td>Escorte astrologue perdue</td></tr>
+      <tr><td>8</td><td>Village sous panique diffuse</td></tr>
+      <tr><td>9</td><td>Foyer de zombies errants</td></tr>
+      <tr><td>10</td><td>Lieutenant tisserrand sous couverture</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>d10</th><th>Tresor utile</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Cache de provisions stables</td></tr>
+      <tr><td>2</td><td>Rune de protection incomplete</td></tr>
+      <tr><td>3</td><td>Cristal de charge mineure</td></tr>
+      <tr><td>4</td><td>Lettre de dette signee</td></tr>
+      <tr><td>5</td><td>Carte de relais oublie</td></tr>
+      <tr><td>6</td><td>Armure de campagne reparable</td></tr>
+      <tr><td>7</td><td>Objet de preuve politique</td></tr>
+      <tr><td>8</td><td>Outil rituel polyvalent</td></tr>
+      <tr><td>9</td><td>Passage diplomatique temporaire</td></tr>
+      <tr><td>10</td><td>Fragment du remede anti-lien</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>d8</th><th>Effet de corruption environnementale</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>La foule murmure la meme phrase</td></tr>
+      <tr><td>2</td><td>Les animaux fuient une place precise</td></tr>
+      <tr><td>3</td><td>Un sanctuaire ne produit plus de soin</td></tr>
+      <tr><td>4</td><td>Un golem ignore les ordres allies</td></tr>
+      <tr><td>5</td><td>Des ombres suivent la parole d'un PNJ</td></tr>
+      <tr><td>6</td><td>L'eau prend un gout metallique noir</td></tr>
+      <tr><td>7</td><td>Les reves des habitants convergent</td></tr>
+      <tr><td>8</td><td>Le silence tombe avant chaque attaque</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Bestiaire complet</h2>
+  <table><thead><tr><th>Creature</th><th>Categorie</th><th>Dangerosite</th><th>Rarete</th></tr></thead><tbody><tr><td>Dragon</td><td>créature primordiale</td><td>5</td><td>légendaire</td></tr><tr><td>Wyverne</td><td>bête de guerre aérienne</td><td>4</td><td>peu commun</td></tr><tr><td>Griffon</td><td>prédateur des cimes</td><td>4</td><td>rare</td></tr><tr><td>Hippogriffe</td><td>esprit des forêts anciennes</td><td>3</td><td>rare</td></tr><tr><td>Géant cristallin</td><td>colosse énergétique</td><td>5</td><td>peu commun</td></tr><tr><td>Homme-bête nomade</td><td>hybride de l'Art du Sang</td><td>3</td><td>peu commun</td></tr><tr><td>Chèvre de guerre</td><td>bélier vivant</td><td>3</td><td>peu commun</td></tr><tr><td>Lézard de traîneau</td><td>bête de trait désertique</td><td>1</td><td>commun</td></tr><tr><td>Raie des dunes</td><td>prédateur colossal du désert</td><td>4</td><td>rare</td></tr><tr><td>Poisson volant sableux</td><td>nuée prédatrice</td><td>3</td><td>peu commun</td></tr><tr><td>Condor géant migrateur</td><td>oiseau migrateur colossal</td><td>2</td><td>rare</td></tr><tr><td>Triton de port</td><td>monture maritime de choc</td><td>4</td><td>rare</td></tr><tr><td>Ratopied (taupe géante)</td><td>bête des mines</td><td>2</td><td>peu commun</td></tr><tr><td>Golem runique</td><td>construct runique</td><td>4</td><td>peu commun</td></tr><tr><td>Zombie Tisserrand</td><td>marionnette énergétique</td><td>3</td><td>peu commun</td></tr><tr><td>Chien de guerre sanguin</td><td>bête de guerre altérée</td><td>2</td><td>commun</td></tr></tbody></table>
+  <h2>Carnet des rencontres</h2>
+<p>Chaque ligne donne PV, Défense, bonus au d20, dégâts au contact et déplacement en mètres. Utilisez le bonus pour tout attribut non précisé, 8 RE pour un vivant ordinaire. À mi-PV, un animal cherche une issue. Laissez le groupe découvrir son comportement avant le premier jet.</p>
+<h3>Pistes, cols et ports</h3>
+<ul>
+<li><strong>Condor géant</strong> · 24 / 17 / +6 / 1d6 / 40 en vol. Refuse de survoler un géant mourant.</li>
+<li><strong>Triton</strong> · 30 / 15 / +7 / 2d6 / 30 à la nage. Ramène spontanément les naufragés qui flottent.</li>
+<li><strong>Lézard de traîneau</strong> · 16 / 15 / +4 / 1d6 / 25. Immobile sur sable brûlant, perd 2 PV par tour.</li>
+<li><strong>Banc de poissons sableux</strong> · 14 / 14 / +4 / 1d6 / 20. Un jet contre tous dans un rayon de 3 m ; fuit la roche nue.</li>
+<li><strong>Raie des dunes</strong> · 48 / 13 / +7 / 3d6 / 15. Le sable bombe un tour avant le bond ; attaque tout ce qui reste dans les 5 m puis s’enfouit un tour.</li>
+<li><strong>Géant cristallin</strong> · 75 / 16 / +9 / 4d6 / 15. À l’alignement, marche droit vers le cimetière, même à travers les murs.</li>
+<li><strong>Ratopied</strong> · 19 / 12 / +5 / 1d6 / 10. Creuse 3 m par tour ; s’arrête avant une poche d’eau.</li>
+<li><strong>Hippogriffe</strong> · 28 / 16 / +6 / 2d6 / 25. Guide les voyageurs qui rendent un objet aux ancêtres.</li>
+<li><strong>Griffon</strong> · 32 / 16 / +7 / 2d6 / 30. Garde son pic ; poursuit rarement en vallée.</li>
+<li><strong>Wyverne</strong> · 38 / 15 / +7 / 2d6 / 30. Un cri de son éleveur la rappelle.</li>
+<li><strong>Dragon</strong> · 140 / 20 / +10 / 5d6 / 50. Comprend les gestes, ne parle pas. Une dette honorée l’intéresse plus qu’un trésor.</li>
+</ul>
+<h3>Créatures liées</h3>
+<ul>
+<li><strong>Chèvre de guerre</strong> · 25 / 13 / +6 / 2d6 / 15. Après 10 m en ligne droite, une touche renverse.</li>
+<li><strong>Centaure</strong> · 22 / 14 / +5 / 1d6+2 / 20. Répète le dernier ordre entendu jusqu’au rappel du shaman.</li>
+<li><strong>Golem</strong> · 31 / 13 / +8 / 2d6 / 5. Sans RE ; suit son dernier ordre à la lettre.</li>
+<li><strong>Zombie</strong> · 27 / 12 / +6 / 1d6+2 / 10. Ne récupère pas de RE sous emprise ; incapable de résister au maître.</li>
+<li><strong>Empoisonneur</strong> · 26 / 15 / +7 / 1d6 / 10. 12 RE ; alterne Empoisonnement mental et Drain vital. Fuit dès que deux témoins identifient son fil.</li>
+</ul>
+  <section class="creature" data-creature="dragon">
+<h3>Dragon</h3>
+<p>Les dragons sont parmi les plus anciennes vies du monde, rares comme des astres tombés sur terre. Leur intelligence dépasse celle des bêtes sans atteindre la parole humaine. Ils lisent les intentions, jugent les serments et ne se donnent qu'aux causes qu'ils estiment justes. Quand ils volent en guerre, le ciel change de maître, mais leur petit nombre empêche toute victoire à lui seul.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>10</td></tr>
+<tr><td>Agilite</td><td>6</td></tr>
+<tr><td>Endurance</td><td>10</td></tr>
+<tr><td>Intellect</td><td>9</td></tr>
+<tr><td>Volonte</td><td>10</td></tr>
+<tr><td>Charisme</td><td>8</td></tr>
+<tr><td>Reserve energetique</td><td>18</td></tr>
+<tr><td>Affinite telurique</td><td>9</td></tr>
+<tr><td>Dangerosite</td><td>5</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Morsure primordiale</td><td>physique</td><td>3d10</td><td>contact</td></tr>
+<tr><td>Souffle draconique</td><td>énergétique</td><td>3d8</td><td>zone</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>intelligent sans parole</li>
+<li>communion possible avec les Naturels</li>
+<li>très ancien et territorial</li>
+<li>mobilisation exceptionnelle en temps de guerre</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> peur</li>
+<li><strong>Resiste :</strong> feu</li>
+<li><strong>Resiste :</strong> contrôle mental mineur</li>
+<li><strong>Faible :</strong> armes de siège lourdes</li>
+<li><strong>Faible :</strong> surcharge de liens Tisserrands</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Force d'équilibre que le MJ peut présenter comme arbitre vivant d'un conflit majeur, allié conditionnel ou catastrophe si provoqué.</p>
+</section>
+<section class="creature" data-creature="wyverne">
+<h3>Wyverne</h3>
+<p>La wyverne est une arme vivante de l'Empire, née de l'élevage et de la discipline militaire. Moins sage que le dragon, elle obéit mieux et frappe plus vite sur ordre. Ses escadrons dominent les routes du ciel quand les commandements restent unis. Dans une guerre longue, elle devient le symbole du pouvoir impérial qui tombe d'en haut.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>8</td></tr>
+<tr><td>Agilite</td><td>8</td></tr>
+<tr><td>Endurance</td><td>7</td></tr>
+<tr><td>Intellect</td><td>4</td></tr>
+<tr><td>Volonte</td><td>6</td></tr>
+<tr><td>Charisme</td><td>4</td></tr>
+<tr><td>Reserve energetique</td><td>10</td></tr>
+<tr><td>Affinite telurique</td><td>3</td></tr>
+<tr><td>Dangerosite</td><td>4</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Piqué lacérant</td><td>physique</td><td>2d10</td><td>contact</td></tr>
+<tr><td>Queue en faux</td><td>physique</td><td>2d8</td><td>courte</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>issue d'élevages impériaux</li>
+<li>adaptée à la cavalerie aérienne</li>
+<li>réactive au dressage militaire</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> froid</li>
+<li><strong>Resiste :</strong> intimidation non magique</li>
+<li><strong>Faible :</strong> panique si cavalier tué</li>
+<li><strong>Faible :</strong> pièges aériens runiques</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Excellente menace mobile pour des scènes de siège, de poursuite ou de domination impériale.</p>
+</section>
+<section class="creature" data-creature="griffon">
+<h3>Griffon</h3>
+<p>Le griffon règne sur les pics où l'air coupe comme l'acier. Domptable, mais jamais soumis longtemps, il respecte la maîtrise plus que l'autorité. Les troupes d'élite le montent pour frapper là où aucune armée ne passe. Un griffon mal traité redevient aussitôt tempête de serres et de plumes.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>7</td></tr>
+<tr><td>Agilite</td><td>9</td></tr>
+<tr><td>Endurance</td><td>7</td></tr>
+<tr><td>Intellect</td><td>5</td></tr>
+<tr><td>Volonte</td><td>7</td></tr>
+<tr><td>Charisme</td><td>6</td></tr>
+<tr><td>Reserve energetique</td><td>9</td></tr>
+<tr><td>Affinite telurique</td><td>5</td></tr>
+<tr><td>Dangerosite</td><td>4</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Serres en rafale</td><td>physique</td><td>2d8</td><td>contact</td></tr>
+<tr><td>Percussion plongeante</td><td>physique</td><td>2d10</td><td>courte</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>monture d'altitude</li>
+<li>dressage difficile</li>
+<li>instinct territorial puissant</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> vertige</li>
+<li><strong>Resiste :</strong> vents violents</li>
+<li><strong>Faible :</strong> espaces clos</li>
+<li><strong>Faible :</strong> bruit alchimique strident</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Permet au MJ de proposer une monture prestigieuse, un duel aérien, ou une mission d'apprivoisement risquée.</p>
+</section>
+<section class="creature" data-creature="hippogriffe">
+<h3>Hippogriffe</h3>
+<p>L'hippogriffe des forêts profondes est plus rare encore que le griffon des cimes. Il suit les pulsations des courants téluriques et disparaît dès que la forêt est blessée. Ceux qui l'approchent sans respect ne voient que son ombre fendre les branches. Chez les Naturels, son passage est un présage de mémoire et de dette.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>7</td></tr>
+<tr><td>Agilite</td><td>8</td></tr>
+<tr><td>Endurance</td><td>6</td></tr>
+<tr><td>Intellect</td><td>6</td></tr>
+<tr><td>Volonte</td><td>8</td></tr>
+<tr><td>Charisme</td><td>7</td></tr>
+<tr><td>Reserve energetique</td><td>11</td></tr>
+<tr><td>Affinite telurique</td><td>8</td></tr>
+<tr><td>Dangerosite</td><td>3</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Charge des sous-bois</td><td>physique</td><td>2d8</td><td>contact</td></tr>
+<tr><td>Rafale d'ailes</td><td>physique</td><td>1d10</td><td>zone</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>lié aux forêts anciennes</li>
+<li>sensibilité aux nœuds téluriques</li>
+<li>domptage exceptionnellement rare</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> désorientation</li>
+<li><strong>Resiste :</strong> sorts de pistage simple</li>
+<li><strong>Faible :</strong> zones urbaines</li>
+<li><strong>Faible :</strong> feu de déforestation</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Outil narratif pour tester le respect des PJ envers les territoires naturels et accorder une alliance spirituelle.</p>
+</section>
+<section class="creature" data-creature="geant_cristallin">
+<h3>Géant cristallin</h3>
+<p>Le géant marche comme une colline vivante, lent et inévitable. En vieillissant, son corps se charge de cristaux jusqu'à devenir une architecture minérale. Les astrologues le craignent, l'élèvent, l'exploitent et en vivent. Certains sauvages n'apparaissent qu'aux alignements, comme s'ils répondaient à un appel d'étoile.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>10</td></tr>
+<tr><td>Agilite</td><td>2</td></tr>
+<tr><td>Endurance</td><td>10</td></tr>
+<tr><td>Intellect</td><td>3</td></tr>
+<tr><td>Volonte</td><td>7</td></tr>
+<tr><td>Charisme</td><td>5</td></tr>
+<tr><td>Reserve energetique</td><td>16</td></tr>
+<tr><td>Affinite telurique</td><td>8</td></tr>
+<tr><td>Dangerosite</td><td>5</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Frappe tectonique</td><td>physique</td><td>3d10</td><td>zone</td></tr>
+<tr><td>Éclats de cristal</td><td>énergétique</td><td>2d10</td><td>moyenne</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>source principale de cristaux astrologiques</li>
+<li>cristallisation progressive du corps</li>
+<li>présence en élevage et à l'état sauvage</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> armes légères</li>
+<li><strong>Resiste :</strong> chaleur</li>
+<li><strong>Resiste :</strong> fatigue</li>
+<li><strong>Faible :</strong> artillerie lourde</li>
+<li><strong>Faible :</strong> fissuration runique ciblée</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Rencontre monumentale, escorte de convoi de cristaux, ou enjeu moral autour de l'élevage en captivité.</p>
+</section>
+<section class="creature" data-creature="homme_bete_nomade">
+<h3>Homme-bête nomade</h3>
+<p>Né de générations de métissages et de rituels sanguins, l'homme-bête vit entre tribu et meute. Sa parole reste courte, son instinct immense, sa loyauté féroce. Il ne pense pas en lois ni en empires, mais en odeurs, en douleur partagée et en clan. Là où il passe, la guerre sent la peau, le sang et la poussière.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>8</td></tr>
+<tr><td>Agilite</td><td>7</td></tr>
+<tr><td>Endurance</td><td>8</td></tr>
+<tr><td>Intellect</td><td>3</td></tr>
+<tr><td>Volonte</td><td>5</td></tr>
+<tr><td>Charisme</td><td>3</td></tr>
+<tr><td>Reserve energetique</td><td>12</td></tr>
+<tr><td>Affinite telurique</td><td>2</td></tr>
+<tr><td>Dangerosite</td><td>3</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Rage de meute</td><td>physique</td><td>2d8</td><td>contact</td></tr>
+<tr><td>Morsure d'arrachement</td><td>physique</td><td>2d6</td><td>contact</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>vocabulaire limité</li>
+<li>forte discipline de meute</li>
+<li>réagit aux peintures et potions de shaman</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> douleur</li>
+<li><strong>Resiste :</strong> peur ordinaire</li>
+<li><strong>Faible :</strong> stratégies complexes</li>
+<li><strong>Faible :</strong> terrain naval</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Adversaire de mêlée nerveux, éclaireur sauvage ou allié tribal difficile à négocier.</p>
+</section>
+<section class="creature" data-creature="chevre_de_guerre">
+<h3>Chèvre de guerre</h3>
+<p>Massive et hargneuse, la chèvre de guerre est une enclume lancée au galop. Les centaures la montent pour ouvrir les lignes comme on brise une porte. Elle n'a ni élégance ni peur, seulement l'obsession de la charge. Sur un front étroit, elle transforme une escarmouche en carnage.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>9</td></tr>
+<tr><td>Agilite</td><td>5</td></tr>
+<tr><td>Endurance</td><td>9</td></tr>
+<tr><td>Intellect</td><td>2</td></tr>
+<tr><td>Volonte</td><td>7</td></tr>
+<tr><td>Charisme</td><td>2</td></tr>
+<tr><td>Reserve energetique</td><td>9</td></tr>
+<tr><td>Affinite telurique</td><td>1</td></tr>
+<tr><td>Dangerosite</td><td>3</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Charge cornue</td><td>physique</td><td>2d10</td><td>courte</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>utilisée comme monture d'assaut</li>
+<li>charge destructrice</li>
+<li>tolère les peintures de guerre</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> choc frontal</li>
+<li><strong>Resiste :</strong> froid sec</li>
+<li><strong>Faible :</strong> terrains marécageux</li>
+<li><strong>Faible :</strong> attaques de flanc</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Parfaite pour casser une formation défensive ou imposer une pression immédiate sur les PJ.</p>
+</section>
+<section class="creature" data-creature="lezard_de_traineau">
+<h3>Lézard de traîneau</h3>
+<p>Le lézard de traîneau est le moteur vivant des caravanes astrologues. Sa foulée alterne pour survivre au sable brûlant, et sa vitesse sauve autant qu'elle transporte. Une canne, un appât, un geste du poignet, et la route s'arrache d'un coup. Rustique, efficace, vital dans un désert qui veut avaler les imprudents.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>6</td></tr>
+<tr><td>Agilite</td><td>8</td></tr>
+<tr><td>Endurance</td><td>8</td></tr>
+<tr><td>Intellect</td><td>2</td></tr>
+<tr><td>Volonte</td><td>5</td></tr>
+<tr><td>Charisme</td><td>1</td></tr>
+<tr><td>Reserve energetique</td><td>6</td></tr>
+<tr><td>Affinite telurique</td><td>2</td></tr>
+<tr><td>Dangerosite</td><td>1</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Morsure de panique</td><td>physique</td><td>1d8</td><td>contact</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>traction rapide des caravanes</li>
+<li>pilotage manuel sans magie</li>
+<li>résistance thermique élevée</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> chaleur désertique</li>
+<li><strong>Resiste :</strong> déshydratation courte</li>
+<li><strong>Faible :</strong> froid humide</li>
+<li><strong>Faible :</strong> prédateurs des dunes</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Monture utilitaire, course-poursuite dans les dunes, ou enjeu logistique d'expédition.</p>
+</section>
+<section class="creature" data-creature="raie_des_dunes">
+<h3>Raie des dunes</h3>
+<p>La raie des dunes nage sous le sable comme en haute mer. Elle surgit d'un bloc, verticale, pour engloutir traîneau, bêtes et passagers dans un même cri. Rare, mais assez pour hanter toutes les routes. Son ombre sur la dune suffit à vider une caravane de son courage.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>9</td></tr>
+<tr><td>Agilite</td><td>7</td></tr>
+<tr><td>Endurance</td><td>8</td></tr>
+<tr><td>Intellect</td><td>3</td></tr>
+<tr><td>Volonte</td><td>6</td></tr>
+<tr><td>Charisme</td><td>2</td></tr>
+<tr><td>Reserve energetique</td><td>11</td></tr>
+<tr><td>Affinite telurique</td><td>4</td></tr>
+<tr><td>Dangerosite</td><td>4</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Jaillissement des dunes</td><td>physique</td><td>3d8</td><td>zone</td></tr>
+<tr><td>Gueule d'engloutissement</td><td>physique</td><td>2d10</td><td>contact</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>attaque par projection verticale</li>
+<li>cible les convois en mouvement</li>
+<li>viande de grande valeur marchande</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> camouflage sableux</li>
+<li><strong>Resiste :</strong> projectiles légers</li>
+<li><strong>Faible :</strong> terrain rocheux</li>
+<li><strong>Faible :</strong> harpons lourds</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Excellent pivot de scène de survie ou de chasse prestigieuse dans le désert.</p>
+</section>
+<section class="creature" data-creature="poisson_volant_sableux">
+<h3>Poisson volant sableux</h3>
+<p>Les poissons volants sableux jaillissent en banc comme un orage de lames. Ils frappent ensemble, vite, et repartent avant qu'on comprenne la direction de l'attaque. Leur férocité est disproportionnée à leur taille individuelle. Dans le désert, une nuée affamée vaut une sentence.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>3</td></tr>
+<tr><td>Agilite</td><td>9</td></tr>
+<tr><td>Endurance</td><td>4</td></tr>
+<tr><td>Intellect</td><td>2</td></tr>
+<tr><td>Volonte</td><td>4</td></tr>
+<tr><td>Charisme</td><td>1</td></tr>
+<tr><td>Reserve energetique</td><td>4</td></tr>
+<tr><td>Affinite telurique</td><td>2</td></tr>
+<tr><td>Dangerosite</td><td>3</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Rafale de banc</td><td>physique</td><td>2d6</td><td>zone</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>attaque en nuée</li>
+<li>sortie fulgurante du sable</li>
+<li>agressivité extrême</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> dissémination rapide</li>
+<li><strong>Resiste :</strong> faible signature thermique</li>
+<li><strong>Faible :</strong> fumées épaisses</li>
+<li><strong>Faible :</strong> barrières de toile renforcée</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Idéal pour user des ressources, imposer des choix tactiques rapides et briser une traversée trop simple.</p>
+</section>
+<section class="creature" data-creature="condor_geant_migrateur">
+<h3>Condor géant migrateur</h3>
+<p>Le condor géant traverse les déserts en routes aériennes millénaires que peu d'humains comprennent. Il est immense, rare, et lié à une culture cachée qui le monte sans magie. Les astrologues y voient un allié utile, les chevaucheurs un parent sacré. Quand il apparaît, le ciel désertique devient territoire vivant.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>7</td></tr>
+<tr><td>Agilite</td><td>8</td></tr>
+<tr><td>Endurance</td><td>8</td></tr>
+<tr><td>Intellect</td><td>5</td></tr>
+<tr><td>Volonte</td><td>7</td></tr>
+<tr><td>Charisme</td><td>6</td></tr>
+<tr><td>Reserve energetique</td><td>8</td></tr>
+<tr><td>Affinite telurique</td><td>4</td></tr>
+<tr><td>Dangerosite</td><td>2</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Piqué brise-os</td><td>physique</td><td>2d8</td><td>courte</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>domptage réservé à une culture secrète</li>
+<li>repérage aérien des filons cristallins</li>
+<li>migration cyclique</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> haute altitude</li>
+<li><strong>Resiste :</strong> fatigue de longue distance</li>
+<li><strong>Faible :</strong> captivité prolongée</li>
+<li><strong>Faible :</strong> orages de sable denses</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Vecteur d'exploration, de diplomatie avec la culture cachée, ou d'observation stratégique à grande échelle.</p>
+</section>
+<section class="creature" data-creature="triton_de_port">
+<h3>Triton de port</h3>
+<p>Le triton de port est une puissance aquatique élevée pour les missions impossibles. Près des quais, il sert autant de prestige que de force militaire. En opération, il devient un bélier amphibie pour commandos et mercenaires. Peu de bêtes incarnent aussi bien la frontière entre commerce civil et violence contractuelle.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>9</td></tr>
+<tr><td>Agilite</td><td>6</td></tr>
+<tr><td>Endurance</td><td>9</td></tr>
+<tr><td>Intellect</td><td>4</td></tr>
+<tr><td>Volonte</td><td>7</td></tr>
+<tr><td>Charisme</td><td>5</td></tr>
+<tr><td>Reserve energetique</td><td>10</td></tr>
+<tr><td>Affinite telurique</td><td>3</td></tr>
+<tr><td>Dangerosite</td><td>4</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Charge de marée</td><td>physique</td><td>2d10</td><td>courte</td></tr>
+<tr><td>Morsure de ressac</td><td>physique</td><td>2d8</td><td>contact</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>monture de chevaucheurs maritimes</li>
+<li>capable d'assauts amphibies</li>
+<li>très adapté aux eaux côtières</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> pression marine</li>
+<li><strong>Resiste :</strong> fatigue en eau salée</li>
+<li><strong>Faible :</strong> terrain sec prolongé</li>
+<li><strong>Faible :</strong> toxines de port</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Parfait pour infiltration littorale, bataille de quai, extraction sous-marine ou menace mercenaire.</p>
+</section>
+<section class="creature" data-creature="ratopied_taupe_geante">
+<h3>Ratopied (taupe géante)</h3>
+<p>Le ratopied est un géant souterrain, taillé pour la pierre et l'obscurité. Les clans runiques l'emploient en bête de somme ou en monture de galerie. Sa force tranquille tient les mines debout autant que les poutres. Quand il s'affole, les tunnels deviennent pièges mortels.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>8</td></tr>
+<tr><td>Agilite</td><td>4</td></tr>
+<tr><td>Endurance</td><td>9</td></tr>
+<tr><td>Intellect</td><td>2</td></tr>
+<tr><td>Volonte</td><td>6</td></tr>
+<tr><td>Charisme</td><td>1</td></tr>
+<tr><td>Reserve energetique</td><td>7</td></tr>
+<tr><td>Affinite telurique</td><td>5</td></tr>
+<tr><td>Dangerosite</td><td>2</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Éperon fouisseur</td><td>physique</td><td>2d8</td><td>contact</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>locomotion souterraine</li>
+<li>transport minier lourd</li>
+<li>plusieurs lignées d'élevage</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> obscurité totale</li>
+<li><strong>Resiste :</strong> éboulements mineurs</li>
+<li><strong>Faible :</strong> lumière brutale</li>
+<li><strong>Faible :</strong> surface ouverte</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Pivot logistique souterrain, accident de mine, ou rencontre utilitaire avec les clans runiques.</p>
+</section>
+<section class="creature" data-creature="golem_runique">
+<h3>Golem runique</h3>
+<p>Le golem runique n'est pas né, il est forgé et gravé mot après mot. Il porte la mémoire d'un clan sous forme de lignes de pouvoir dans le métal, la pierre ou le bois. Outil le jour, garde la nuit, soldat si la guerre l'exige. Quand les runes sont corrompues, l'ouvrier devient monstre.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>8</td></tr>
+<tr><td>Agilite</td><td>3</td></tr>
+<tr><td>Endurance</td><td>10</td></tr>
+<tr><td>Intellect</td><td>2</td></tr>
+<tr><td>Volonte</td><td>8</td></tr>
+<tr><td>Charisme</td><td>1</td></tr>
+<tr><td>Reserve energetique</td><td>12</td></tr>
+<tr><td>Affinite telurique</td><td>6</td></tr>
+<tr><td>Dangerosite</td><td>4</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Marteau d'atelier</td><td>physique</td><td>2d10</td><td>contact</td></tr>
+<tr><td>Décharge runique</td><td>énergétique</td><td>2d6</td><td>courte</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>animé par gravures runiques</li>
+<li>main-d'œuvre et défense des clans</li>
+<li>modulable selon les mots gravés</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> poison</li>
+<li><strong>Resiste :</strong> saignement</li>
+<li><strong>Resiste :</strong> peur</li>
+<li><strong>Faible :</strong> dissipation des runes</li>
+<li><strong>Faible :</strong> rupture du noyau gravé</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Garde d'élite, obstacle technique, ou conséquence directe d'un sabotage runique.</p>
+</section>
+<section class="creature" data-creature="zombie_tisserrand">
+<h3>Zombie Tisserrand</h3>
+<p>Le zombie Tisserrand est un corps vidé puis rallumé par la volonté d'un maître. Il n'est ni mort ni libre, seulement habité par un ordre étranger. Sans douleur ni hésitation, il avance jusqu'à rupture. Chaque zombie rappelle que la victoire tisserrande commence par le vol d'une âme.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>6</td></tr>
+<tr><td>Agilite</td><td>3</td></tr>
+<tr><td>Endurance</td><td>8</td></tr>
+<tr><td>Intellect</td><td>1</td></tr>
+<tr><td>Volonte</td><td>1</td></tr>
+<tr><td>Charisme</td><td>1</td></tr>
+<tr><td>Reserve energetique</td><td>5</td></tr>
+<tr><td>Affinite telurique</td><td>0</td></tr>
+<tr><td>Dangerosite</td><td>3</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Saisie d'épuisement</td><td>physique</td><td>1d10</td><td>contact</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>corps vidé et contrôlé</li>
+<li>obéissance absolue</li>
+<li>insensible à la douleur</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> peur</li>
+<li><strong>Resiste :</strong> fatigue</li>
+<li><strong>Resiste :</strong> intimidation</li>
+<li><strong>Faible :</strong> rupture du lien au maître</li>
+<li><strong>Faible :</strong> ciseau anti-lien (cœur, bouche, sexe)</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Horreur de masse, indice d'infiltration tisserrande, pression morale sur des PJ qui reconnaissent des victimes.</p>
+</section>
+<section class="creature" data-creature="chien_de_guerre_sanguin">
+<h3>Chien de guerre sanguin</h3>
+<p>Ce chien fut un animal de chasse avant les potions et les mélanges rituels. L'Art du Sang en a fait un prédateur nerveux, rapide, presque impossible à distraire. Il piste à l'odeur de la peur et se jette en silence avant le cri. En meute, il transforme la fuite en exécution.</p>
+<table><thead><tr><th>Stat</th><th>Valeur</th></tr></thead><tbody>
+<tr><td>Force</td><td>5</td></tr>
+<tr><td>Agilite</td><td>9</td></tr>
+<tr><td>Endurance</td><td>7</td></tr>
+<tr><td>Intellect</td><td>2</td></tr>
+<tr><td>Volonte</td><td>6</td></tr>
+<tr><td>Charisme</td><td>1</td></tr>
+<tr><td>Reserve energetique</td><td>7</td></tr>
+<tr><td>Affinite telurique</td><td>1</td></tr>
+<tr><td>Dangerosite</td><td>2</td></tr>
+</tbody></table>
+<table><thead><tr><th>Attaque</th><th>Type</th><th>Degats</th><th>Portee</th></tr></thead><tbody>
+<tr><td>Morsure hamstring</td><td>physique</td><td>2d6</td><td>contact</td></tr>
+</tbody></table>
+<div class="grid-two">
+<div><h4>Traits</h4><ul>
+<li>modifié par potions sanguines</li>
+<li>vitesse de chasse élevée</li>
+<li>coordination en meute</li>
+</ul></div>
+<div><h4>Resistances / faiblesses</h4><ul>
+<li><strong>Resiste :</strong> douleur</li>
+<li><strong>Resiste :</strong> fatigue courte</li>
+<li><strong>Faible :</strong> sons ultrasoniques</li>
+<li><strong>Faible :</strong> barrières en hauteur</li>
+</ul></div>
+</div>
+<p><strong>Usage en scene :</strong> Escarmouches rapides, poursuites nocturnes, ou signal avant l'arrivée d'une tribu du Sang.</p>
+</section>
+</section>
+<section>
+  <h2>Adversaires humains et PNJ</h2>
+  
+<table>
+  <thead><tr><th>Adversaire humain</th><th>Profil</th><th>Usage en scene</th></tr></thead>
+  <tbody>
+    <tr><td>Chevalier lumineux</td><td>Discipline, serment, commandement</td><td>Conflit d'ordres entre foi et pouvoir temporel</td></tr>
+    <tr><td>Sorcier de front</td><td>Projection, risque de surcharge</td><td>Duel, siege, contrat ambigu</td></tr>
+    <tr><td>Shaman nomade</td><td>Modulation des sensations</td><td>Raid, intimidation, soutien tribal</td></tr>
+    <tr><td>Lieutenant Tisserrand</td><td>Infiltration et drain</td><td>Boss social puis combat asymetrique</td></tr>
+    <tr><td>Operateur astrologue</td><td>Technique et logistique</td><td>Gestion de centrale, crise de ressources</td></tr>
+  </tbody>
+</table>
+
+  
+<table>
+  <thead><tr><th>d10</th><th>PNJ secondaire</th><th>Besoin</th><th>Peur</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Archiviste runique</td><td>Sauver les annales</td><td>Emeute anti-clan</td></tr>
+    <tr><td>2</td><td>Porteuse de reliques</td><td>Passage securise</td><td>Controle tisserrand</td></tr>
+    <tr><td>3</td><td>Eclaireur condor</td><td>Eau et soins</td><td>Perdre sa monture</td></tr>
+    <tr><td>4</td><td>Marchand maritime</td><td>Garantir sa cargaison</td><td>Blocus politique</td></tr>
+    <tr><td>5</td><td>Novice lumineux</td><td>Prouver sa bonne foi</td><td>Scandale doctrinal</td></tr>
+    <tr><td>6</td><td>Forgeronne de phrase</td><td>Verifier un faux rune</td><td>Guerre entre clans</td></tr>
+    <tr><td>7</td><td>Messager sorcier</td><td>Retrouver un artefact</td><td>Dettes de duel</td></tr>
+    <tr><td>8</td><td>Herboriste du Sang</td><td>Un ingredient rare</td><td>Chasse aux shamans</td></tr>
+    <tr><td>9</td><td>Operatrice de centrale</td><td>Maintenir la vapeur</td><td>Panne totale</td></tr>
+    <tr><td>10</td><td>Temoin des Guerres</td><td>Etre cru</td><td>Retorsion tisserrande</td></tr>
+  </tbody>
+</table>
+
+  
+<table>
+  <thead><tr><th>Classe</th><th>Combat</th><th>Social</th><th>Exploration</th><th>Soutien</th><th>Niche</th></tr></thead>
+  <tbody>
+    <tr><td>Pretre lumineux</td><td>Moyen</td><td>Fort</td><td>Moyen</td><td>Fort</td><td>Soin et legitimite</td></tr>
+    <tr><td>Sorcier</td><td>Fort</td><td>Moyen</td><td>Fort</td><td>Moyen</td><td>Projection a cout vital</td></tr>
+    <tr><td>Druidon / Naturel</td><td>Moyen</td><td>Moyen</td><td>Fort</td><td>Fort</td><td>Terrain vivant</td></tr>
+    <tr><td>Maitre runique</td><td>Moyen</td><td>Moyen</td><td>Moyen</td><td>Fort</td><td>Stabilisation et outils</td></tr>
+    <tr><td>Shaman</td><td>Fort</td><td>Moyen</td><td>Moyen</td><td>Fort</td><td>Amplification sensorielle</td></tr>
+    <tr><td>Astrologue</td><td>Moyen</td><td>Moyen</td><td>Fort</td><td>Moyen</td><td>Fenetre et stockage</td></tr>
+    <tr><td>Tisserrand</td><td>Fort</td><td>Fort</td><td>Moyen</td><td>Faible</td><td>Drain et infiltration</td></tr>
+    <tr><td>Praticien de l'Eloquence</td><td>Variable</td><td>Fort</td><td>Fort</td><td>Fort</td><td>Resonance narrative</td></tr>
+    <tr><td>Chevaucheur de Condors</td><td>Moyen</td><td>Faible</td><td>Fort</td><td>Moyen</td><td>Mobilite aerienne</td></tr>
+    <tr><td>Commercant / Triton</td><td>Moyen</td><td>Fort</td><td>Fort</td><td>Moyen</td><td>Acces et logistique</td></tr>
+  </tbody>
+</table>
+
+</section>
+<section>
+  <h2>Scenarios courts prets a jouer</h2>
+  <h1>Scénarios courts — Première édition</h1>
+<p>Ces scénarios sont prêts à jouer en 2 à 4 heures chacun. Ils sont écrits pour être insérés dans une campagne plus large ou joués en one-shot.</p>
+<h2>Scénario I — Le Fil dans la Cathédrale</h2>
+<h3>Accroche</h3>
+<p>Dans un quartier d'Aethelar, des guérisons lumineuses tournent mal : les malades se relèvent dociles, soulagés, mais vides. Un chanoine discret appelle les PJ avant que le conclave n'étouffe l'affaire.</p>
+<h3>Scène 1 — Le dispensaire des miraculés</h3>
+<p>Objectif : identifier si la source est doctrinale, rituelle, ou tisserrande.</p>
+<p>Indices :</p>
+<ul>
+<li>prières parfaitement récitées mais sans émotion ;</li>
+<li>traces de saignement nasal après liturgie ;</li>
+<li>un enfant reconnaît une « voix dans la bouche du prêtre ».</li>
+</ul>
+<p>Complications :</p>
+<ul>
+<li>la garde du quartier protège l'institution ;</li>
+<li>un prêtre sincère exige une preuve avant d'ouvrir les archives.</li>
+</ul>
+<h3>Scène 2 — Les archives basses</h3>
+<p>Objectif : trouver la permutation liturgique.</p>
+<p>Découverte centrale :</p>
+<p>une variation d'une phrase de consécration ouvre un fil de servitude plutôt qu'un canal de soin.</p>
+<p>Obstacle :</p>
+<p>un gardien runique (golem d'archive) attaque quiconque arrache un registre sans mandat.</p>
+<h3>Scène 3 — Messe d'orage</h3>
+<p>Objectif : arrêter la messe sans déclencher émeute.</p>
+<p>Issues possibles :</p>
+<ul>
+<li>interruption publique et crise politique ;</li>
+<li>neutralisation discrète du célébrant ;</li>
+<li>conversion du rite en purification (risqué, mais noble).</li>
+</ul>
+<h3>PNJ clés</h3>
+<ul>
+<li><strong>Sœur Albine</strong> (prêtre lumineux) : veut sauver l'Église de l'intérieur.</li>
+<li><strong>Doyen Mereth</strong> (administrateur) : craint surtout le scandale.</li>
+<li><strong>Maître Sile</strong> (empoisonneur tisserrand) : calme, patient, convaincu que la servitude évite la guerre civile.</li>
+</ul>
+<h3>Twist</h3>
+<p>Le célébrant principal n'est pas le tisserrand : c'est son acolyte, un chantre estimé.</p>
+<h3>Récompenses</h3>
+<ul>
+<li>accès à un réseau de soins clandestin loyal aux PJ ;</li>
+<li>preuve officielle de corruption ;</li>
+<li>dette de la cathédrale secondaire.</li>
+</ul>
+<h2>Scénario II — Le Cimetière de Géants</h2>
+<h3>Accroche</h3>
+<p>Une cité-État astrologue propose un contrat : sécuriser une extraction de cristal rare lors d'un alignement. Les PJ apprennent qu'un clan de chevaucheurs de condors considère le site comme sacré.</p>
+<h3>Scène 1 — Négociation sous vent de sable</h3>
+<p>Objectif : obtenir un passage sûr dans le désert.</p>
+<p>Choix :</p>
+<ul>
+<li>pacte strict avec les astrologues (efficace, brutal) ;</li>
+<li>trêve avec les chevaucheurs (lente, stable) ;</li>
+<li>double jeu (dangereux).</li>
+</ul>
+<h3>Scène 2 — La marche de cristal</h3>
+<p>Objectif : survivre à la traversée.</p>
+<p>Menaces :</p>
+<ul>
+<li>raie des dunes ;</li>
+<li>banc de poissons sableux ;</li>
+<li>sabotage d'un compétiteur sorcier.</li>
+</ul>
+<h3>Scène 3 — Le géant qui refuse de mourir</h3>
+<p>Objectif : décider du sort d'un géant en cristallisation consciente.</p>
+<p>Il « répond » à certaines présences : la table comprend que l'extraction peut être un meurtre rituel.</p>
+<p>Issues :</p>
+<ul>
+<li>extraction complète (gain matériel, coût moral) ;</li>
+<li>extraction partielle (compromis) ;</li>
+<li>renoncement (perte du contrat, gain d'alliance condor).</li>
+</ul>
+<h3>PNJ clés</h3>
+<ul>
+<li><strong>Architecte Zahir-Tem</strong> : pragmatique, loyal à sa cité.</li>
+<li><strong>Ari des Cimes</strong> : chevaucheuse condor, gardienne des tombes.</li>
+<li><strong>Corven l'acheteur</strong> : sorcier marchand, veut le cristal à tout prix.</li>
+</ul>
+<h3>Twist</h3>
+<p>Le « cristal parfait » visé porte un motif runique naturel : il pourrait stabiliser un remède anti-corruption.</p>
+<h3>Récompenses</h3>
+<ul>
+<li>cristal unique (objet de campagne) ;</li>
+<li>alliance condor ou astrologue ;</li>
+<li>carte d'un ancien relais tisserrand.</li>
+</ul>
+<h2>Scénario III — Le Serment des Forges</h2>
+<h3>Accroche</h3>
+<p>Un forum runique accuse un clan rival d'avoir vendu des runes à des nomades du Sang pour des raids frontaliers. Les PJ sont mandatés comme arbitres extérieurs.</p>
+<h3>Scène 1 — Banquet d'accusation</h3>
+<p>Objectif : démêler honneur, mensonge et preuve.</p>
+<p>Tensions :</p>
+<ul>
+<li>anciens griefs inter-clans ;</li>
+<li>pression des jeunes forgerons prêts à la guerre ;</li>
+<li>présence d'émissaires lumineux et nomades.</li>
+</ul>
+<h3>Scène 2 — La mine fermée</h3>
+<p>Objectif : trouver l'origine réelle des runes volées.</p>
+<p>Découverte :</p>
+<p>les runes ont été copiées imparfaitement ; la source est un atelier clandestin lié à un lieutenant tisserrand.</p>
+<h3>Scène 3 — Duel ou coalition</h3>
+<p>Objectif : décider du mode de résolution final.</p>
+<p>Options :</p>
+<ul>
+<li>duel rituel entre maîtres (rapide, symbolique) ;</li>
+<li>opération conjointe contre l'atelier clandestin ;</li>
+<li>compromis politique avec partage de honte.</li>
+</ul>
+<h3>PNJ clés</h3>
+<ul>
+<li><strong>Thane Brumor</strong> : patriarche runique, inflexible mais juste.</li>
+<li><strong>Shaman Khera</strong> : envoyée nomade, veut éviter une guerre de représailles.</li>
+<li><strong>Lieur Vesk</strong> : tisserrand infiltré, alimente le conflit pour ouvrir un front.</li>
+</ul>
+<h3>Twist</h3>
+<p>Le clan accusé est innocent ; un troisième acteur a fabriqué des preuves avec des récits familiaux falsifiés.</p>
+<h3>Récompenses</h3>
+<ul>
+<li>serment de secours runique en cas de siège ;</li>
+<li>accès à une phrase runique défensive ;</li>
+<li>réputation d'arbitres inter-peuples.</li>
+</ul>
+<h2>Conseils d'intégration en campagne</h2>
+<ul>
+<li>utilisez un scénario comme entrée, deux comme montée, un comme conséquence ;</li>
+<li>conservez les PNJ survivants comme témoins du coût ;</li>
+<li>recyclez les dettes : une faveur d'aujourd'hui devient un piège demain.</li>
+</ul>
+  <h3>Scenarios additionnels (source game.json)</h3>
+  <h2>I. La cloche sous terre · niveau 1</h2>
+<h3>Le mandat</h3>
+<p>À Karak-Dûn, une cloche sonne sous la mine condamnée. Le forum vous accorde trois heures pour retrouver Ina, apprentie disparue, avant de noyer la galerie. Chaque lieu coûte une heure ; une halte aussi.</p>
+<h3>Deux voies vers le fond</h3>
+<ul>
+<li><strong>Étable.</strong> Un ratopied refuse le tunnel humide. Intellect 12 révèle son ancien passage sec ; échec : passage trouvé, mais chacun perd 1d6 PV dans la boue.</li>
+<li><strong>Hall des Pères.</strong> À la place, obtenez du père d’Ina le registre des consignes (Charisme 12 ou promettre de lire sa faute au forum). Un monte-charge rejoint le fond. Sur échec, il accompagne le groupe et exige le silence.</li>
+</ul>
+<h3>La chambre</h3>
+<p>Ina sonne depuis une niche. Un golem obéit à « garde le dernier mineur ici ». Il bloque le départ et ne frappe que si on force le passage. Le registre ou l’inscription sur son dos donne l’ordre exact. Donner au golem le titre de mineur suffit ; sinon extraire Ina par le plafond demande deux actions réussies de Force 14. À l’échéance, le ratopied sauve les retardataires mais les archives sont perdues. Ina offre un support de Fer utilisable une fois par quiconque ; témoigner rétablit son droit de vote contre celui du père.</p>
+<h2>II. Le sel des paupières · niveau 2</h2>
+<h3>Trois jours d’eau</h3>
+<p>À Port-Salé, la centrale s’arrête. L’architecte Zim promet un passage maritime contre le cristal indiqué sur sa carte. Sâ, chevaucheuse, réclame qu’on laisse le géant finir sa marche. Chaque détour coûte un jour ; au quatrième, le quartier pauvre est évacué.</p>
+<h3>La route</h3>
+<p>Premier jour : traversée à 12 en traîneau. Lire les rides du sable, ménager les lézards ou guider aux étoiles. Revers : détour ou rencontre avec un banc de poissons sableux. Deuxième jour : le sol bombe sous le chargement. Donnez un tour pour gagner la roche à 15 m avant le bond de la raie. Sauver aussi les caisses demande Force 16 ou une monture.</p>
+<h3>L’alignement</h3>
+<p>Le cristal pousse encore sur la paupière du géant. Sâ montre une écaille tombée, trop faible pour la centrale entière. Au troisième jour, Zim accepte de fermer les bains des riches sur Charisme 16, automatiquement si les caisses de pièces sont intactes. Sinon, abandonnez le quartier ou cédez à Zim la carte des tombes contre un cristal ancien. L’eau revenue vaut le passage ; préserver le secret vaut en plus l’aide de Sâ pour une traversée future.</p>
+<h2>III. Ceux qui disent oui · niveau 3</h2>
+<h3>Une audience à Aethelar</h3>
+<p>Chaque patient du dispensaire remercie le greffier Orel dans les mêmes termes. Sœur Vèle vous demande de démontrer la fraude avant la quatrième sonnerie. Une sonnerie par piste, plus une par échec. Orel, Empoisonneur, veut faire ratifier le transfert des malades.</p>
+<h3>Pistes libres</h3>
+<ul>
+<li><strong>Dortoir.</strong> Le premier malade parle en dormant avec la voix d’Orel. Sensibilité 14 : localisez le fil ; sinon perdez aussi 2 RE.</li>
+<li><strong>Tribune.</strong> Intellect 12 : les réponses sont imprimées avant les demandes. Même en cas d’échec, emportez le feuillet daté.</li>
+<li><strong>Parvis.</strong> Charisme 14 ou lecture du feuillet : deux porteurs acceptent de témoigner. Sinon seul le plus jeune vient.</li>
+</ul>
+<h3>Le vote</h3>
+<p>Ouvrez l’audience quand vous voulez. Deux preuves parmi fil, feuillet et témoignage suffisent à suspendre le transfert. Sinon jouez une audience à 16. Démasqué, Orel commande un Zombie pour couvrir sa fuite ; il doit choisir chaque tour entre le déplacer et agir lui-même. Offrez-lui l’exil contre la libération du patient ou obtenez sa reddition à mi-PV. Si la quatrième sonnerie précède le vote ou sur revers, le convoi part : Vèle procure des laissez-passer pour le suivre. Si le patient revient libre, il révèle le nom du prochain dispensaire et offre au groupe un refuge permanent.</p>
+</section>
+<section>
+  <h2>Chronologie et contexte de campagne</h2>
+  <h3>Chronologie</h3>
+<p class="quote">"Mon aïeul comptait les siècles en guerres. Il disait que la dernière n’avait jamais fini."</p>
+<h2>Des origines au Moyen Âge — spoilers</h2>
+<p>Les dates sont approximatives. L’an 0 situe les Secondes Guerres Tisserrandes.</p>
+<ol>
+<li><strong>Création</strong> — les dieux tuent l'un des leurs, forgent la planète, insufflent la vie</li>
+<li><strong>L'Instruction</strong> — 8 humains reçoivent la technique des dieux</li>
+<li><strong>La Divergence</strong> — les 8 prophètes retournent dans leurs tribus</li>
+<li><strong>Les Guerres de l'Éloquence</strong> (Âge Mythique) — les prophètes s'entretuent, l'Art de l'Éloquence disparaît, Tserand disparaît (censé mort)</li>
+<li><strong>Les Guerres Tisserrandes</strong> (Âge Antique) — Tserand active son réseau, tente la conquête ouverte, échoue</li>
+<li><strong>L'Intrigue Principale</strong> (Moyen Âge) — la trilogie</li>
+</ol>
+<h3>Vers −5000 · Âge mythique</h3>
+<p>Les Guerres de l’Éloquence mettent fin à la génération des prophètes. Tserand passe pour mort.</p>
+<h3>Vers −2000 · Âge antique</h3>
+<p>Une coalition détruit le royaume tisserrand. Les survivants se dispersent.</p>
+<h3>De −2000 à 0 · L’infiltration</h3>
+<p><strong>L'Entre-Deux-Guerres</strong> : Pendant les millénaires entre les deux guerres, Tserand <strong>complote et sème</strong> des agents Tisserrands parmi tous les peuples. L'infiltration de l'Empire Lumineux <strong>réussit</strong> — parce que l'Empire est hiérarchique et centralisé : corrompre le sommet suffit. Mais chez les autres peuples, les <strong>aventuriers</strong> (sorciers itinérants, mercenaires errants) <strong>déjouent</strong> souvent ses stratagèmes — ils ont vu trop de choses pour se laisser tromper, ils comparent entre les cultures.</p>
+<h3>Vers 0 · Secondes Guerres Tisserrandes</h3>
+<p>Tserand se révèle. L'Empire Lumineux est infiltré → <strong>Empire du Mal</strong>. Runiques attaqués (golems violents). Nomades déchaînés. Naturels balayés (forêt brûle). Sorciers sous pression. <strong>Astrologues = dernier royaume intact</strong> (cités-États).</p>
+<h3>Les Guerres de l’Éloquence</h3>
+<p class="quote">"Sur la huitième stèle, on aurait gratté jusqu’au nom des apprentis."</p>
+<h2>Vers −5000 — La guerre des fondateurs</h2>
+<h3>Le Contexte</h3>
+<p>Tserand a essayé de <strong>convaincre les autres prophètes</strong> de se joindre à son projet — drainer l'humanité, défier les dieux. Il a échoué. Les autres prophètes ont refusé. Et ça a déclenché la <strong>première guerre</strong>.</p>
+<h3>L'Extermination des Prophètes</h3>
+<p>Les prophètes se sont <strong>entretués</strong>. Tous sont morts — sauf exceptions :</p>
+<ul>
+<li><strong>Le prophète sorcier</strong> conserve son essence dans la matière. On parle d’un objet dans les récits anciens et de plusieurs artefacts dans la trilogie.</li>
+<li><strong>Tserand</strong> — tout le monde pense qu'il est <strong>mort</strong> dans cette guerre. Mais en fait, il s'est <strong>caché</strong>. Il a fait semblant de mourir, il a disparu, et il a continué son projet en secret pendant des millénaires.</li>
+</ul>
+<h3>Les Conséquences</h3>
+<ul>
+<li>Tous les prophètes sont <strong>morts</strong> (ou censés morts)</li>
+<li>L'Art de l'Éloquence a <strong>disparu</strong> avec eux — les héritiers qui le maîtrisaient ont été exterminés</li>
+<li>Tserand est <strong>censé mort</strong> mais <strong>vit en cachette</strong> — il continue son projet</li>
+<li>La conscience du prophète sorcier survit à son corps.</li>
+</ul>
+<h3>Une guerre sans vainqueur</h3>
+<p>La guerre s'est terminée en <strong>statu quo</strong> — Tserand a été vaincu, mais il a survécu en se cachant alors que tout le monde le croit mort. Il n'a pas gagné la guerre — il a gagné le <strong>temps</strong>.</p>
+<h2>Spoilers — Le calcul de Tserand</h2>
+<h3>La Révélation Stratégique de Tserand</h3>
+<p>Pendant la guerre, Tserand comprend : <strong>il n'a pas assez de puissance pour défier les dieux tel quel</strong>. Même en drainant l'humanité actuelle, l'humanité n'est pas <strong>suffisamment développée</strong> — les civilisations sont jeunes, peu populeuses, peu énergétiques. Il a besoin que <strong>les autres cultures se développent</strong>, que l'humanité <strong>prospère et accumule de l'énergie</strong> — pour qu'au moment venu, il puisse <strong>tout drainer d'un coup</strong>. Son ennemi, c'est aussi sa <strong>récolte future</strong>.</p>
+<h3>L'Extermination Ciblée de l'Éloquence</h3>
+<p>L'action de Tserand à la fin des Guerres est <strong>discrète et ciblée</strong> :</p>
+<ul>
+<li>Il <strong>extermine tous les apprentis et héritiers de l'Art de l'Éloquence</strong> — le seul art qui peut menacer son plan, le seul qui touche à la <strong>fabrique du réel</strong></li>
+<li>Il <strong>laisse proliférer les autres arts</strong> — l'Art Lumineux, la Sorcellerie, l'Art Naturel, l'Art Runique, l'Art du Sang, l'Art de l'Astrologie — parce qu'ils vont <strong>nourrir l'humanité en énergie</strong> qu'il récoltera plus tard</li>
+</ul>
+<p>C'est le vrai résultat des Guerres de l'Éloquence : pas seulement l'extermination des prophètes (ça, c'est la guerre), mais <strong>l'éradication délibérée de l'Art de l'Éloquence</strong> par Tserand, et la <strong>préservation intentionnelle</strong> des autres arts pour qu'ils fassent mûrir l'humanité.</p>
+<h3>La Création des Tisserrands</h3>
+<p>Pour s'infiltrer partout dans les cultures, petit à petit, Tserand <strong>crée les Tisserrands</strong> — des Tisseurs de Rangs semés dans toutes les civilisations, liés à lui, qui drainent discrètement et préparent le terrain. C'est son <strong>réseau d'infiltration</strong>.</p>
+<h3>La Dimension Mythique</h3>
+<p>Les Guerres de l’Éloquence appartiennent à l’histoire, mais les peuples les racontent comme un mythe. Les traces sont rares et les récits déformés. Les prophètes y apparaissent comme des dieux qui se battaient sur terre.</p>
+<h3>Les Guerres Tisserrandes</h3>
+<p class="quote">"On a fondu la couronne du vaincu. Personne n’a jamais montré son corps."</p>
+<h2>Vers −2000 — La conquête ouverte</h2>
+<h3>Le Contexte Temporel</h3>
+<p>Les Guerres Tisserrandes se passent à l'<strong>Âge Antique</strong> du monde — un monde déjà structuré, des nations, des royaumes. L'intrigue principale se passe au <strong>Moyen Âge</strong> équivalent.</p>
+<h3>La Première Activation du Réseau</h3>
+<p>Tserand active son <strong>réseau de Tisserrands</strong> pour la première fois. Son objectif : <strong>prendre le contrôle du monde entier</strong>. Pas discret cette fois — <strong>ouverte</strong>, une vraie tentative de conquête. Il a laissé l'humanité prospérer, il a semé ses agents partout, et maintenant il <strong>tente le coup</strong>.</p>
+<h3>L'Échec</h3>
+<p>Une <strong>coalition de nations</strong> se forme et réussit à le <strong>défaire</strong>. Le royaume Tisserrand — un <strong>royaume structuré</strong>, pas juste un réseau caché — est <strong>complètement annihilé</strong>, ravagé, détruit.</p>
+<h3>Les Conséquences</h3>
+<ul>
+<li>L'Art Tisserrand est <strong>complètement interdit</strong> et <strong>ostracisé</strong></li>
+<li>Les Tisserrands passent de <strong>tolérés</strong> à <strong>traqués</strong></li>
+<li><strong>Diaspora</strong> : les Tisserrands survivants vivent dans <strong>l'exil</strong>, éparpillés</li>
+<li>La plupart des gens pensent que les Tisserrands ont <strong>tous été tués</strong> pendant les Guerres</li>
+<li>Il reste des <strong>légendes et des mythes</strong> — et des survivants cachés</li>
+<li>Tserand est <strong>toujours vivant</strong> (il a survécu encore une fois) — son réseau est <strong>disparu mais pas éteint</strong>, il est devenu <strong>clandestin</strong></li>
+</ul>
+<h3>La Leçon de l'Échec</h3>
+<p>C'est l'échec qui a <strong>rendu Tserand plus dangereux</strong> : il a compris qu'il ne pouvait pas prendre le monde par la force ouverte. Il doit être <strong>plus discret, plus patient, plus profond</strong>.</p>
+<h2>Les siècles clandestins</h2>
+<h3>L'Entre-Deux-Guerres — L'Infiltration Silencieuse (~ -2000 à ~ 0)</h3>
+<p>Pendant les <strong>millénaires</strong> qui séparent les Premières et les Secondes Guerres Tisserrandes, Tserand <strong>complote et sème</strong>. Il dissémine des <strong>agents Tisserrands parmi tous les peuples</strong> — pas une armée, pas un royaume, un <strong>réseau clandestin</strong> tissé dans le tissu social de chaque nation.</p>
+<p><strong>L'infiltration de l'Empire Lumineux réussit</strong> — parce que l'Empire est <strong>hiérarchique et centralisé</strong>. Le clergé est une pyramide : il suffit de corrompre le sommet, et le reste suit. Les Tisserrands s'infiltrent dans le clergé, dans le conclave, dans l'entourage du trône impérial et du trône papal. La structure même de l'Empire — l'obéissance, la hiérarchie, la foi centralisée — le rend <strong>vulnérable</strong>. Quand le sommet tombe, tout tombe.</p>
+<p><strong>Mais chez les autres peuples, les stratagèmes de Tserand échouent souvent</strong> — et la raison principale, ce sont les <strong>aventuriers</strong>. Les sorciers itinérants, mercenaires errants, collectionneurs d'artefacts — ces hommes et femmes qui <strong>parcourent le monde</strong> sans allégeance fixe, qui <strong>ont vu trop de choses</strong> pour se laisser tromper, qui <strong>connissent trop d'arts différents</strong> pour être dupés par un seul. Les aventuriers déjouent les pièges Tisserrands parce qu'ils <strong>comparent</strong> : ils ont vu comment on fait ailleurs, ils reconnaissent les anomalies, ils sentent quand quelque chose ne colle pas. Un prêtre lumineux croit ce que le clergé lui dit. Un aventurier <strong>a voyagé</strong> — il sait que les choses ne sont pas toujours ce qu'elles semblent.</p>
+<h3>Tserand</h3>
+<p class="quote">"Un vieillard affirme que tous les portraits du prophète ont le même âge que son propre fils."</p>
+<h2>Spoilers — Le refus du fondateur</h2>
+<p>Quand les dieux ont instruit les 8 humains originels, chacun a réagi différemment. <strong>Tserand</strong> — le prophète des Tisseurs de Rangs — a <strong>refusé</strong>. Il a considéré que c'était une <strong>mauvaise farce des dieux</strong>. Il en a <strong>voulu aux dieux</strong> d'avoir créé la <strong>souffrance</strong>. Pour lui, l'existence n'était pas un don — c'était une <strong>condamnation</strong>. Les dieux avaient créé la vie, la conscience, la douleur, et l'avaient donnée à des créatures mortelles <strong>sans leur consentement</strong>, par ennui, par curiosité — comme un jeu.</p>
+<h3>La liberté au prix de toutes les vies</h3>
+<ol>
+<li><strong>Unir toute l'humanité en lui</strong> — en drainant l'énergie vitale de chaque humain, concentrer toute la force vitale de l'espèce humaine en un seul être</li>
+<li><strong>Devenir suffisamment puissant</strong> pour <strong>défier les dieux eux-mêmes</strong></li>
+<li><strong>Renverser la balance</strong> — tuer les dieux comme ils ont tué l'un des leurs</li>
+<li><strong>Créer un univers où les humains sont véritablement libres</strong> — libres de la souffrance, libres de la mortalité, libres de la condition que les dieux leur ont imposée par caprice</li>
+</ol>
+<h3>La Philosophie</h3>
+<p>Tserand est le <strong>Prométhée inversé</strong> : il ne vole pas le feu pour le donner aux humains — il <strong>draine les humains</strong> pour accumuler assez de feu pour <strong>brûler les dieux</strong>. Et il le fait <strong>au nom de l'humanité</strong>. Le paradoxe : pour libérer l'humanité, il doit <strong>la consommer</strong>. Pour détruire les dieux, il doit devenir <strong>comme un dieu</strong> — voire pire.</p>
+<p>C'est le <strong>martyr inversé</strong> : il sacrifie tout le monde pour sauver tout le monde. La question qui tue : <strong>avait-il raison ?</strong> Est-ce que la fin justifie les moyens ? Est-ce que détruire les dieux vaut la peine de vider toute l'humanité ?</p>
+<h3>La Révélation de Tserand</h3>
+<p>Tserand est le seul prophète qui a <strong>deviné la vérité</strong> cosmologique — que les dieux sont des créatures, que la planète est un cadavre, que tout ça est une expérience. Les autres prophètes ne savent que la technique. Tserand a <strong>deviné le reste</strong>. Les autres arts sont des <strong>obstacles</strong> à son projet — chaque humain qui conserve son énergie vitale est un humain que Tserand n'a pas encore drainé.</p>
+<h3>Le Maître invisible</h3>
+<p>Ce que les Tisseurs ne savent pas : <strong>chacun d'eux est relié</strong> au <strong>Maître Tisserrand</strong> — le prophète Tserand lui-même, <strong>resté vivant tout ce temps</strong>. Le lien est très léger, presque imperceptible, mais il permet au Maître d'<strong>influencer</strong> chaque Tiseur.</p>
+<p>Tserand est <strong>immortel</strong> — il vit depuis l'origine, depuis l'instruction divine, il y a des <strong>millénaires</strong>. Et il n'a jamais abandonné son projet : drainer l'humanité entière, défier les dieux, créer un univers libre.</p>
+<p>Les Tisseurs pensent agir pour eux-mêmes, suivre leur voie, accumuler du pouvoir — mais <strong>inconsciemment</strong>, ils servent tous, à des degrés divers, le projet de Tserand. C'est un <strong>réseau invisible</strong> d'esclaves qui ne savent pas qu'ils sont esclaves.</p>
+<h3>La trilogie — Secondes Guerres Tisserrandes</h3>
+<p class="quote">"On dit que pour connaître toute la guerre il faut entendre les deux versions, même celle que les vainqueurs ne chantent plus."</p>
+<h2>Spoilers — Les trois livres et le dénouement</h2>
+<p>Deux amis de l’Empire Lumineux portent en parallèle ce récit initiatique. Les deux voix demeurent après leur séparation et leur passage dans des camps opposés.</p>
+<h3>Livre I — Investigation, Découverte, et Chute</h3>
+<ul>
+<li>Les deux héros <strong>découvrent</strong> l'infiltration Tisserrand dans l'Empire Lumineux</li>
+<li>Ils voyagent à travers l'Empire et chez les <strong>Runiques</strong> — découverte de l'univers</li>
+<li>L'Empire Lumineux <strong>sombre</strong> sous l'assaut Tisserrand — le clergé corrompu, les messes détournées, l'énergie noire qui se répand</li>
+<li>Ils <strong>fuient</strong> comme des réfugiés et arrivent à la <strong>Citadelle des Sorciers</strong></li>
+<li>La fille <strong>commence à étudier la sorcellerie</strong> — le garçon cherche sa voie</li>
+</ul>
+<h3>Livre II — La Quête de l'Éloquence, la Séparation, la Conversion</h3>
+<ol>
+<li><strong>Les deux héros communiquent avec le prophète Naturel</strong> dans la forêt ancestrale. Apprennent la cosmogonie — la farce des dieux. La fille réagit comme Tserand</li>
+<li><strong>Séparation</strong> dans les territoires nomades — une bataille perdue</li>
+<li><strong>Le garçon</strong> convainc un shaman nomade de se retourner contre les Tisserrands. Premier allié. Sa méthode : la persuasion</li>
+<li><strong>La fille</strong> est capturée par un lieutenant Tisserrand. Tserand parle à travers lui. La fille est <strong>convaincue</strong> — pas manipulée. Elle devient le <strong>bras droit</strong> de Tserand. Il est seul depuis des millénaires, il tombe amoureux d'elle. Elle tombe amoureuse de sa <strong>vision</strong></li>
+<li><strong>La trahison</strong> : la fille donne à Tserand le chemin de la forêt ancestrale pour qu'il la <strong>draine</strong></li>
+<li><strong>Guerre civile</strong> dans l'Empire Lumineux — loyalistes Tisserrands vs rebelles. Villes entières contrôlées par l'énergie noire</li>
+<li><strong>Le remède</strong> — les 6 arts réunis : Naturel (plantes), Sang (potion), Runique (outils), Sorcier (concentration), Astrologique (cristal), Lumineux (coordination). Un <strong>ciseau</strong> de forge runique coupe les liens Tisserrand aux points d'ancrage (cœur, bouche, sexe)</li>
+<li><strong>Test du remède</strong> sur le chevalier lumineux contaminé par une Tisserrande de la Séduction — ça marche</li>
+<li><strong>La Bataille de la Forêt</strong> — Tserand attaque, ils perdent. La forêt brûle, les ancêtres drainés. Le garçon capture la fille, le ciseau ne marche pas — <strong>elle a choisi</strong>. Dialogue, combat — elle le bat mais ne le tue pas. Un compagnon meurt. Le garçon fuit vers le <strong>sud</strong>, chez les Astrologues</li>
+</ol>
+<h3>Livre III — La Guerre Totale et la Remontée</h3>
+<ol>
+<li><strong>L'Empire Lumineux = Empire du Mal</strong> (bloc monochrome Tisserrand). Runiques attaqués (golems violents), Nomades déchaînés, Naturels balayés, Sorciers sous pression. <strong>Astrologues = dernier royaume intact</strong> (cités-États)</li>
+<li>Un <strong>calif</strong> astrologue commence à unir les cités-États. Le garçon doit <strong>fédérer les cultures</strong> : Nomades (pilleurs acceptés comme soldats), Naturels (pardonner aux bourreaux), Lumineux (leader illégitime), Astrologues (signes non propices), Runiques (révéler leurs secrets)</li>
+<li><strong>Tserand se révèle</strong>. La fille devient reine. Les zombies et de puissants lieutenants composent ses forces.</li>
+<li>Les défaites se succèdent. Les combattants isolés tombent un à un.</li>
+<li><strong>Troupes d'élite</strong> — les 6 arts combinés sur un seul soldat : sorcier + potions de shaman + griffon piloté par un esprit Naturel + armure runique + liens lumineux entre soldats + cristaux astrologues</li>
+<li><strong>Le prophète sorcier</strong> — sa conscience dispersée dans des artefacts. Course entre Tserand (drainer) et le garçon (apprendre). Le garçon rassemble assez d'artefacts pour apprendre l'<strong>Art de l'Éloquence</strong></li>
+<li><strong>Bataille finale</strong> — le garçon tue la fille (elle ne se laisse pas sauver) et <strong>tue Tserand</strong>. L'Éloquence triomphe — l'art de la résonance avec le réel, pas de la force</li>
+<li><strong>L'épilogue</strong> — victoire objective (peuples unis, prospérité) mais <strong>creuse</strong> : les cultures vont se rediviser, le problème cosmologique n'est pas résolu (les dieux existent toujours), Tserand avait raison sur le diagnostic. Le garçon refonde une école de l'Éloquence. Il est <strong>aigri</strong>. Il lui reste l’espoir amer que les dieux se soient au moins amusés.</li>
+</ol>
+</section>
+</main></body></html>

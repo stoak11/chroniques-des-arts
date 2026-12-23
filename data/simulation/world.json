@@ -1,0 +1,571 @@
+{
+  "meta": {
+    "version": "1.0",
+    "source": "00-foundations.md",
+    "note": "Registre declaratif du monde. Le moteur ne manipule que des ids."
+  },
+  "parametres": {
+    "annee_debut": -5000,
+    "annee_fin": 120,
+    "_doc": {
+      "fenetre_choc_evenement": "Nombre d'annees pendant lesquelles un evenement continue d'affecter croissance, richesse et stabilite.",
+      "echelle_impacts_evenements": "Facteur global appliquant un amortissement aux chocs d'evenements pour eviter les emballements.",
+      "echelle_modifieurs_regionaux": "Facteur global de moderation des deltas regionaux declares dans chaque scenario.",
+      "impacts_evenements": "Coefficients generiques par type d'evenement. Les deltas sont appliques proportionnellement a l'amplitude et a la decroissance temporelle.",
+      "calibrage": "Cibles facultatives pour contraindre la population ou la richesse finale d'un scenario sans coder de condition par id.",
+      "modifieurs_scenario": "Reglages declaratifs propres a chaque scenario : biais globaux, echelles de route/choc, puis modifieurs regionaux."
+    },
+    "fenetre_choc_evenement": 140,
+    "echelle_impacts_evenements": 0.14,
+    "echelle_modifieurs_regionaux": 0.35,
+    "calibrage": {
+      "par_scenario": {
+        "canon": {"population_initiale": 1837124, "population_finale": 11556907, "richesse_par_tete_finale": 18.4},
+        "cols-fermes": {"population_finale": 18570000},
+        "sans-condors": {"population_finale": 15010000}
+      }
+    },
+    "impacts_evenements": {
+      "_default": {"delta_croissance": 0.0, "delta_richesse": 0.0, "delta_stabilite": 0.0, "delta_corruption": 0.0},
+      "guerre": {"delta_croissance": -0.0014, "delta_richesse": -0.0013, "delta_stabilite": -0.01, "delta_corruption": 0.012},
+      "extermination": {"delta_croissance": -0.0017, "delta_richesse": -0.0015, "delta_stabilite": -0.013, "delta_corruption": 0.013},
+      "raid-nomade": {"delta_croissance": -0.0008, "delta_richesse": -0.0007, "delta_stabilite": -0.005, "delta_corruption": 0.005},
+      "rancon": {"delta_croissance": -0.00045, "delta_richesse": -0.001, "delta_stabilite": -0.003, "delta_corruption": 0.0035},
+      "blocus": {"delta_croissance": -0.0008, "delta_richesse": -0.0016, "delta_stabilite": -0.0065, "delta_corruption": 0.005},
+      "terreur": {"delta_croissance": -0.0011, "delta_richesse": -0.0008, "delta_stabilite": -0.009, "delta_corruption": 0.01},
+      "attaque": {"delta_croissance": -0.0006, "delta_richesse": -0.0009, "delta_stabilite": -0.004, "delta_corruption": 0.004},
+      "catastrophe": {"delta_croissance": -0.001, "delta_richesse": -0.0012, "delta_stabilite": -0.0075, "delta_corruption": 0.006},
+      "eruption": {"delta_croissance": -0.0018, "delta_richesse": -0.0022, "delta_stabilite": -0.013, "delta_corruption": 0.007},
+      "epuisement-minier": {"delta_croissance": -0.0032, "delta_richesse": -0.0065, "delta_stabilite": -0.015, "delta_corruption": 0.006},
+      "destruction": {"delta_croissance": -0.0012, "delta_richesse": -0.0013, "delta_stabilite": -0.0095, "delta_corruption": 0.0085},
+      "absorption-silencieuse": {"delta_croissance": -0.00035, "delta_richesse": 0.0012, "delta_stabilite": -0.001, "delta_corruption": 0.0075},
+      "ralliement": {"delta_croissance": -0.0002, "delta_richesse": 0.0008, "delta_stabilite": -0.001, "delta_corruption": 0.0045},
+      "alliance": {"delta_croissance": 0.0003, "delta_richesse": 0.0006, "delta_stabilite": 0.002, "delta_corruption": -0.0016},
+      "invention": {"delta_croissance": 0.00055, "delta_richesse": 0.00105, "delta_stabilite": 0.003, "delta_corruption": -0.002},
+      "marche": {"delta_croissance": 0.00055, "delta_richesse": 0.0012, "delta_stabilite": 0.0016, "delta_corruption": -0.001},
+      "concile": {"delta_croissance": 0.00032, "delta_richesse": 0.00035, "delta_stabilite": 0.004, "delta_corruption": -0.002},
+      "reforme": {"delta_croissance": 0.00028, "delta_richesse": 0.00048, "delta_stabilite": 0.0025, "delta_corruption": -0.0017},
+      "schisme": {"delta_croissance": -0.0007, "delta_richesse": -0.0004, "delta_stabilite": -0.006, "delta_corruption": 0.006}
+    },
+    "modifieurs_scenario": {
+      "canon": {
+        "biais_croissance": 0.0,
+        "biais_infiltration": 1.0,
+        "derive_corruption": 0.0028,
+        "plafond_effondrements": 2,
+        "echelle_chocs": 1.0,
+        "echelle_routes": 1.0,
+        "modifieurs_regionaux": {}
+      },
+      "sans-parricide": {
+        "biais_croissance": 0.0015,
+        "biais_infiltration": 0.74,
+        "derive_corruption": 0.0017,
+        "plafond_effondrements": 1,
+        "echelle_chocs": 0.86,
+        "echelle_routes": 1.08,
+        "modifieurs_regionaux": {
+          "silencium": {"delta_croissance": 0.0012, "delta_richesse": 0.0013, "delta_stabilite": 0.0008, "delta_corruption": -0.0006},
+          "empire": {"delta_croissance": -0.001, "delta_richesse": -0.0008, "delta_stabilite": -0.0007, "delta_corruption": 0.0007},
+          "plaines": {"delta_richesse": 0.0006, "delta_croissance": 0.0004},
+          "ports": {"delta_richesse": -0.0005}
+        }
+      },
+      "corruption": {
+        "biais_croissance": -0.0012,
+        "biais_infiltration": 1.42,
+        "derive_corruption": 0.0046,
+        "plafond_effondrements": 3,
+        "echelle_chocs": 1.26,
+        "echelle_routes": 1.18,
+        "modifieurs_regionaux": {
+          "empire": {"delta_croissance": -0.0022, "delta_richesse": -0.0011, "delta_stabilite": -0.0012, "delta_corruption": 0.0015},
+          "diaspora": {"delta_croissance": 0.0024, "delta_richesse": 0.0022, "delta_stabilite": 0.0008, "delta_corruption": 0.0008},
+          "ports": {"delta_richesse": 0.0016, "delta_croissance": 0.0005},
+          "plaines": {"delta_stabilite": -0.0008, "delta_corruption": 0.001}
+        }
+      },
+      "cols-fermes": {
+        "biais_croissance": 0.0018,
+        "biais_infiltration": 0.85,
+        "derive_corruption": 0.0022,
+        "plafond_effondrements": 2,
+        "echelle_chocs": 1.08,
+        "echelle_routes": 1.24,
+        "modifieurs_regionaux": {
+          "plaines": {"delta_croissance": 0.0005, "delta_richesse": 0.001, "delta_stabilite": 0.0006},
+          "ports": {"delta_richesse": 0.0018, "delta_croissance": 0.0018},
+          "empire": {"delta_croissance": -0.0011, "delta_richesse": -0.0007, "delta_stabilite": -0.0007},
+          "runiques": {"delta_croissance": -0.0006}
+        }
+      },
+      "citadelle-detruite": {
+        "biais_croissance": -0.0011,
+        "biais_infiltration": 1.18,
+        "derive_corruption": 0.0038,
+        "plafond_effondrements": 3,
+        "echelle_chocs": 1.31,
+        "echelle_routes": 0.94,
+        "modifieurs_regionaux": {
+          "citadelle": {"delta_croissance": -0.0016, "delta_richesse": -0.0022, "delta_stabilite": -0.0012, "delta_corruption": 0.0016},
+          "cites-califat": {"delta_croissance": 0.0012, "delta_richesse": 0.0019, "delta_stabilite": 0.0011},
+          "ports": {"delta_croissance": -0.0008, "delta_richesse": -0.0014, "delta_stabilite": -0.0008},
+          "empire": {"delta_croissance": -0.0011, "delta_richesse": -0.001}
+        }
+      },
+      "sans-condors": {
+        "biais_croissance": -0.0003,
+        "biais_infiltration": 1.14,
+        "derive_corruption": 0.0032,
+        "plafond_effondrements": 2,
+        "echelle_chocs": 1.24,
+        "echelle_routes": 1.28,
+        "modifieurs_regionaux": {
+          "ports": {"delta_croissance": 0.0025, "delta_richesse": 0.002, "delta_stabilite": 0.001},
+          "desert": {"delta_croissance": -0.0017, "delta_richesse": -0.0021, "delta_stabilite": -0.0012, "delta_corruption": 0.0014},
+          "cites-califat": {"delta_croissance": -0.0008, "delta_richesse": -0.001},
+          "empire": {"delta_croissance": -0.0022, "delta_richesse": -0.0007}
+        }
+      },
+      "iles-volcaniques-tardives": {
+        "biais_croissance": -0.0009,
+        "biais_infiltration": 1.03,
+        "derive_corruption": 0.0029,
+        "plafond_effondrements": 2,
+        "echelle_chocs": 1.06,
+        "echelle_routes": 0.88,
+        "modifieurs_regionaux": {
+          "archipel-brulant": {"delta_croissance": -0.0018, "delta_richesse": -0.0015, "delta_stabilite": -0.0009},
+          "thalmes-cendres": {"delta_croissance": -0.0016, "delta_richesse": -0.0014},
+          "pentes-vermeilles": {"delta_croissance": -0.0015, "delta_richesse": -0.0012},
+          "ports": {"delta_richesse": 0.0009}
+        }
+      },
+      "eruption-majeure": {
+        "biais_croissance": -0.0016,
+        "biais_infiltration": 1.17,
+        "derive_corruption": 0.0035,
+        "plafond_effondrements": 3,
+        "echelle_chocs": 1.4,
+        "echelle_routes": 0.92,
+        "modifieurs_regionaux": {
+          "archipel-brulant": {"delta_croissance": -0.0031, "delta_richesse": -0.0042, "delta_stabilite": -0.0024},
+          "thalmes-cendres": {"delta_croissance": -0.0024, "delta_richesse": -0.0032},
+          "pentes-vermeilles": {"delta_croissance": -0.0022, "delta_richesse": -0.0029},
+          "ports": {"delta_croissance": 0.0012, "delta_richesse": 0.0017}
+        }
+      }
+    }
+  },
+  "economie": {
+    "_doc": {
+      "richesse_par_tete_min": "Plancher absolu de richesse par tete. En-dessous, la survie de base (grains, outils, abris) n'est plus coherente avec la demographie simulee.",
+      "richesse_par_tete_max": "Plafond absolu de richesse par tete. Au-dessus, on bascule dans une inflation de stock monetaire qui change la nature du monde.",
+      "richesse_par_tete_monde_min": "Plancher de richesse moyenne mondiale. Sert a eviter un effondrement general non voulu quand des chocs locaux s'accumulent.",
+      "richesse_par_tete_monde_max": "Plafond de richesse moyenne mondiale. Force les gains d'une region a se payer par des pertes ailleurs plutot que par creation nette infinie.",
+      "ajustement_annuel_max": "Vitesse maximale d'ajustement de richesse moyenne mondiale d'une annee a l'autre. Evite les sauts artificiels.",
+      "hypotheses": "Productivite par tete entre 0.7 et 1.3 base agricole, part non agricole entre 12% et 35%, monnaie circulante entre 2.5 et 8.5 unites par tete. Ces bornes maintiennent un ordre de grandeur medieval-fantastique stable."
+    },
+    "richesse_par_tete_min": 3.0,
+    "richesse_par_tete_max": 30.0,
+    "richesse_par_tete_monde_min": 8.0,
+    "richesse_par_tete_monde_max": 22.0,
+    "ajustement_annuel_max": 0.08
+  },
+  "eras": [
+    {"id": "eclat-originel", "nom": "Eclat Originel", "debut": -5000, "fin": -4147},
+    {"id": "royaumes-routes", "nom": "Royaumes des Routes", "debut": -4146, "fin": -3293},
+    {"id": "feux-cols", "nom": "Feux des Cols", "debut": -3292, "fin": -2439},
+    {"id": "longue-guerre", "nom": "Longue Guerre Tisserrande", "debut": -2438, "fin": -1585},
+    {"id": "siecles-reprise", "nom": "Siecles de Reprise", "debut": -1584, "fin": -731},
+    {"id": "frontieres-mobiles", "nom": "Age des Frontieres Mobiles", "debut": -730, "fin": 120}
+  ],
+  "arts": [
+    {"id": "lumineux", "nom": "Art Lumineux"},
+    {"id": "sorcellerie", "nom": "Sorcellerie"},
+    {"id": "runique", "nom": "Art Runique"},
+    {"id": "naturel", "nom": "Art Naturel"},
+    {"id": "astrologie", "nom": "Art de l'Astrologie"},
+    {"id": "du-sang", "nom": "Art du Sang"},
+    {"id": "tisserrand", "nom": "Art Tisserrand"}
+  ],
+  "regions": [
+    {"id": "empire", "nom": "Empire Lumineux", "ressource": "parchemin", "art": "lumineux", "territory_share": 0.1, "population_initiale": 340000, "richesse_initiale": 2820000, "capacite": 860000, "stabilite": 0.73, "militarisme": 0.71, "arcana": 0.58, "ouverture": 0.82, "mobilite": 0.42, "production": {"parchemin": 1.0, "bois": 0.44, "betail": 0.36}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.45, "argile": 0.25, "calcaire": 0.2, "basalte": 0.1}, "fertilite": 0.68, "eau": {"fleuves": 2, "nappes": 0.72, "cotes": false}, "relief": {"plaine": 0.56, "colline": 0.31, "montagne": 0.13}, "mineraux": [{"id": "fer", "abondance": 0.28, "accessibilite": 0.44, "reserve_annees": 640}, {"id": "sel", "abondance": 0.2, "accessibilite": 0.63, "reserve_annees": 1200}], "volcanisme": 0.04, "risques": {"seisme": 0.14, "eruption": 0.02, "secheresse": 0.26, "inondation": 0.28}}},
+    {"id": "citadelle", "nom": "Citadelle Sorciere", "ressource": "parchemin", "art": "sorcellerie", "territory_share": 0.08, "population_initiale": 82000, "richesse_initiale": 1380000, "capacite": 210000, "stabilite": 0.66, "militarisme": 0.51, "arcana": 0.88, "ouverture": 0.59, "mobilite": 0.34, "production": {"parchemin": 0.84, "potions": 0.52, "bois": 0.22}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.3, "argile": 0.27, "calcaire": 0.31, "basalte": 0.12}, "fertilite": 0.57, "eau": {"fleuves": 1, "nappes": 0.66, "cotes": false}, "relief": {"plaine": 0.26, "colline": 0.51, "montagne": 0.23}, "mineraux": [{"id": "fer", "abondance": 0.22, "accessibilite": 0.45, "reserve_annees": 420}, {"id": "sel", "abondance": 0.16, "accessibilite": 0.71, "reserve_annees": 1400}], "volcanisme": 0.03, "risques": {"seisme": 0.16, "eruption": 0.01, "secheresse": 0.24, "inondation": 0.19}}},
+    {"id": "runiques", "nom": "Mines Runiques du Nord", "ressource": "fer", "art": "runique", "territory_share": 0.09, "population_initiale": 176000, "richesse_initiale": 2240000, "capacite": 420000, "stabilite": 0.7, "militarisme": 0.78, "arcana": 0.74, "ouverture": 0.65, "mobilite": 0.36, "production": {"fer": 1.0, "bois": 0.24, "parchemin": 0.18}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.1, "argile": 0.25, "calcaire": 0.26, "basalte": 0.39}, "fertilite": 0.36, "eau": {"fleuves": 1, "nappes": 0.48, "cotes": false}, "relief": {"plaine": 0.08, "colline": 0.26, "montagne": 0.66}, "mineraux": [{"id": "fer", "abondance": 0.92, "accessibilite": 0.61, "reserve_annees": 260}, {"id": "sel", "abondance": 0.18, "accessibilite": 0.33, "reserve_annees": 500}], "volcanisme": 0.07, "risques": {"seisme": 0.21, "eruption": 0.02, "secheresse": 0.23, "inondation": 0.14}}},
+    {"id": "clans-runiques", "nom": "Clans Runiques Independants", "ressource": "fer", "art": "runique", "territory_share": 0.05, "population_initiale": 96000, "richesse_initiale": 1210000, "capacite": 230000, "stabilite": 0.62, "militarisme": 0.74, "arcana": 0.62, "ouverture": 0.58, "mobilite": 0.46, "production": {"fer": 0.86, "bois": 0.22, "parchemin": 0.13}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.09, "argile": 0.27, "calcaire": 0.24, "basalte": 0.4}, "fertilite": 0.33, "eau": {"fleuves": 1, "nappes": 0.44, "cotes": false}, "relief": {"plaine": 0.1, "colline": 0.28, "montagne": 0.62}, "mineraux": [{"id": "fer", "abondance": 0.88, "accessibilite": 0.56, "reserve_annees": 180}, {"id": "sel", "abondance": 0.12, "accessibilite": 0.3, "reserve_annees": 420}], "volcanisme": 0.08, "risques": {"seisme": 0.23, "eruption": 0.03, "secheresse": 0.25, "inondation": 0.13}}},
+    {"id": "forets", "nom": "Forets Naturelles du Nord-Est", "ressource": "bois", "art": "naturel", "territory_share": 0.08, "population_initiale": 168000, "richesse_initiale": 1240000, "capacite": 480000, "stabilite": 0.77, "militarisme": 0.45, "arcana": 0.76, "ouverture": 0.68, "mobilite": 0.39, "production": {"bois": 1.0, "potions": 0.48, "betail": 0.26}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.37, "argile": 0.24, "calcaire": 0.14, "basalte": 0.25}, "fertilite": 0.72, "eau": {"fleuves": 3, "nappes": 0.78, "cotes": false}, "relief": {"plaine": 0.33, "colline": 0.42, "montagne": 0.25}, "mineraux": [{"id": "fer", "abondance": 0.21, "accessibilite": 0.32, "reserve_annees": 380}, {"id": "sel", "abondance": 0.16, "accessibilite": 0.42, "reserve_annees": 900}], "volcanisme": 0.05, "risques": {"seisme": 0.18, "eruption": 0.01, "secheresse": 0.14, "inondation": 0.34}}},
+    {"id": "desert", "nom": "Desert Astrologue", "ressource": "cristaux", "art": "astrologie", "territory_share": 0.07, "population_initiale": 144000, "richesse_initiale": 2140000, "capacite": 320000, "stabilite": 0.64, "militarisme": 0.43, "arcana": 0.92, "ouverture": 0.7, "mobilite": 0.41, "production": {"cristaux": 1.0, "sel": 0.71, "parchemin": 0.24}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.04, "argile": 0.18, "calcaire": 0.38, "basalte": 0.4}, "fertilite": 0.19, "eau": {"fleuves": 0, "nappes": 0.31, "cotes": false}, "relief": {"plaine": 0.61, "colline": 0.26, "montagne": 0.13}, "mineraux": [{"id": "fer", "abondance": 0.19, "accessibilite": 0.31, "reserve_annees": 300}, {"id": "sel", "abondance": 0.85, "accessibilite": 0.72, "reserve_annees": 2000}], "volcanisme": 0.09, "risques": {"seisme": 0.15, "eruption": 0.03, "secheresse": 0.76, "inondation": 0.03}}},
+    {"id": "condors", "nom": "Chevaucheurs de Condors", "ressource": "cristaux", "art": "astrologie", "territory_share": 0.02, "population_initiale": 43000, "richesse_initiale": 760000, "capacite": 78000, "stabilite": 0.81, "militarisme": 0.34, "arcana": 0.06, "ouverture": 0.63, "mobilite": 0.93, "production": {"cristaux": 0.52, "sel": 0.22, "parchemin": 0.08}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.06, "argile": 0.2, "calcaire": 0.42, "basalte": 0.32}, "fertilite": 0.28, "eau": {"fleuves": 0, "nappes": 0.36, "cotes": false}, "relief": {"plaine": 0.24, "colline": 0.34, "montagne": 0.42}, "mineraux": [{"id": "fer", "abondance": 0.14, "accessibilite": 0.27, "reserve_annees": 280}, {"id": "sel", "abondance": 0.33, "accessibilite": 0.41, "reserve_annees": 1200}], "volcanisme": 0.12, "risques": {"seisme": 0.2, "eruption": 0.04, "secheresse": 0.58, "inondation": 0.04}}},
+    {"id": "cites-califat", "nom": "Cites-Etats Astrologues du Calif", "ressource": "cristaux", "art": "astrologie", "territory_share": 0.07, "population_initiale": 136000, "richesse_initiale": 2360000, "capacite": 290000, "stabilite": 0.68, "militarisme": 0.49, "arcana": 0.89, "ouverture": 0.74, "mobilite": 0.45, "production": {"cristaux": 0.82, "sel": 0.43, "parchemin": 0.31}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.16, "argile": 0.19, "calcaire": 0.35, "basalte": 0.3}, "fertilite": 0.41, "eau": {"fleuves": 1, "nappes": 0.52, "cotes": true}, "relief": {"plaine": 0.4, "colline": 0.36, "montagne": 0.24}, "mineraux": [{"id": "fer", "abondance": 0.24, "accessibilite": 0.33, "reserve_annees": 460}, {"id": "sel", "abondance": 0.58, "accessibilite": 0.62, "reserve_annees": 1600}], "volcanisme": 0.11, "risques": {"seisme": 0.17, "eruption": 0.05, "secheresse": 0.42, "inondation": 0.16}}},
+    {"id": "ports", "nom": "Ports de la Cote Commercante", "ressource": "sel", "art": "lumineux", "territory_share": 0.05, "population_initiale": 186000, "richesse_initiale": 2720000, "capacite": 420000, "stabilite": 0.67, "militarisme": 0.4, "arcana": 0.32, "ouverture": 0.75, "mobilite": 0.67, "production": {"sel": 1.0, "betail": 0.3, "parchemin": 0.34}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.31, "argile": 0.21, "calcaire": 0.24, "basalte": 0.24}, "fertilite": 0.58, "eau": {"fleuves": 2, "nappes": 0.69, "cotes": true}, "relief": {"plaine": 0.51, "colline": 0.29, "montagne": 0.2}, "mineraux": [{"id": "fer", "abondance": 0.17, "accessibilite": 0.38, "reserve_annees": 320}, {"id": "sel", "abondance": 0.78, "accessibilite": 0.85, "reserve_annees": 2200}], "volcanisme": 0.08, "risques": {"seisme": 0.16, "eruption": 0.03, "secheresse": 0.21, "inondation": 0.37}}},
+    {"id": "ordres-frontiere", "nom": "Ordres Lumineux Frontaliers", "ressource": "parchemin", "art": "lumineux", "territory_share": 0.04, "population_initiale": 104000, "richesse_initiale": 980000, "capacite": 220000, "stabilite": 0.72, "militarisme": 0.77, "arcana": 0.51, "ouverture": 0.62, "mobilite": 0.49, "production": {"parchemin": 0.58, "bois": 0.32, "betail": 0.28}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.22, "argile": 0.31, "calcaire": 0.29, "basalte": 0.18}, "fertilite": 0.47, "eau": {"fleuves": 1, "nappes": 0.54, "cotes": false}, "relief": {"plaine": 0.36, "colline": 0.41, "montagne": 0.23}, "mineraux": [{"id": "fer", "abondance": 0.26, "accessibilite": 0.36, "reserve_annees": 340}, {"id": "sel", "abondance": 0.2, "accessibilite": 0.39, "reserve_annees": 700}], "volcanisme": 0.05, "risques": {"seisme": 0.19, "eruption": 0.02, "secheresse": 0.29, "inondation": 0.18}}},
+    {"id": "plaines", "nom": "Plaines des Cites Libres", "ressource": "betail", "art": "du-sang", "territory_share": 0.07, "population_initiale": 214000, "richesse_initiale": 1590000, "capacite": 520000, "stabilite": 0.61, "militarisme": 0.5, "arcana": 0.29, "ouverture": 0.49, "mobilite": 0.53, "production": {"betail": 0.74, "bois": 0.31, "parchemin": 0.26}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.52, "argile": 0.23, "calcaire": 0.17, "basalte": 0.08}, "fertilite": 0.74, "eau": {"fleuves": 2, "nappes": 0.64, "cotes": false}, "relief": {"plaine": 0.72, "colline": 0.2, "montagne": 0.08}, "mineraux": [{"id": "fer", "abondance": 0.16, "accessibilite": 0.34, "reserve_annees": 260}, {"id": "sel", "abondance": 0.18, "accessibilite": 0.36, "reserve_annees": 840}], "volcanisme": 0.03, "risques": {"seisme": 0.12, "eruption": 0.01, "secheresse": 0.33, "inondation": 0.29}}},
+    {"id": "silencium", "nom": "Terres de l'Eloquence", "ressource": "parchemin", "art": "lumineux", "territory_share": 0.03, "population_initiale": 86000, "richesse_initiale": 900000, "capacite": 190000, "stabilite": 0.57, "militarisme": 0.42, "arcana": 0.85, "ouverture": 0.73, "mobilite": 0.31, "production": {"parchemin": 0.72, "bois": 0.2, "potions": 0.19}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.38, "argile": 0.26, "calcaire": 0.24, "basalte": 0.12}, "fertilite": 0.63, "eau": {"fleuves": 2, "nappes": 0.68, "cotes": false}, "relief": {"plaine": 0.52, "colline": 0.34, "montagne": 0.14}, "mineraux": [{"id": "fer", "abondance": 0.18, "accessibilite": 0.36, "reserve_annees": 380}, {"id": "sel", "abondance": 0.16, "accessibilite": 0.48, "reserve_annees": 900}], "volcanisme": 0.04, "risques": {"seisme": 0.15, "eruption": 0.01, "secheresse": 0.24, "inondation": 0.27}}},
+    {"id": "diaspora", "nom": "Diaspora Tisserrande", "ressource": "potions", "art": "tisserrand", "territory_share": 0.01, "population_initiale": 62000, "richesse_initiale": 780000, "capacite": 130000, "stabilite": 0.48, "militarisme": 0.37, "arcana": 0.82, "ouverture": 0.75, "mobilite": 0.72, "production": {"potions": 0.9, "parchemin": 0.2, "betail": 0.16}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.24, "argile": 0.3, "calcaire": 0.28, "basalte": 0.18}, "fertilite": 0.42, "eau": {"fleuves": 1, "nappes": 0.5, "cotes": false}, "relief": {"plaine": 0.31, "colline": 0.43, "montagne": 0.26}, "mineraux": [{"id": "fer", "abondance": 0.23, "accessibilite": 0.29, "reserve_annees": 220}, {"id": "sel", "abondance": 0.14, "accessibilite": 0.34, "reserve_annees": 620}], "volcanisme": 0.07, "risques": {"seisme": 0.22, "eruption": 0.03, "secheresse": 0.31, "inondation": 0.17}}},
+    {"id": "ligue-fluviale", "nom": "Ligue Marchande Fluviale", "ressource": "grains", "art": "lumineux", "territory_share": 0.07, "population_initiale": 172000, "richesse_initiale": 1880000, "capacite": 420000, "stabilite": 0.69, "militarisme": 0.38, "arcana": 0.34, "ouverture": 0.84, "mobilite": 0.58, "production": {"grains": 0.88, "parchemin": 0.44, "sel": 0.26}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.58, "argile": 0.21, "calcaire": 0.13, "basalte": 0.08}, "fertilite": 0.82, "eau": {"fleuves": 4, "nappes": 0.8, "cotes": false}, "relief": {"plaine": 0.74, "colline": 0.2, "montagne": 0.06}, "mineraux": [{"id": "fer", "abondance": 0.12, "accessibilite": 0.29, "reserve_annees": 240}, {"id": "sel", "abondance": 0.2, "accessibilite": 0.53, "reserve_annees": 760}], "volcanisme": 0.02, "risques": {"seisme": 0.1, "eruption": 0.0, "secheresse": 0.18, "inondation": 0.46}}},
+    {"id": "confederation-cavaliere", "nom": "Confederation des Cavaliers des Plaines", "ressource": "chevaux", "art": "du-sang", "territory_share": 0.05, "population_initiale": 128000, "richesse_initiale": 1260000, "capacite": 290000, "stabilite": 0.58, "militarisme": 0.79, "arcana": 0.22, "ouverture": 0.52, "mobilite": 0.86, "production": {"betail": 0.94, "grains": 0.34, "parchemin": 0.12}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.48, "argile": 0.2, "calcaire": 0.24, "basalte": 0.08}, "fertilite": 0.69, "eau": {"fleuves": 1, "nappes": 0.58, "cotes": false}, "relief": {"plaine": 0.81, "colline": 0.15, "montagne": 0.04}, "mineraux": [{"id": "fer", "abondance": 0.14, "accessibilite": 0.27, "reserve_annees": 190}, {"id": "sel", "abondance": 0.19, "accessibilite": 0.38, "reserve_annees": 640}], "volcanisme": 0.01, "risques": {"seisme": 0.09, "eruption": 0.0, "secheresse": 0.37, "inondation": 0.19}}},
+    {"id": "federation-monastique", "nom": "Federation Monastique des Cartes", "ressource": "parchemin", "art": "naturel", "territory_share": 0.03, "population_initiale": 90000, "richesse_initiale": 1020000, "capacite": 240000, "stabilite": 0.81, "militarisme": 0.21, "arcana": 0.62, "ouverture": 0.64, "mobilite": 0.37, "production": {"parchemin": 0.76, "potions": 0.33, "grains": 0.22}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.42, "argile": 0.28, "calcaire": 0.2, "basalte": 0.1}, "fertilite": 0.66, "eau": {"fleuves": 2, "nappes": 0.73, "cotes": false}, "relief": {"plaine": 0.46, "colline": 0.42, "montagne": 0.12}, "mineraux": [{"id": "fer", "abondance": 0.11, "accessibilite": 0.24, "reserve_annees": 180}, {"id": "sel", "abondance": 0.13, "accessibilite": 0.44, "reserve_annees": 720}], "volcanisme": 0.02, "risques": {"seisme": 0.12, "eruption": 0.0, "secheresse": 0.2, "inondation": 0.31}}},
+    {"id": "royaume-riviere", "nom": "Royaume du Fleuve-Cereal", "ressource": "grains", "art": "lumineux", "territory_share": 0.03, "population_initiale": 98000, "richesse_initiale": 980000, "capacite": 300000, "stabilite": 0.63, "militarisme": 0.35, "arcana": 0.26, "ouverture": 0.58, "mobilite": 0.45, "production": {"grains": 1.0, "betail": 0.36, "parchemin": 0.18}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.64, "argile": 0.2, "calcaire": 0.1, "basalte": 0.06}, "fertilite": 0.86, "eau": {"fleuves": 3, "nappes": 0.82, "cotes": false}, "relief": {"plaine": 0.78, "colline": 0.17, "montagne": 0.05}, "mineraux": [{"id": "fer", "abondance": 0.08, "accessibilite": 0.21, "reserve_annees": 140}, {"id": "sel", "abondance": 0.2, "accessibilite": 0.47, "reserve_annees": 980}], "volcanisme": 0.01, "risques": {"seisme": 0.07, "eruption": 0.0, "secheresse": 0.19, "inondation": 0.43}}},
+    {"id": "archipel-brulant", "nom": "Archipel Brulant", "ressource": "soufre", "art": "astrologie", "territory_share": 0.02, "population_initiale": 54000, "richesse_initiale": 940000, "capacite": 120000, "stabilite": 0.52, "militarisme": 0.31, "arcana": 0.38, "ouverture": 0.67, "mobilite": 0.71, "production": {"soufre": 1.0, "obsidienne": 0.76, "teintures": 0.62}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.05, "argile": 0.15, "calcaire": 0.05, "basalte": 0.75}, "fertilite": 0.84, "eau": {"fleuves": 0, "nappes": 0.62, "cotes": true}, "relief": {"plaine": 0.19, "colline": 0.36, "montagne": 0.45}, "mineraux": [{"id": "fer", "abondance": 0.33, "accessibilite": 0.31, "reserve_annees": 210}, {"id": "sel", "abondance": 0.49, "accessibilite": 0.74, "reserve_annees": 1600}, {"id": "soufre", "abondance": 0.91, "accessibilite": 0.62, "reserve_annees": 480}], "volcanisme": 0.86, "risques": {"seisme": 0.62, "eruption": 0.74, "secheresse": 0.33, "inondation": 0.28}}},
+    {"id": "thalmes-cendres", "nom": "Thalmes des Cendres", "ressource": "obsidienne", "art": "naturel", "territory_share": 0.02, "population_initiale": 47000, "richesse_initiale": 890000, "capacite": 110000, "stabilite": 0.56, "militarisme": 0.28, "arcana": 0.44, "ouverture": 0.62, "mobilite": 0.68, "production": {"obsidienne": 1.0, "vergers": 0.71, "teintures": 0.57}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.06, "argile": 0.16, "calcaire": 0.04, "basalte": 0.74}, "fertilite": 0.81, "eau": {"fleuves": 0, "nappes": 0.66, "cotes": true}, "relief": {"plaine": 0.22, "colline": 0.4, "montagne": 0.38}, "mineraux": [{"id": "fer", "abondance": 0.27, "accessibilite": 0.29, "reserve_annees": 190}, {"id": "sel", "abondance": 0.43, "accessibilite": 0.69, "reserve_annees": 1500}, {"id": "soufre", "abondance": 0.84, "accessibilite": 0.58, "reserve_annees": 410}], "volcanisme": 0.79, "risques": {"seisme": 0.58, "eruption": 0.67, "secheresse": 0.31, "inondation": 0.32}}},
+    {"id": "pentes-vermeilles", "nom": "Pentes Vermeilles", "ressource": "ponces", "art": "sorcellerie", "territory_share": 0.02, "population_initiale": 43000, "richesse_initiale": 860000, "capacite": 105000, "stabilite": 0.54, "militarisme": 0.29, "arcana": 0.46, "ouverture": 0.61, "mobilite": 0.66, "production": {"ponces": 1.0, "teintures": 0.72, "vergers": 0.54}, "geologie": {"_doc": "fertilite 0-1; sols/relief somme 1; reserve_annees finie.", "sols": {"limon": 0.08, "argile": 0.14, "calcaire": 0.06, "basalte": 0.72}, "fertilite": 0.79, "eau": {"fleuves": 0, "nappes": 0.59, "cotes": true}, "relief": {"plaine": 0.24, "colline": 0.33, "montagne": 0.43}, "mineraux": [{"id": "fer", "abondance": 0.24, "accessibilite": 0.28, "reserve_annees": 170}, {"id": "sel", "abondance": 0.41, "accessibilite": 0.66, "reserve_annees": 1400}, {"id": "soufre", "abondance": 0.88, "accessibilite": 0.6, "reserve_annees": 390}], "volcanisme": 0.83, "risques": {"seisme": 0.61, "eruption": 0.7, "secheresse": 0.36, "inondation": 0.27}}}
+  ],
+  "factions": [
+    {
+      "id": "nomades",
+      "nom": "Nomades des steppes",
+      "mobile": true,
+      "territoire": null,
+      "couloirs_de_raid": ["cols-du-milieu"],
+      "mobilite": 0.92,
+      "agressivite": 0.58,
+      "regions_visitees": ["plaines", "empire", "runiques", "forets", "ports", "ordres-frontiere", "cites-califat"]
+    },
+    {
+      "id": "chevaucheurs-condors",
+      "nom": "Chevaucheurs de condors",
+      "mobile": true,
+      "territoire": "condors",
+      "couloirs_de_raid": [],
+      "mobilite": 0.91,
+      "agressivite": 0.22,
+      "regions_visitees": ["condors", "desert", "cites-califat"]
+    },
+    {
+      "id": "tisserrands",
+      "nom": "Réseaux tisserrands",
+      "mobile": true,
+      "territoire": "diaspora",
+      "couloirs_de_raid": ["cols-du-milieu"],
+      "mobilite": 0.72,
+      "agressivite": 0.71,
+      "regions_visitees": ["diaspora", "empire", "plaines", "runiques", "ports"]
+    },
+    {
+      "id": "veilleurs-volcans",
+      "nom": "Veilleurs des Caldeiras",
+      "mobile": true,
+      "territoire": "archipel-brulant",
+      "couloirs_de_raid": [],
+      "mobilite": 0.64,
+      "agressivite": 0.15,
+      "regions_visitees": ["archipel-brulant", "thalmes-cendres", "pentes-vermeilles", "ports", "cites-califat"]
+    }
+  ],
+  "routes": [
+    {"id": "route-nord", "de": "empire", "vers": "runiques", "capacite": 18500, "risque": 0.11},
+    {"id": "route-foires", "de": "empire", "vers": "plaines", "capacite": 15400, "risque": 0.1},
+    {"id": "route-arcanes", "de": "empire", "vers": "citadelle", "capacite": 11000, "risque": 0.13},
+    {"id": "route-archives", "de": "empire", "vers": "silencium", "capacite": 7100, "risque": 0.2},
+    {"id": "route-clans", "de": "runiques", "vers": "clans-runiques", "capacite": 9000, "risque": 0.16},
+    {"id": "route-bois", "de": "runiques", "vers": "forets", "capacite": 9800, "risque": 0.15},
+    {"id": "route-cotiere", "de": "plaines", "vers": "ports", "capacite": 17300, "risque": 0.12},
+    {"id": "route-desert", "de": "ports", "vers": "desert", "capacite": 15800, "risque": 0.17},
+    {"id": "route-califat", "de": "desert", "vers": "cites-califat", "capacite": 14900, "risque": 0.13},
+    {"id": "route-ciel-1", "de": "desert", "vers": "condors", "capacite": 3600, "risque": 0.27},
+    {"id": "route-ciel-2", "de": "cites-califat", "vers": "condors", "capacite": 4200, "risque": 0.19},
+    {"id": "route-frontiere", "de": "plaines", "vers": "ordres-frontiere", "capacite": 7600, "risque": 0.21},
+    {"id": "route-fils-1", "de": "diaspora", "vers": "ports", "capacite": 6900, "risque": 0.3},
+    {"id": "route-fils-2", "de": "diaspora", "vers": "empire", "capacite": 8200, "risque": 0.26},
+    {"id": "route-fluviale-1", "de": "ligue-fluviale", "vers": "royaume-riviere", "capacite": 19600, "risque": 0.09},
+    {"id": "route-fluviale-2", "de": "ligue-fluviale", "vers": "plaines", "capacite": 16500, "risque": 0.12},
+    {"id": "route-charte", "de": "federation-monastique", "vers": "ligue-fluviale", "capacite": 11200, "risque": 0.11},
+    {"id": "route-remonte", "de": "confederation-cavaliere", "vers": "plaines", "capacite": 10100, "risque": 0.18},
+    {"id": "route-greniers", "de": "royaume-riviere", "vers": "empire", "capacite": 12300, "risque": 0.14},
+    {"id": "route-insulaire-1", "de": "ports", "vers": "archipel-brulant", "capacite": 4300, "risque": 0.38},
+    {"id": "route-insulaire-2", "de": "ports", "vers": "thalmes-cendres", "capacite": 3700, "risque": 0.42},
+    {"id": "route-insulaire-3", "de": "cites-califat", "vers": "pentes-vermeilles", "capacite": 3300, "risque": 0.41},
+    {"id": "route-iles-chaines", "de": "archipel-brulant", "vers": "thalmes-cendres", "capacite": 2600, "risque": 0.35},
+    {"id": "route-iles-chaines-2", "de": "thalmes-cendres", "vers": "pentes-vermeilles", "capacite": 2400, "risque": 0.37}
+  ],
+  "lieux": [
+    {"id": "cols-du-milieu", "nom": "Chaine des cols du milieu", "type": "corridor", "relie": ["empire", "runiques", "plaines"]},
+    {"id": "darse-argent", "nom": "Darse d'Argent", "type": "port", "relie": ["ports"]},
+    {"id": "observatoires-azra", "nom": "Observatoires d'Azra", "type": "citadelle", "relie": ["desert", "cites-califat"]},
+    {"id": "plateau-des-airs", "nom": "Plateau des Airs", "type": "plateau", "relie": ["condors", "desert"]},
+    {"id": "caldeira-des-guetteurs", "nom": "Caldeira des Guetteurs", "type": "volcan", "relie": ["archipel-brulant", "thalmes-cendres"]},
+    {"id": "port-ponce", "nom": "Port de la Ponce Noire", "type": "port", "relie": ["archipel-brulant", "pentes-vermeilles"]},
+    {"id": "thermes-des-soufres", "nom": "Thermes des Soufres", "type": "source", "relie": ["thalmes-cendres"]}
+  ],
+  "personnages": [
+    {"id": "corben", "nom": "Corben", "role": "chroniqueur itinerant"},
+    {"id": "oryne", "nom": "Oryne", "role": "matriarche de Silencium"},
+    {"id": "marud", "nom": "Marud", "role": "chancelier imperial"}
+  ],
+  "creatures": [
+    {"id": "dragon", "nom": "Dragon", "bestiaire_id": "dragon", "regions": ["desert", "empire"], "usages": ["presage", "bataille"]},
+    {"id": "griffon", "nom": "Griffon", "bestiaire_id": "griffon", "regions": ["forets", "ordres-frontiere"], "usages": ["chasse", "reconnaissance"]},
+    {"id": "wyverne", "nom": "Wyverne", "bestiaire_id": "wyverne", "regions": ["cols-du-milieu"], "usages": ["nid-sur-les-cols", "attaque-de-caravane", "chasse-rituelle"]},
+    {"id": "condor-geant", "nom": "Condor geant migrateur", "bestiaire_id": "condor_geant_migrateur", "regions": ["plateau-des-airs"], "usages": ["eclairage-aerien", "reconnaissance"]},
+    {"id": "triton", "nom": "Triton de port", "bestiaire_id": "triton_de_port", "regions": ["darse-argent"], "usages": ["blocus", "commando"]},
+    {"id": "ratopied", "nom": "Ratopied", "bestiaire_id": "ratopied_taupe_geante", "regions": ["runiques"], "usages": ["mine", "eboulement"]},
+    {"id": "golem-runique", "nom": "Golem runique", "bestiaire_id": "golem_runique", "regions": ["runiques", "clans-runiques"], "usages": ["defense", "siege"]},
+    {"id": "zombie-fils", "nom": "Zombie tisserrand", "bestiaire_id": "zombie_tisserrand", "regions": ["diaspora", "plaines"], "usages": ["terreur", "assaut"]}
+  ],
+  "chronologie_base": [
+    {
+      "id": "guerre-eloquence",
+      "year": -4228,
+      "type": "guerre",
+      "titre": "Guerres de l'Eloquence",
+      "cause": "Les colleges de Silencium refusent les dimes imperiales sur les archives.",
+      "consequence": "Silencium perd ses ecoles ouvertes et bascule vers des scriptoria clandestins.",
+      "region": "silencium",
+      "regions": ["silencium", "empire", "diaspora"],
+      "factions": ["tisserrands"],
+      "macro": true,
+      "amplitude": 81
+    },
+    {
+      "id": "parricide-eloquence",
+      "year": -4194,
+      "type": "extermination",
+      "titre": "Nuit des Pupitres Brises",
+      "cause": "Des cellules infiltrent les listes d'heritiers eloquents.",
+      "consequence": "Les maitres eloquents sont disperses, les survivants fuient vers les plaines.",
+      "region": "silencium",
+      "regions": ["silencium", "diaspora", "plaines"],
+      "factions": ["tisserrands"],
+      "creatures": ["zombie-fils"],
+      "macro": true,
+      "amplitude": 72
+    },
+    {
+      "id": "guerre-fils-1",
+      "year": -1994,
+      "type": "guerre",
+      "titre": "Premiere Guerre Tisserrande",
+      "cause": "Les denonciations confirment l'infiltration des routes de peage.",
+      "consequence": "La coalition ouvre un front continu des cols vers les plaines.",
+      "region": "plaines",
+      "regions": ["plaines", "empire", "runiques", "ports"],
+      "factions": ["tisserrands", "nomades"],
+      "creatures": ["zombie-fils"],
+      "macro": true,
+      "amplitude": 88
+    },
+    {
+      "id": "guerre-fils-2",
+      "year": -12,
+      "type": "guerre",
+      "titre": "Secondes Guerres Tisserrandes",
+      "cause": "Le clerge imperial est perce par des rangs et des relais occultes.",
+      "consequence": "Le centre survit mais les provinces imposent des chartes d'autonomie armee.",
+      "region": "empire",
+      "regions": ["empire", "diaspora", "runiques", "forets", "ordres-frontiere"],
+      "factions": ["tisserrands"],
+      "creatures": ["zombie-fils"],
+      "macro": true,
+      "amplitude": 84
+    },
+    {
+      "id": "table-astrale",
+      "year": -3170,
+      "type": "invention",
+      "titre": "Table astrale d'Ilyar",
+      "cause": "Les observatoires unifient leurs ephemerides et reduisent les erreurs de route.",
+      "consequence": "Les caravanes gagnent en rendement et le Calif prend l'avantage diplomatique.",
+      "region": "cites-califat",
+      "regions": ["cites-califat", "desert", "ports"],
+      "factions": ["chevaucheurs-condors"],
+      "creatures": ["condor-geant"],
+      "macro": true,
+      "amplitude": 38
+    },
+    {
+      "id": "concorde-ciel",
+      "year": -1542,
+      "type": "alliance",
+      "titre": "Concorde du Ciel Voile",
+      "cause": "Le pacte defensif entre condors et califat est ratifie.",
+      "consequence": "Le renseignement aerien devient decisif sur les fronts desertiques.",
+      "region": "condors",
+      "regions": ["condors", "desert", "cites-califat"],
+      "factions": ["chevaucheurs-condors"],
+      "creatures": ["condor-geant"],
+      "lieu": "plateau-des-airs",
+      "macro": true,
+      "amplitude": 36
+    },
+    {
+      "id": "raid-cols",
+      "year": -2250,
+      "type": "rancon",
+      "titre": "Rancon des Cols du Milieu",
+      "cause": "Les hardes mobiles frappent les routes lentes du corridor central.",
+      "consequence": "Les puissances paient ou reforment leurs escortes selon les saisons.",
+      "region": "empire",
+      "regions": ["empire", "plaines", "runiques"],
+      "factions": ["nomades"],
+      "creatures": ["wyverne"],
+      "lieu": "cols-du-milieu",
+      "amplitude": 30
+    },
+    {
+      "id": "raid-frontiere",
+      "year": -970,
+      "type": "raid-nomade",
+      "titre": "Raid du Col aux Treize Tours",
+      "cause": "Les relais frontaliers restent disperses apres une secheresse.",
+      "consequence": "Les marches locales imposent de nouvelles milices de route.",
+      "region": "ordres-frontiere",
+      "regions": ["ordres-frontiere", "plaines", "runiques"],
+      "factions": ["nomades"],
+      "creatures": ["wyverne"],
+      "lieu": "cols-du-milieu",
+      "amplitude": 29
+    },
+    {
+      "id": "rancon-foires",
+      "year": -130,
+      "type": "rancon",
+      "titre": "Rancon des Foires de Vael",
+      "cause": "Les convois de betail restent sous-proteges apres la moisson.",
+      "consequence": "Les foires changent de calendrier et renforcent les postes de veille.",
+      "region": "plaines",
+      "regions": ["plaines", "ports", "empire"],
+      "factions": ["nomades"],
+      "amplitude": 27
+    },
+    {
+      "id": "blocus-kheyr",
+      "year": -2410,
+      "type": "blocus",
+      "titre": "Blocus des Tritons de Kheyr",
+      "cause": "Les capitaines taxent les armes runiques et arment des commandos marins.",
+      "consequence": "Quatre saisons de famine importee frappent les rivages de l'est.",
+      "region": "ports",
+      "regions": ["ports", "empire", "plaines"],
+      "creatures": ["triton"],
+      "lieu": "darse-argent",
+      "macro": true,
+      "amplitude": 44
+    },
+    {
+      "id": "greve-ratopieds",
+      "year": -3030,
+      "type": "greve",
+      "titre": "Greve des Ratopieds de Gahr",
+      "cause": "Les galeries profondes manquent de renforts et les foreurs cessent d'ouvrir.",
+      "consequence": "Le prix du fer explose dans les plaines et les cites.",
+      "region": "runiques",
+      "regions": ["runiques", "clans-runiques"],
+      "creatures": ["ratopied"],
+      "amplitude": 25
+    },
+    {
+      "id": "revolte-golems",
+      "year": -2790,
+      "type": "revolte",
+      "titre": "Revolte des Ateliers-Golems",
+      "cause": "Des gravures contradictoires brisent la chaine de commandement des forges.",
+      "consequence": "Les clans perdent des ateliers et verrouillent les archives runiques.",
+      "region": "clans-runiques",
+      "regions": ["clans-runiques", "runiques"],
+      "creatures": ["golem-runique"],
+      "amplitude": 32
+    },
+    {
+      "id": "marche-zombies",
+      "year": -2030,
+      "type": "terreur",
+      "titre": "Marche des Zombies Tisserrands",
+      "cause": "Des ateliers clandestins alimentent des marionnettes energiques sur trois fronts.",
+      "consequence": "Les bourgs evacuent, les recoltes sont laissees sur pied.",
+      "region": "plaines",
+      "regions": ["plaines", "empire", "diaspora"],
+      "factions": ["tisserrands"],
+      "creatures": ["zombie-fils"],
+      "amplitude": 40
+    },
+    {
+      "id": "attaque-convois",
+      "year": -1120,
+      "type": "attaque",
+      "titre": "Attaque des Nids de Wyvernes",
+      "cause": "Des couvees instables sont detournees vers les caravanes de sel.",
+      "consequence": "Les routes maritimes prennent la main sur les routes de col.",
+      "region": "ports",
+      "regions": ["ports", "plaines"],
+      "creatures": ["wyverne", "triton"],
+      "lieu": "cols-du-milieu",
+      "amplitude": 34
+    },
+    {
+      "id": "comete-sel",
+      "year": -90,
+      "type": "epiphanie",
+      "titre": "Comete des Dragons de Sel",
+      "cause": "Un alignement rarissime declenche des migrations draconiques au-dessus des dunes.",
+      "consequence": "Les observatoires fondent des protocoles de veille celeste durables.",
+      "region": "desert",
+      "regions": ["desert", "cites-califat"],
+      "creatures": ["dragon"],
+      "lieu": "observatoires-azra",
+      "amplitude": 21
+    },
+    {
+      "id": "charte-fluviale",
+      "year": -1680,
+      "type": "marche",
+      "titre": "Charte des Entreposes Fluviales",
+      "cause": "Les cites de rive unifient peages, entrepots et lettres de change.",
+      "consequence": "La ligue fluviale capte le transit des grains et impose ses tarifs.",
+      "region": "ligue-fluviale",
+      "regions": ["ligue-fluviale", "royaume-riviere", "empire", "ports"],
+      "macro": true,
+      "amplitude": 49
+    },
+    {
+      "id": "concile-remonte",
+      "year": -1220,
+      "type": "alliance",
+      "titre": "Concorde de la Remonte",
+      "cause": "Les cavaliers des plaines troquent razzias contre contrats de remonte.",
+      "consequence": "La confederation passe de pillage saisonnier a diplomatie armee.",
+      "region": "confederation-cavaliere",
+      "regions": ["confederation-cavaliere", "plaines", "ordres-frontiere"],
+      "macro": true,
+      "amplitude": 45
+    },
+    {
+      "id": "peages-citadelle",
+      "year": -1180,
+      "type": "blocus",
+      "titre": "Crise des Peages de la Haute-Citadelle",
+      "cause": "Les passages d'archives sont surtaxes apres une serie de detournements de convois.",
+      "consequence": "Les maisons marchandes contournent les relais de cote, les revenus locaux chutent et les ateliers reduisent leurs salaires.",
+      "region": "citadelle",
+      "regions": ["citadelle", "empire", "ports", "silencium"],
+      "macro": true,
+      "amplitude": 52
+    },
+    {
+      "id": "grande-eruption-iles",
+      "year": -640,
+      "type": "eruption",
+      "titre": "Grande Eruption de la Caldeira des Guetteurs",
+      "cause": "La chambre magmatique rompt, les terrasses sont recouvertes de cendres et de ponces.",
+      "consequence": "Une saison de recoltes est perdue, un port est enseveli et les familles migrent vers les quais du continent.",
+      "region": "archipel-brulant",
+      "regions": ["archipel-brulant", "thalmes-cendres", "pentes-vermeilles", "ports"],
+      "factions": ["veilleurs-volcans"],
+      "lieu": "caldeira-des-guetteurs",
+      "macro": true,
+      "amplitude": 68
+    },
+    {
+      "id": "epuisement-fer-nord",
+      "year": -320,
+      "type": "epuisement-minier",
+      "titre": "Fermeture des Forges de Trelk",
+      "cause": "Le principal filon ferrifere du nord tombe sous le seuil exploitable.",
+      "consequence": "Les ateliers ferment, les mineurs quittent les vallons et se replient vers les ports du continent.",
+      "region": "runiques",
+      "regions": ["runiques", "clans-runiques", "ports", "ligue-fluviale"],
+      "macro": true,
+      "amplitude": 71
+    }
+  ]
+}

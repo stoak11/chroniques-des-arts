@@ -1,0 +1,20 @@
+{
+  "_doc": "Prompts des planches du livre RPG. Le style vient du LoRA entraîné sur les gravures maison (GRV_CDX), pas du prompt : on décrit donc le SUJET, jamais le style. Poids mesuré optimum : 1,2.",
+  "scale": 1.2,
+  "width": 1448,
+  "height": 2048,
+  "planches": [
+    {"id": "frontispice", "prompt": "a dead god's body forming a continent, mountains as bones, rivers as veins, glowing currents under the crust, eight hooded pilgrims with carved staffs walking across it, dense starry sky, seen from above"},
+    {"id": "classe-pretre-lumineux", "prompt": "a priest in a tall rayed mitre holding a burning candle, heavy embroidered cope, scale armour under the cloth, stern weathered face, bust view"},
+    {"id": "classe-sorcier", "prompt": "a sorcerer with a hood, a leather mask pushed up on the forehead, gloved hands holding a rolled parchment and a faceted crystal, a necklace of sealed scrolls, bust view"},
+    {"id": "classe-druidon-naturel", "prompt": "a druid with an antlered headdress and a cloak of bark and moss standing among tall ancient trees, both hands open, mist between the trunks"},
+    {"id": "classe-maitre-runique", "prompt": "a runesmith at a forge holding a hammer and a chisel, leather apron, soot on the face, a half-carved stone tablet beside him, bust view"},
+    {"id": "creature-wyverne", "prompt": "a mountain wyvern perched on a rocky pinnacle, membranous wings spread wide, long barbed tail coiled, jaws open, two tiny human figures below for scale, peaks and low clouds behind"},
+    {"id": "creature-golem-runique", "prompt": "a rune-carved stone golem standing in a mine gallery, miners kneeling around it with lamps, timber props, ore carts"},
+    {"id": "creature-condor", "prompt": "a giant condor carrying a rider circling above a caravan of camels crossing a desert, long shadows, heat haze"},
+    {"id": "creature-zombie-tisserrand", "prompt": "a shambling corpse bound in taut black threads, pale eyes, farm tools still in its hands, a broken village gate behind it, crows above"},
+    {"id": "scene-marche", "prompt": "a market square at dawn, a cracked church bell in a squat tower, crowd of porters and monks with scales, banners hanging between facades, two children watching from a doorway"},
+    {"id": "adversaire-chevalier-lumineux", "prompt": "a knight of the radiant orders in plate armour and a white surcoat, a sunburst emblem on the chest, closed helm under the arm, sword point down, bust view"},
+    {"id": "adversaire-lieutenant-tisserrand", "prompt": "a slender man in a merchant's coat with a thin black thread coiled around one wrist, a ledger under his arm, an empty smile, bust view"}
+  ]
+}

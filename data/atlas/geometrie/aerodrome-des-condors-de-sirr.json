@@ -1,0 +1,203 @@
+{
+  "id": "aerodrome-des-condors-de-sirr",
+  "titre": "AÉRODROME DES CONDORS DE SIRR",
+  "sous_titre": "Plan de Aérodrome des Condors de Sirr",
+  "figure": "Pl. 30",
+  "seed": 67430,
+  "echelle_denom": 13000,
+  "monde": {
+    "lon": 7.1655,
+    "lat": 47.35,
+    "systeme": "coordonnees-monde v1"
+  },
+  "rayon_m": 420,
+  "densite_ceintures": [
+    0.64,
+    0.47,
+    0.24
+  ],
+  "riviere": {
+    "azimut_deg": 250,
+    "largeur_m": 36,
+    "nom": "le Fleuve de Sel"
+  },
+  "enceintes": [
+    {
+      "nom": "Noyau",
+      "r": 151,
+      "tours": 17,
+      "portes": [
+        18,
+        102,
+        192,
+        278
+      ],
+      "hachure_mm": 0.82
+    },
+    {
+      "nom": "Ville close",
+      "r": 289,
+      "tours": 22,
+      "portes": [
+        46,
+        134,
+        224,
+        314
+      ],
+      "hachure_mm": 1.08
+    },
+    {
+      "nom": "Faubourgs",
+      "r": 420,
+      "tours": 10,
+      "portes": [
+        8,
+        74,
+        152,
+        236,
+        310
+      ],
+      "hachure_mm": 1.42
+    }
+  ],
+  "toponymes": {
+    "quartiers": [
+      {
+        "nom": "Faubourg des Veilleurs",
+        "angle": 1,
+        "r": 199,
+        "importance": 10,
+        "anchor": {
+          "x": 198.97,
+          "y": 3.47,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Halles",
+        "angle": 81,
+        "r": 263,
+        "importance": 9,
+        "anchor": {
+          "x": 41.14,
+          "y": 259.76,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Grange Des Harnais",
+        "angle": 178,
+        "r": 328,
+        "importance": 8,
+        "anchor": {
+          "x": -327.8,
+          "y": 11.45,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Nid Du Guet-Sud",
+        "angle": 271,
+        "r": 393,
+        "importance": 7,
+        "anchor": {
+          "x": 6.86,
+          "y": -392.94,
+          "angle": 0
+        }
+      }
+    ],
+    "remarquables": [
+      {
+        "nom": "Rampe Des Vents",
+        "angle": 330,
+        "r": 219,
+        "importance": 9,
+        "anchor": {
+          "x": 189.66,
+          "y": -109.5,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Tour de Guet",
+        "angle": 80,
+        "r": 124,
+        "importance": 8,
+        "anchor": {
+          "x": 21.53,
+          "y": 122.12,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Temple Civil",
+        "angle": 190,
+        "r": 149,
+        "importance": 7,
+        "anchor": {
+          "x": -146.74,
+          "y": -25.87,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Grange Des Harnais",
+        "angle": 300,
+        "r": 137,
+        "importance": 6,
+        "anchor": {
+          "x": 68.5,
+          "y": -118.65,
+          "angle": 0
+        }
+      }
+    ],
+    "portes": [
+      {
+        "nom": "Porte des Halles",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Étendards",
+        "importance": 5
+      },
+      {
+        "nom": "Porte du Couchant",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Pont",
+        "importance": 6
+      },
+      {
+        "nom": "Porte du Nord",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Pèlerins",
+        "importance": 4
+      },
+      {
+        "nom": "Porte de la Rivière",
+        "importance": 6
+      },
+      {
+        "nom": "Porte Neuve",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Forges",
+        "importance": 4
+      },
+      {
+        "nom": "Porte de l'Aube",
+        "importance": 6
+      }
+    ]
+  },
+  "geologie": {
+    "type": "montagne",
+    "accident": "falaise"
+  }
+}

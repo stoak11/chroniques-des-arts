@@ -1,0 +1,236 @@
+{
+  "id": "citadelle-des-sorciers",
+  "titre": "CITADELDES SORCIERS",
+  "sous_titre": "Plan de La Citadelle des Sorciers",
+  "figure": "Pl. 98",
+  "seed": 71188,
+  "echelle_denom": 13000,
+  "monde": {
+    "lon": 4.0375,
+    "lat": 46.12,
+    "systeme": "coordonnees-monde v1"
+  },
+  "rayon_m": 636,
+  "densite_ceintures": [
+    0.7,
+    0.53,
+    0.33
+  ],
+  "riviere": {
+    "azimut_deg": 168,
+    "largeur_m": 72,
+    "nom": "Canal de la Darse"
+  },
+  "enceintes": [
+    {
+      "nom": "Noyau",
+      "r": 228,
+      "tours": 28,
+      "portes": [
+        18,
+        102,
+        192,
+        278
+      ],
+      "hachure_mm": 0.82
+    },
+    {
+      "nom": "Ville close",
+      "r": 438,
+      "tours": 38,
+      "portes": [
+        46,
+        134,
+        224,
+        314
+      ],
+      "hachure_mm": 1.08
+    },
+    {
+      "nom": "Faubourgs",
+      "r": 636,
+      "tours": 17,
+      "portes": [
+        8,
+        74,
+        152,
+        236,
+        310
+      ],
+      "hachure_mm": 1.42
+    }
+  ],
+  "toponymes": {
+    "quartiers": [
+      {
+        "nom": "Rempart Neuf",
+        "angle": 3,
+        "r": 301,
+        "importance": 10,
+        "anchor": {
+          "x": 300.59,
+          "y": 15.75,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Quartier du Port",
+        "angle": 53,
+        "r": 360,
+        "importance": 9,
+        "anchor": {
+          "x": 216.65,
+          "y": 287.51,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Quais de Copie",
+        "angle": 123,
+        "r": 418,
+        "importance": 8,
+        "anchor": {
+          "x": -227.66,
+          "y": 350.56,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Bibliothèque De Parchemins",
+        "angle": 172,
+        "r": 477,
+        "importance": 7,
+        "anchor": {
+          "x": -472.36,
+          "y": 66.39,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Duels D'Arbitrage",
+        "angle": 243,
+        "r": 536,
+        "importance": 6,
+        "anchor": {
+          "x": -243.34,
+          "y": -477.58,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Marches",
+        "angle": 309,
+        "r": 595,
+        "importance": 5,
+        "anchor": {
+          "x": 374.45,
+          "y": -462.4,
+          "angle": 0
+        }
+      }
+    ],
+    "remarquables": [
+      {
+        "nom": "Marché Des Sorts",
+        "angle": 84,
+        "r": 319,
+        "importance": 9,
+        "anchor": {
+          "x": 33.34,
+          "y": 317.25,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Grand Portique",
+        "angle": 352,
+        "r": 238,
+        "importance": 8,
+        "anchor": {
+          "x": 235.68,
+          "y": -33.12,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Place des Lanternes",
+        "angle": 260,
+        "r": 273,
+        "importance": 7,
+        "anchor": {
+          "x": -47.41,
+          "y": -268.85,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Bibliothèque De Parchemins",
+        "angle": 168,
+        "r": 280,
+        "importance": 6,
+        "anchor": {
+          "x": -273.88,
+          "y": 58.22,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Tour de Guet",
+        "angle": 76,
+        "r": 204,
+        "importance": 5,
+        "anchor": {
+          "x": 49.35,
+          "y": 197.94,
+          "angle": 0
+        }
+      }
+    ],
+    "portes": [
+      {
+        "nom": "Porte des Halles",
+        "importance": 6
+      },
+      {
+        "nom": "Porte de l'Aube",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Pèlerins",
+        "importance": 4
+      },
+      {
+        "nom": "Porte de la Rivière",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Étendards",
+        "importance": 5
+      },
+      {
+        "nom": "Porte Neuve",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Nord",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Forges",
+        "importance": 5
+      },
+      {
+        "nom": "Porte du Pont",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Couchant",
+        "importance": 6
+      }
+    ]
+  },
+  "geologie": {
+    "type": "montagne",
+    "accident": "falaise"
+  }
+}

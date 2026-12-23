@@ -1,0 +1,122 @@
+{
+  "timeline": [
+    {
+      "era": "Âge Mythique",
+      "year": -5000,
+      "year_label": "Avant les Chroniques",
+      "events": [
+        {
+          "type": "creation",
+          "title": "Le Parricide Fondateur",
+          "description": "Un groupe de dieux, par ennui et curiosité, tue l'un des leurs. De son corps, ils forgent la planète.",
+          "actors": ["Dieux"],
+          "impact": "cosmogonie",
+          "affected_peoples": ["tous"]
+        },
+        {
+          "type": "instruction",
+          "title": "L'Instruction des 8 Prophètes",
+          "description": "Les dieux instruisent 8 humains originels dans la manipulation de l'énergie divine. Uniquement la technique, pas la cosmogonie.",
+          "actors": ["Dieux", "8 Prophètes"],
+          "impact": "foundation",
+          "affected_peoples": ["tous"]
+        },
+        {
+          "type": "divergence",
+          "title": "La Divergence des Tribus",
+          "description": "Les 8 prophètes retournent dans leurs tribus. 5 collaborent (Lumineux, Sorcier, Runique, Astrologue, Éloquence), 3 partent seuls (Tserand, Sanguinaire, Rêveur Naturel).",
+          "actors": ["8 Prophètes"],
+          "impact": "geopolitical",
+          "affected_peoples": ["Lumineux", "Sorcellerie", "Naturel", "Runique", "Sang", "Astrologie", "Tisserrand", "Éloquence"]
+        },
+        {
+          "type": "war",
+          "title": "Les Guerres de l'Éloquence",
+          "description": "Tserand tente de convaincre les autres prophètes de le rejoindre. Échec. Guerre ouverte entre prophètes. Extermination mutuelle. L'Art de l'Éloquence disparaît. Tserand fait semblant de mourir et se cache. Le prophète sorcier transfère sa conscience dans des artefacts.",
+          "actors": ["Tserand", "Prophètes", "Prophète Sorcier"],
+          "impact": "cataclysmic",
+          "affected_peoples": ["tous"],
+          "casualties": "Tous les prophètes sauf Tserand (censé mort) et le prophète sorcier (conscience dans des artefacts)"
+        }
+      ]
+    },
+    {
+      "era": "Âge Antique",
+      "year": -2000,
+      "year_label": "Ère des Cités",
+      "events": [
+        {
+          "type": "expansion",
+          "title": "Expansion de l'Empire Lumineux",
+          "description": "L'Empire Lumineux s'étend. Conquête des territoires voisins. Élevages de wyvernes établis.",
+          "actors": ["Empire Lumineux"],
+          "impact": "territorial",
+          "affected_peoples": ["Lumineux", "Naturel"]
+        },
+        {
+          "type": "conflict",
+          "title": "Le Conflit avec les Naturels",
+          "description": "L'Empire Lumineux massacre les peuples de l'Art Naturel et détruit leurs forêts. Des forêts entières sont rasées — les ancêtres fusionnés sont perdus à jamais.",
+          "actors": ["Empire Lumineux", "Naturel"],
+          "impact": "genocide",
+          "affected_peoples": ["Naturel", "Lumineux"]
+        },
+        {
+          "type": "treaty",
+          "title": "Le Traité des Réserves",
+          "description": "Un traité est signé : les peuples de l'Art Naturel sont protégés dans des réserves au sein de l'Empire. Protection et humiliation.",
+          "actors": ["Empire Lumineux", "Naturel"],
+          "impact": "political",
+          "affected_peoples": ["Naturel", "Lumineux"]
+        },
+        {
+          "type": "war",
+          "title": "Les Premières Guerres Tisserrandes",
+          "description": "Tserand active son réseau de Tisserrands pour la première fois. Tentative de conquête ouverte du monde. Une coalition de nations se forme et le défait. Le royaume Tisserrand est annihilé. L'art Tisserrand est interdit, ostracisé. Diaspora des Tisserrands. Tout le monde pense Tserand mort.",
+          "actors": ["Tserand", "Tisserrands", "Coalition"],
+          "impact": "cataclysmic",
+          "affected_peoples": ["Tisserrand", "Lumineux", "Runique", "Astrologie", "Sang"]
+        },
+        {
+          "type": "law",
+          "title": "L'Interdiction Tisserrande",
+          "description": "Après la défaite, l'Art Tisserrand est formellement interdit. Les Tisserrands sont traqués. Diaspora. La plupart des gens pensent que les Tisserrands ont tous été tués.",
+          "actors": ["Coalition", "Tisserrands"],
+          "impact": "political",
+          "affected_peoples": ["Tisserrand"]
+        }
+      ]
+    },
+    {
+      "era": "Moyen-Âge",
+      "year": 0,
+      "year_label": "Début des Chroniques",
+      "events": [
+        {
+          "type": "infiltration",
+          "title": "L'Infiltration Tisserrande de l'Empire Lumineux",
+          "description": "Depuis des décennies, les Tisserrands infiltrés l'Empire Lumineux. Une partie du clergé est corrompue — soit directement Tisserrand, soit contrôlée. Les messes sont détournées. L'énergie noire se développe.",
+          "actors": ["Tisserrands", "Clergé Lumineux"],
+          "impact": "insidious",
+          "affected_peoples": ["Lumineux", "Tisserrand"]
+        },
+        {
+          "type": "war",
+          "title": "La Guerre Civile Lumineuse",
+          "description": "L'Empire Lumineux s'effondre en guerre civile : loyalistes Tisserrands vs rebelles. Villes entières contrôlées par l'énergie noire. L'Empire du Mal se constitue.",
+          "actors": ["Loyalistes", "Rebelles", "Tisserrands"],
+          "impact": "civil_war",
+          "affected_peoples": ["Lumineux", "Tisserrand"]
+        },
+        {
+          "type": "war",
+          "title": "Les Secondes Guerres Tisserrandes — L'Intrigue Principale",
+          "description": "Tserand se révèle comme Sauron. La fille devient reine. La coalition se forme difficilement. Les 6 arts combinés créent des troupes d'élite. Le garçon retrouve l'Art de l'Éloquence. Bataille finale : le garçon tue la fille et Tserand. Victoire creuse.",
+          "actors": ["Tserand", "La Fille", "Le Garçon", "Coalition"],
+          "impact": "apocalyptic",
+          "affected_peoples": ["tous"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": "port-franc-de-la-darse",
+  "titre": "PORT FRANC DE DARSE",
+  "sous_titre": "Plan de Port franc de la Darse",
+  "figure": "Pl. 62",
+  "seed": 51262,
+  "echelle_denom": 13000,
+  "monde": {
+    "lon": 3.553,
+    "lat": 45.24,
+    "systeme": "coordonnees-monde v1"
+  },
+  "rayon_m": 555,
+  "densite_ceintures": [
+    0.64,
+    0.53,
+    0.33
+  ],
+  "riviere": {
+    "azimut_deg": 82,
+    "largeur_m": 70,
+    "nom": "Canal de la Darse"
+  },
+  "enceintes": [
+    {
+      "nom": "Noyau",
+      "r": 199,
+      "tours": 25,
+      "portes": [
+        18,
+        102,
+        192,
+        278
+      ],
+      "hachure_mm": 0.82
+    },
+    {
+      "nom": "Ville close",
+      "r": 382,
+      "tours": 34,
+      "portes": [
+        46,
+        134,
+        224,
+        314
+      ],
+      "hachure_mm": 1.08
+    },
+    {
+      "nom": "Faubourgs",
+      "r": 555,
+      "tours": 15,
+      "portes": [
+        8,
+        74,
+        152,
+        236,
+        310
+      ],
+      "hachure_mm": 1.42
+    }
+  ],
+  "toponymes": {
+    "quartiers": [
+      {
+        "nom": "Bassin Des Tritons",
+        "angle": 2,
+        "r": 263,
+        "importance": 10,
+        "anchor": {
+          "x": 262.84,
+          "y": 9.18,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Halles",
+        "angle": 70,
+        "r": 327,
+        "importance": 9,
+        "anchor": {
+          "x": 111.84,
+          "y": 307.28,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Rempart Neuf",
+        "angle": 137,
+        "r": 391,
+        "importance": 8,
+        "anchor": {
+          "x": -285.96,
+          "y": 266.66,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Faubourg des Veilleurs",
+        "angle": 217,
+        "r": 455,
+        "importance": 7,
+        "anchor": {
+          "x": -363.38,
+          "y": -273.83,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Halle Des Courtiers",
+        "angle": 294,
+        "r": 519,
+        "importance": 6,
+        "anchor": {
+          "x": 211.1,
+          "y": -474.13,
+          "angle": 0
+        }
+      }
+    ],
+    "remarquables": [
+      {
+        "nom": "Jetée des Contrats",
+        "angle": 66,
+        "r": 235,
+        "importance": 9,
+        "anchor": {
+          "x": 95.58,
+          "y": 214.68,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Grand Portique",
+        "angle": 208,
+        "r": 198,
+        "importance": 8,
+        "anchor": {
+          "x": -174.82,
+          "y": -92.96,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Halle Des Courtiers",
+        "angle": 350,
+        "r": 260,
+        "importance": 7,
+        "anchor": {
+          "x": 256.05,
+          "y": -45.15,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Bassin Des Tritons",
+        "angle": 132,
+        "r": 302,
+        "importance": 6,
+        "anchor": {
+          "x": -202.08,
+          "y": 224.43,
+          "angle": 0
+        }
+      }
+    ],
+    "portes": [
+      {
+        "nom": "Porte des Forges",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Étendards",
+        "importance": 5
+      },
+      {
+        "nom": "Porte de la Rivière",
+        "importance": 4
+      },
+      {
+        "nom": "Porte de l'Aube",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Pèlerins",
+        "importance": 5
+      },
+      {
+        "nom": "Porte du Couchant",
+        "importance": 4
+      },
+      {
+        "nom": "Porte Neuve",
+        "importance": 6
+      },
+      {
+        "nom": "Porte du Nord",
+        "importance": 5
+      },
+      {
+        "nom": "Porte du Pont",
+        "importance": 4
+      },
+      {
+        "nom": "Porte des Halles",
+        "importance": 6
+      }
+    ]
+  },
+  "geologie": {
+    "type": "littoral",
+    "accident": "marais"
+  }
+}

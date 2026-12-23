@@ -1,0 +1,6858 @@
+[
+ {
+  "message": 2228,
+  "classe": "mixte",
+  "faits": [
+   [
+    "création",
+    "Chroniques",
+    "genre",
+    "fantasy philosophique",
+    "auteur"
+   ],
+   [
+    "création",
+    "Chroniques",
+    "écriture",
+    "à deux à partir du récit oral",
+    "projet"
+   ],
+   [
+    "création",
+    "Chroniques",
+    "visualisations",
+    "3D",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 2230,
+  "classe": "monde",
+  "faits": [
+   [
+    "cosmogonie",
+    "dieux",
+    "nature",
+    "créatures galactiques",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "dieux",
+    "jeu",
+    "créer soleils, galaxies et mondes",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "dieux",
+    "tuent",
+    "un de leurs semblables à plusieurs",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "dieux",
+    "fréquence",
+    "meurtre déjà survenu entre dieux",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "planète",
+    "nature",
+    "expérience divine",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "planète",
+    "matière",
+    "corps du dieu mort",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "planète",
+    "vie consciente",
+    "insufflée avec son énergie",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "planète",
+    "transgression",
+    "donner notamment aux humains le pouvoir de créer et manipuler cette énergie",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "planète",
+    "mystère",
+    "le dieu est-il vraiment mort ?",
+    "piste"
+   ],
+   [
+    "cosmogonie",
+    "meurtre du dieu",
+    "nom de réponse",
+    "Parricide fondateur",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2232,
+  "classe": "monde",
+  "faits": [
+   [
+    "cosmogonie",
+    "meurtre",
+    "motif",
+    "non arrêté",
+    "question"
+   ],
+   [
+    "cosmogonie",
+    "meurtre",
+    "mobile",
+    "rechercher une sensation inédite",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2234,
+  "classe": "monde",
+  "faits": [
+   [
+    "cosmogonie",
+    "meurtre",
+    "mobile",
+    "ennui",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "meurtre",
+    "autre mobile",
+    "curiosité",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "énergie",
+    "présence",
+    "partout",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "énergie",
+    "concentration",
+    "courants telluriques",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "énergie",
+    "réservoirs",
+    "êtres vivants dont les plantes",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "énergie",
+    "pics",
+    "humains et quelques autres créatures",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "courants telluriques",
+    "anatomie",
+    "veines et nerfs du dieu mort",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "courants telluriques",
+    "origine",
+    "ignorée des humains",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "courants telluriques",
+    "activité",
+    "pulsation résiduelle",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2236,
+  "classe": "monde",
+  "faits": [
+   [
+    "genèse",
+    "dieux",
+    "créent",
+    "chacun ses créatures",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "dieux",
+    "création commune",
+    "humains",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "dieux",
+    "enseignent directement",
+    "usage énergétique à quelques humains",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "dieux",
+    "ne révèlent pas",
+    "cosmogonie",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "humains",
+    "concentration",
+    "innée chez tous",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "humains",
+    "dépassent",
+    "la plupart des créatures",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "initiés",
+    "élaborent",
+    "chacun une méthode pour sa tribu",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "initiés",
+    "évolution",
+    "culturelle",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2238,
+  "classe": "monde",
+  "faits": [
+   [
+    "genèse",
+    "tribus",
+    "séparation",
+    "géographique dès le départ",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "tribus",
+    "différences physiques",
+    "légères",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "tribus",
+    "métissages",
+    "nombreux ensuite",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "initiés",
+    "effectif envisagé",
+    "huit plutôt que sept",
+    "dépassé"
+   ],
+   [
+    "genèse",
+    "initiés",
+    "retournent",
+    "dans leurs tribus",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Arts",
+    "source commune",
+    "même enseignement divin et même énergie",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Arts",
+    "structuration",
+    "sur des millénaires avec les cultures",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Arts",
+    "formule",
+    "L’énergie est une, les arts sont multiples",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2240,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "Arts",
+    "inspiration",
+    "archétypes culturels humains délibérés",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Empire lumineux",
+    "structure",
+    "bicéphale religieuse",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Empire lumineux",
+    "références",
+    "Byzance et Saint-Empire",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Art lumineux",
+    "organisé par",
+    "clergé de prêtres intronisés",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Art lumineux",
+    "nom du rite",
+    "messe",
+    "dépassé"
+   ],
+   [
+    "Lumière",
+    "Art lumineux",
+    "collecte",
+    "prière collective des fidèles",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Art lumineux",
+    "contribution",
+    "fraction de vitalité individuelle",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Art lumineux",
+    "conduit",
+    "prêtre vers réserve impériale commune",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Art lumineux",
+    "gestion",
+    "Église",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Art lumineux",
+    "usage principal",
+    "soins à la population",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Art lumineux",
+    "usage",
+    "réparations",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Art lumineux",
+    "image",
+    "Église à la fois banque et hôpital",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2242,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "puits",
+    "nature",
+    "diffus, non localisé",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "puits",
+    "entretien",
+    "rituels",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "puits",
+    "coût fidèle",
+    "imperceptible",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "prêtre",
+    "accès uniquement",
+    "sur demande au conclave",
+    "dépassé"
+   ],
+   [
+    "Lumière",
+    "prêtre",
+    "appel",
+    "ressenti par plusieurs prêtres",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "prêtre",
+    "amplification",
+    "prière commune",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "prêtre",
+    "poids distributif",
+    "croît avec puissance et degré d’intronisation",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Empire",
+    "deux trônes",
+    "impérial et ecclésiastique",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Empire",
+    "titre",
+    "pape",
+    "dépassé"
+   ],
+   [
+    "Lumière",
+    "Empire",
+    "rôle",
+    "lieu central de l’intrigue",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "angélisation",
+    "candidats",
+    "chevaliers errants souvent cadets, seconds ou troisièmes fils",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2248,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "angélisation",
+    "lieu exclusif",
+    "centre de la capitale, place de la Lumière devant le sanctuaire",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "angélisation",
+    "sanctuaire",
+    "cathédrale de la Lumière",
+    "dépassé"
+   ],
+   [
+    "Lumière",
+    "angélisation",
+    "fréquence",
+    "très rare",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "angélisation",
+    "public",
+    "foule",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "angélisation",
+    "officiants",
+    "principaux ecclésiastiques",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "angélisation",
+    "investissement",
+    "lumière massive canalisée dans le chevalier",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "angélisation",
+    "condition",
+    "pureté toujours avérée",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "angélisation",
+    "résultat",
+    "avatar du puits",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "angélisation",
+    "fonction politique",
+    "spectacle de légitimité",
+    "piste"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "apparence",
+    "êtres lumineux inspirés de Diablo",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "visage",
+    "caché, très beau à découvert",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "gardent",
+    "place de la Lumière",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "protègent",
+    "famille impériale",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "déploiement possible",
+    "champ de bataille",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "présage",
+    "favorable",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "puissance martiale",
+    "exceptionnelle",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "parole",
+    "rare",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "mensonge",
+    "impossible",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "anges",
+    "usage politique",
+    "garants de vérité",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2250,
+  "classe": "mixte",
+  "faits": [
+   [
+    "Lumière",
+    "ange",
+    "conserve",
+    "mémoire",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "ange",
+    "sentiments",
+    "presque neutralisés",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "ange",
+    "personnalité",
+    "s’efface derrière la fonction",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "ange",
+    "transformation",
+    "irréversible",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "ange",
+    "peut",
+    "garder le silence",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "ange",
+    "obéissance forcée",
+    "hauts ecclésiastiques et famille régnante",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "ange",
+    "condition",
+    "intentions conformes à la Lumière",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "Codex",
+    "consigner",
+    "ensemble des dictées sous forme structurée",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 2254,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sorcellerie",
+    "sorciers",
+    "fréquence",
+    "assez communs",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "source",
+    "force vitale propre",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "manifestent",
+    "tout ce qu’ils imaginent",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "coût",
+    "variable selon manifestation",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "risque",
+    "évanouissement",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "risque extrême",
+    "mort",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "Citadelle",
+    "fonction",
+    "ville des sorciers",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "Citadelle",
+    "centre",
+    "tour démesurément haute",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2256,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sorcellerie",
+    "sorciers",
+    "style",
+    "flamboyant, athlétique, californien",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "réserve",
+    "augmentée par santé et développement physique",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "renfort",
+    "artefacts personnels",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "itinérance",
+    "quête de puissance",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "collectionnent",
+    "objets magiques",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "activité",
+    "recherche",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "notoriété",
+    "toutes cultures",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "mercenariat",
+    "armées et investigations",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "emploient",
+    "aventuriers pour leurs quêtes",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "retour régulier",
+    "Citadelle",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "partagent",
+    "récits de voyage",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "troquent",
+    "objets trouvés",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "échangent",
+    "sorts inventés",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2264,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sorcellerie",
+    "apprentis",
+    "origines",
+    "toutes cultures",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "apprentis",
+    "repérage",
+    "par les sorciers voyageurs",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "apprentis",
+    "prédisposition",
+    "énorme réserve innée",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "apprentis",
+    "départ",
+    "souvent volontaire sur promesse de vie meilleure",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "réputation locale",
+    "ravisseurs d’enfants",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "majorité",
+    "non classée",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "grades",
+    "hiérarchie numérique",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "seule promotion",
+    "duel officiel devant témoins",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sorciers",
+    "lecture",
+    "méritocratie publique par la force",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2266,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sorcellerie",
+    "Citadelle",
+    "fonction",
+    "marché",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "Citadelle",
+    "fonction primordiale",
+    "bibliothèque",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "Citadelle",
+    "arène",
+    "duels officiels",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sort",
+    "support",
+    "parchemin",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sort",
+    "contenu",
+    "procédé de manifestation optimisé",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sort",
+    "économie vitale",
+    "moindre effort d’imagination",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sort",
+    "exemple",
+    "boule de feu par amorce infime puis poussée",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "sort",
+    "valeur",
+    "monnaie d’échange",
+    "piste"
+   ],
+   [
+    "Sorcellerie",
+    "classement",
+    "défi initial",
+    "ouvert à tous contre les 10 000",
+    "dépassé"
+   ],
+   [
+    "Sorcellerie",
+    "classement",
+    "paliers",
+    "plusieurs, deuxième chiffre de dictée incertain",
+    "dépassé"
+   ],
+   [
+    "Sorcellerie",
+    "Conseil des Onze",
+    "composition",
+    "dix meilleurs plus le premier",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "Conseil des Onze",
+    "mission",
+    "grands arbitrages",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2272,
+  "classe": "monde",
+  "faits": [
+   [
+    "Art naturel",
+    "Naturels",
+    "résonance",
+    "nature",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "communion",
+    "animaux, végétaux et lieux",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "sensibilité",
+    "courants telluriques",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "habitat",
+    "points névralgiques du dieu mort",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "sociétés",
+    "majoritairement recluses",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "nœuds telluriques",
+    "manifestation",
+    "grandes forêts riches en vie",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "nœuds telluriques",
+    "autre manifestation",
+    "parfois volcans",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "nœuds telluriques",
+    "communion indirecte",
+    "avec le cadavre divin",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2274,
+  "classe": "monde",
+  "faits": [
+   [
+    "Art naturel",
+    "Naturels",
+    "mémoire de la terre",
+    "notamment par les champignons",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "mort",
+    "fusion avec la forêt",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "défense acharnée",
+    "forêts abritant les anciens",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "énergie",
+    "don volontaire des plantes",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "croissance provoquée",
+    "lianes et ronces",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "projection",
+    "conscience dans un animal",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "exclusion",
+    "pas de transformation physique",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "forêt",
+    "conscience",
+    "choisit de donner",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "forêt",
+    "expression",
+    "plus claire avec un grand interlocuteur",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2284,
+  "classe": "monde",
+  "faits": [
+   [
+    "Art naturel",
+    "Naturels",
+    "pouvoirs limités",
+    "surtout communication animale et transfert de conscience",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Naturels",
+    "organisation",
+    "nombreuses sous-écoles",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Empire lumineux",
+    "expansion",
+    "massacres massifs de Naturels",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Empire lumineux",
+    "traité",
+    "protection dans des réserves",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Empire lumineux",
+    "portée",
+    "régionale, autres communautés ailleurs",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Empire lumineux",
+    "héritage",
+    "passé douloureux commun",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2290,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runes",
+    "Runiques",
+    "organisation",
+    "clans familiaux",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Runiques",
+    "habitat",
+    "montagnes riches en fer",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Runiques",
+    "métier",
+    "forgerons",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Runiques",
+    "golems",
+    "automates animés par gravure runique",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "spécialisation",
+    "mots",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "formation",
+    "route ou atelier selon le mot",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "exemple",
+    "Labeur acquis par des années de travail",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "puissance de gravure",
+    "proportionnelle à la compréhension vécue",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "objets enchantés",
+    "renforcent une propriété de l’utilisateur",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "transmission",
+    "spécialité lexicale de génération en génération",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2296,
+  "classe": "mixte",
+  "faits": [
+   [
+    "Runes",
+    "clans",
+    "transmission orale",
+    "expériences et histoires de père en fils",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "clans",
+    "anecdotes",
+    "approfondissent le sens des mots",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "clans",
+    "régime",
+    "démocratie décentralisée",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "clans",
+    "forum",
+    "central",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "clans",
+    "vote",
+    "tous",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "clans",
+    "influence forte",
+    "chefs de famille",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "clans",
+    "sociabilité",
+    "récits et fêtes",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "clans",
+    "voyages",
+    "notamment pour l’honneur",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "objets runiques",
+    "singularité",
+    "beaucoup de pièces uniques",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "objets runiques",
+    "prisées par",
+    "sorciers",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "simulation",
+    "étudier",
+    "dispersion historique des populations et des Arts",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 2300,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runes",
+    "objets",
+    "majorité",
+    "monomots",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "objets",
+    "meilleurs",
+    "phrases gravées",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "objets",
+    "créateurs possibles",
+    "un maître ou plusieurs familles",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres",
+    "limite habituelle",
+    "un ou deux mots par vie",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Nains de la Phrase",
+    "rang",
+    "élite runique",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Nains de la Phrase",
+    "maîtrisent",
+    "plusieurs mots",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Nains de la Phrase",
+    "étudient",
+    "combinaisons",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2306,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sang",
+    "Nomades",
+    "archétype",
+    "barbares sans villes",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "espèce",
+    "humains malgré allure presque orque",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "taille",
+    "deux mètres, jusqu’à deux mètres cinquante",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "partagent",
+    "douleur et sensations",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "amplifient",
+    "sens",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "mixtures",
+    "sang du shaman et du partenaire rituel",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "énergie",
+    "plantes",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "expertise",
+    "onguents de soins",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "administration",
+    "boisson ou peinture corporelle des guerriers",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "sensations amplifiées",
+    "violence et plaisir sexuel",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "Art exclusivement",
+    "corporel",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 2308,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2314,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sang",
+    "shamans",
+    "réduction",
+    "au seul corps",
+    "rejet"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "herboristerie",
+    "chimie des plantes et réactions corporelles",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "assassins",
+    "mission avant bataille",
+    "prélever discrètement le sang des officiers adverses",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "assassins",
+    "nom",
+    "assassins-sangleurs",
+    "piste"
+   ],
+   [
+    "Sang",
+    "potions de douleur",
+    "effet",
+    "amplification démesurée des blessures ressenties",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "potions de douleur",
+    "variante",
+    "officier sensible à la douleur de ses hommes jusqu’au malaise",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "potions sexuelles",
+    "fabrication",
+    "discrète par les shamans",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "potions sexuelles",
+    "demande",
+    "forte",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "potions sexuelles",
+    "pouvoir",
+    "ascendant clandestin par le désir",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2316,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sang",
+    "dépendance",
+    "ordinaire",
+    "pas strictement chimique",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "dépendance",
+    "exception",
+    "recrutement actif par le shaman",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "dépendance",
+    "distribution",
+    "clandestine en ville par revendeurs ou membres tribaux",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "dépendance",
+    "produits",
+    "drogues sanguines et potions",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "dépendance",
+    "mécanisme",
+    "plaisir amplifié et dépendance croissante",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "dépendance",
+    "issue possible",
+    "folie",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "dépendance",
+    "attrait tribal",
+    "orgies fréquentes",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "recrues",
+    "soumission",
+    "souvent fanatique au shaman et au clan",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2320,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sang",
+    "autre recrutement",
+    "départ",
+    "faim et pillage des vivres villageois",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "autre recrutement",
+    "violences",
+    "massacres impulsifs",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "autre recrutement",
+    "captifs privilégiés",
+    "femmes jugées attirantes et hommes robustes",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "autre recrutement",
+    "libération désordonnée",
+    "cages ouvertes dans l’ivresse des fêtes",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "autre recrutement",
+    "minorité",
+    "fuite",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "autre recrutement",
+    "majorité",
+    "intégration rapide, volontaire ou contrainte",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2324,
+  "classe": "monde",
+  "faits": [
+   [
+    "Astrologie",
+    "Arts",
+    "répartition",
+    "sept mineurs et un majeur",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Arts",
+    "mineur",
+    "ne désigne pas la taille du peuple",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "univers",
+    "lois physiques",
+    "comparables aux nôtres",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "univers",
+    "étoiles",
+    "incarnations physiques des dieux",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "univers",
+    "influence passive",
+    "variable selon proximité orbitale",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "univers",
+    "affinités",
+    "création ou destruction notamment",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Astrologues",
+    "observent",
+    "influences astrales",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Astrologues",
+    "artisanat",
+    "cristaux des temples",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Astrologues",
+    "fonction",
+    "rediriger l’énergie céleste",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Astrologues",
+    "fonction",
+    "stocker cette énergie",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Astrologues",
+    "hypothèse",
+    "étoile éteinte du dieu mort",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2326,
+  "classe": "monde",
+  "faits": [
+   [
+    "cosmogonie",
+    "dieux créateurs",
+    "continuent",
+    "observation lointaine",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "dieux créateurs",
+    "intention",
+    "ne pas intervenir",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "dieux créateurs",
+    "influence involontaire",
+    "présence et proximité",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "dieu mort",
+    "forme actuelle",
+    "étoile même éteinte",
+    "rejet"
+   ],
+   [
+    "cosmogonie",
+    "dieu mort",
+    "forme",
+    "planète depuis sa mort",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "Astrologues",
+    "ignorent",
+    "divinité des astres",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "Astrologues",
+    "religion",
+    "quasi absente",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "Astrologues",
+    "profil",
+    "ingénieurs, mathématiciens, architectes planificateurs",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "Astrologues",
+    "succession",
+    "fils reprend la fonction du père",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "Astrologues",
+    "natalité",
+    "fortement normée",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "Astrologues",
+    "excès d’enfants",
+    "mal vu",
+    "auteur"
+   ],
+   [
+    "cosmogonie",
+    "Astrologues",
+    "trop peu",
+    "encore plus mal vu",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2334,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2336,
+  "classe": "monde",
+  "faits": [
+   [
+    "Astrologie",
+    "Astrologues",
+    "architecture",
+    "monumentale",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Astrologues",
+    "implantation",
+    "déserts et montagnes rocheuses pour leurs géants",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Astrologues",
+    "exploitent",
+    "cimetières de géants",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "géants",
+    "particularité",
+    "rare non-humain très lié à l’énergie",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "géants",
+    "vieillissement",
+    "formation progressive de cristaux de roche",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "géants",
+    "stade final",
+    "cristallisation complète",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cristaux",
+    "propriété",
+    "stockage énergétique",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cristaux",
+    "débouché",
+    "artefacts sorciers pour réutiliser leur énergie personnelle",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cristaux",
+    "enjeu commercial",
+    "interdépendance des deux cultures",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2342,
+  "classe": "monde",
+  "faits": [
+   [
+    "Astrologie",
+    "élevages de géants",
+    "part",
+    "source principale à l’époque du récit",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cristaux",
+    "qualité",
+    "plusieurs grades",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cristaux",
+    "standards",
+    "charge solaire ou lunaire",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cristaux",
+    "raffinés",
+    "teinte de l’astre par recharge sélective",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cristaux",
+    "autre procédé",
+    "exposition du géant aux seuls alignements choisis",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cristaux",
+    "origine naturelle possible",
+    "géants ne sortant qu’à ces périodes",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cristaux",
+    "identification",
+    "par les Astrologues",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "monde",
+    "satellites",
+    "plusieurs lunes",
+    "rejet"
+   ],
+   [
+    "Astrologie",
+    "monde",
+    "satellite",
+    "une seule lune",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Astrologues",
+    "emploient souvent",
+    "sorciers mercenaires",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Astrologues",
+    "mission possible",
+    "conquête de cimetières",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2354,
+  "classe": "monde",
+  "faits": [
+   [
+    "Astrologie",
+    "sorciers mercenaires",
+    "emploi",
+    "répandu, surtout chez les Astrologues",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cités astrologues",
+    "contrainte",
+    "peu d’eau potable",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cités astrologues",
+    "implantation",
+    "littoral",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cités astrologues",
+    "équipement",
+    "grandes centrales de dessalement",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cités astrologues",
+    "sel",
+    "récupéré après ébullition",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cités astrologues",
+    "eau pure",
+    "condensation de la vapeur",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "cités astrologues",
+    "destination principale",
+    "irrigation et boisson",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Tisserrands",
+    "rôle",
+    "antagonistes très puissants",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Tisserrands",
+    "rang proposé en réponse",
+    "huitième Art majeur",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 2358,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2360,
+  "classe": "monde",
+  "faits": [
+   [
+    "Tissage",
+    "Tisserrands",
+    "appellation",
+    "Tisseurs de Rangs",
+    "rejet"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "sens",
+    "ceux qui tissent",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "magie",
+    "interpersonnelle, vampirique",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "création de liens",
+    "mots ou actes selon école",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "cibles possibles",
+    "tout porteur d’énergie vitale selon puissance",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "limite habituelle",
+    "humains seulement",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "drain",
+    "ajout à la vitalité propre",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "possibilité",
+    "immortalité",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "réanimation",
+    "réinjecter une part de soi dans un humain entièrement vidé",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "résultat",
+    "sorte de zombie",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "contraste",
+    "miroir noir de la Sorcellerie",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2362,
+  "classe": "monde",
+  "faits": [
+   [
+    "genèse",
+    "Tisserrands",
+    "rang",
+    "septième Art",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Tisserrands",
+    "fondateur",
+    "un des prophètes, Isandre",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "Tisserrands",
+    "importance",
+    "clé de la hiérarchie",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "prophètes",
+    "effectif",
+    "sept",
+    "auteur"
+   ],
+   [
+    "genèse",
+    "prophètes",
+    "formation divine",
+    "chacun dans un Art différent",
+    "dépassé"
+   ],
+   [
+    "genèse",
+    "Arts",
+    "total provisoire",
+    "sept",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 2364,
+  "classe": "monde",
+  "faits": [
+   [
+    "Éloquence",
+    "Éloquence",
+    "rang",
+    "huitième et majeur",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Éloquence",
+    "support",
+    "poésie et discours",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Éloquence",
+    "résonance",
+    "toute énergie y compris celle du monde",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Éloquence",
+    "effet",
+    "réalise ce que décrit le poème",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Éloquence",
+    "prise",
+    "fabrique même de la réalité",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Éloquence",
+    "existence",
+    "entièrement disparue",
+    "dépassé"
+   ],
+   [
+    "Éloquence",
+    "Tissage",
+    "rang confirmé",
+    "septième",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Tissage",
+    "qualification en réponse",
+    "majeur",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 2370,
+  "classe": "monde",
+  "faits": [
+   [
+    "Tissage",
+    "Isandre",
+    "nom donné en réponse",
+    "Tserand",
+    "dépassé"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "jugement",
+    "création comme mauvaise farce divine",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "refuse",
+    "condition humaine imposée",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "reproche aux dieux",
+    "création de la souffrance",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "fonde",
+    "Tissage pour unir l’humanité en lui",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "moyen",
+    "concentrer toute la vitalité humaine en sa personne",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "objectif",
+    "défier les dieux et inverser le rapport de force",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "finalité",
+    "créer un univers humain libre",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "lecture",
+    "Prométhée inversé qui consume ceux qu’il veut libérer",
+    "piste"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "finalité supplémentaire",
+    "abolir la mortalité",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2376,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2378,
+  "classe": "monde",
+  "faits": [
+   [
+    "Tissage",
+    "Tisserrands",
+    "vie",
+    "très recluse",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "exemple",
+    "noble influent manipulant discrètement son entourage",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "autre exemple",
+    "nécromancien isolé terrorisant les environs avec ses morts serviteurs",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "lien commun",
+    "chacun relié à Isandre",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "influence",
+    "même très légère",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Tisserrands",
+    "ignorance",
+    "universelle",
+    "dépassé"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "survie",
+    "depuis les origines",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "persiste",
+    "dans son projet",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Isandre",
+    "réseau",
+    "dominateurs dominés sans armée unifiée",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2382,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2384,
+  "classe": "monde",
+  "faits": [
+   [
+    "prophètes",
+    "Sanguinaire",
+    "réaction",
+    "folie et expérimentation",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Sanguinaire",
+    "origine",
+    "tribus du Sang",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Rêveur",
+    "fascination",
+    "nature, inspiration Radagast",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Rêveur",
+    "attitude",
+    "indifférence complète aux conflits",
+    "dépassé"
+   ],
+   [
+    "prophètes",
+    "autres prophètes",
+    "collaboration",
+    "bases des sociétés",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "autres prophètes",
+    "collaborateur supplémentaire en réponse",
+    "prophète distinct de l’Éloquence",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 2386,
+  "classe": "monde",
+  "faits": [
+   [
+    "prophètes",
+    "Sept",
+    "enseignement reçu",
+    "tous instruits dans l’Éloquence",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Sept",
+    "délibération",
+    "avant le retour dans leurs pays",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Sept",
+    "transmission de l’Éloquence",
+    "très rares élèves",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Sept",
+    "disparition des héritiers",
+    "liée aux Guerres de l’Éloquence",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Sept",
+    "essor",
+    "écoles et Arts dérivés",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Isandre",
+    "dissimulation",
+    "joue personnel dès le début sous couvert de coopération",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Sanguinaire",
+    "rupture",
+    "immédiate",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Lumineux, Sorcier, Runique et Astrologue",
+    "accord initial",
+    "acceptation de leur condition",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Lumineux, Sorcier, Runique et Astrologue",
+    "but",
+    "aider leurs peuples par la magie",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "Lumineux, Sorcier, Runique et Astrologue",
+    "cultures",
+    "vite rivales",
+    "auteur"
+   ],
+   [
+    "prophètes",
+    "collaboration",
+    "décompte de la réponse",
+    "cinq dont un prophète de l’Éloquence distinct",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 2392,
+  "classe": "mixte",
+  "faits": [
+   [
+    "simulation",
+    "géographie",
+    "explorer",
+    "un ou plusieurs mondes",
+    "projet"
+   ],
+   [
+    "simulation",
+    "géographie",
+    "modèle",
+    "histoire humaine",
+    "projet"
+   ],
+   [
+    "simulation",
+    "géographie",
+    "contraintes",
+    "grands jalons fournis par l’auteur",
+    "projet"
+   ],
+   [
+    "simulation",
+    "géographie",
+    "simuler",
+    "migrations",
+    "projet"
+   ],
+   [
+    "simulation",
+    "géographie",
+    "simuler",
+    "développement des peuples",
+    "projet"
+   ],
+   [
+    "simulation",
+    "géographie",
+    "exigence",
+    "économie strictement réaliste",
+    "projet"
+   ],
+   [
+    "simulation",
+    "géographie",
+    "point de départ",
+    "continent, biomes et implantation tribale",
+    "piste"
+   ],
+   [
+    "simulation",
+    "jeu vidéo",
+    "objectif",
+    "RPG d’exploration en 3D",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 2394,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2396,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2398,
+  "classe": "mixte",
+  "faits": [
+   [
+    "chronologie",
+    "trilogie",
+    "écriture",
+    "trame détaillée déjà conçue",
+    "projet"
+   ],
+   [
+    "chronologie",
+    "Guerres de l’Éloquence",
+    "ancienneté",
+    "très grande",
+    "auteur"
+   ],
+   [
+    "chronologie",
+    "Guerres de l’Éloquence",
+    "belligérants",
+    "prophètes",
+    "auteur"
+   ],
+   [
+    "chronologie",
+    "Guerres de l’Éloquence",
+    "victimes",
+    "héritiers maîtrisant l’Éloquence",
+    "auteur"
+   ],
+   [
+    "chronologie",
+    "Guerres de l’Éloquence",
+    "sort collectif",
+    "tous les prophètes morts sauf Isandre et un autre",
+    "dépassé"
+   ],
+   [
+    "chronologie",
+    "Guerres de l’Éloquence",
+    "suite",
+    "Guerres Tisserrandes puis guerres de la trilogie",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2400,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2402,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2404,
+  "classe": "monde",
+  "faits": [
+   [
+    "histoire",
+    "Guerres de l’Éloquence",
+    "déclencheur",
+    "Isandre tente de rallier les autres prophètes à son plan",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Guerres de l’Éloquence",
+    "issue",
+    "extermination mutuelle de tous les autres prophètes sauf le Sorcier",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Guerres de l’Éloquence",
+    "traces",
+    "très rares",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Guerres de l’Éloquence",
+    "mémoire",
+    "mythe de dieux et de héros fondateurs comparable à Troie",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Guerres de l’Éloquence",
+    "réalité",
+    "historique",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Sorcier",
+    "mort",
+    "physique",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Sorcier",
+    "conscience",
+    "essence préservée à travers les âges dans un objet",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Sorcier",
+    "objet",
+    "important pour la suite",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Isandre",
+    "réputé",
+    "mort",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Isandre",
+    "en réalité",
+    "caché",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Sorcier",
+    "support de conscience",
+    "objet unique plutôt que fragments dispersés",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 2408,
+  "classe": "monde",
+  "faits": [
+   [
+    "histoire",
+    "Guerres de l’Éloquence",
+    "début",
+    "opération discrète découverte",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Guerres de l’Éloquence",
+    "suite",
+    "conflit ouvert",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Guerres de l’Éloquence",
+    "bilan",
+    "statu quo malgré la défaite militaire d’Isandre",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Isandre",
+    "constat",
+    "humanité trop peu développée pour défier les dieux",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Isandre",
+    "besoin",
+    "essor des autres cultures",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Isandre",
+    "stratégie",
+    "infiltration progressive par les Tisserrands",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Isandre",
+    "élimination ciblée",
+    "apprentis directs de l’Éloquence jugés menaçants",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Isandre",
+    "laisse prospérer",
+    "Arts mineurs",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Isandre",
+    "premier essai",
+    "échec des Guerres Tisserrandes",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Isandre",
+    "gain stratégique",
+    "temps",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2412,
+  "classe": "monde",
+  "faits": [
+   [
+    "histoire",
+    "premières Guerres Tisserrandes",
+    "époque",
+    "analogue à l’Antiquité",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "premières Guerres Tisserrandes",
+    "sociétés",
+    "déjà proches du monde médiéval de la trilogie",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "premières Guerres Tisserrandes",
+    "début",
+    "première activation du réseau par Isandre",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "premières Guerres Tisserrandes",
+    "objectif",
+    "étendre le contrôle au monde entier",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "premières Guerres Tisserrandes",
+    "victoire",
+    "coalitions de nations",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "premières Guerres Tisserrandes",
+    "Isandre",
+    "de nouveau cru détruit",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "premières Guerres Tisserrandes",
+    "royaume tisserrand",
+    "anéanti",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Tissage",
+    "avant",
+    "relativement toléré",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Tissage",
+    "après",
+    "interdit et ostracisé",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Tisserrands",
+    "survivants",
+    "traqués et dispersés en exil",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Tisserrands",
+    "opinion majoritaire",
+    "tous morts malgré des légendes",
+    "auteur"
+   ],
+   [
+    "histoire",
+    "Tisserrands",
+    "paradoxe",
+    "échec rendant le réseau clandestin plus dangereux",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2416,
+  "classe": "roman",
+  "faits": [
+   [
+    "trilogie",
+    "intrigue principale",
+    "priorité",
+    "raconter la trame",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 2418,
+  "classe": "roman",
+  "faits": [
+   [
+    "trilogie",
+    "récit",
+    "forme",
+    "mythe initiatique épique",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "récit",
+    "écriture",
+    "grandiose quitte à y consacrer des années",
+    "projet"
+   ],
+   [
+    "trilogie",
+    "récit",
+    "cadre",
+    "Secondes Guerres Tisserrandes",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "héros",
+    "duo",
+    "un garçon et une fille amis",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "héros",
+    "origine",
+    "Empire lumineux",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "héros",
+    "noms",
+    "différés",
+    "question"
+   ],
+   [
+    "trilogie",
+    "héros",
+    "voyage",
+    "à travers le monde",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "héros",
+    "compagnie",
+    "arrivées et départs successifs",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "héros",
+    "adversaire",
+    "offensive plus patiente instruite par l’échec antique",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2420,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre I",
+    "Empire lumineux",
+    "infiltration",
+    "profonde et ancienne",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "Empire lumineux",
+    "politique",
+    "également noyautée",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "Empire lumineux",
+    "chute",
+    "progressive aux mains des Tisserrands",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "Empire lumineux",
+    "devenir",
+    "appareil militaire de conquête",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "clergé corrompu",
+    "ampleur",
+    "part significative",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "clergé corrompu",
+    "composition",
+    "Tisserrands ou prêtres contrôlés",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "clergé corrompu",
+    "offices détournés",
+    "rituels tisserrands",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "clergé corrompu",
+    "drain direct",
+    "énergie des fidèles vers le prêtre",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "clergé corrompu",
+    "résultat",
+    "énergie noire miroir de la blanche",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "clergé corrompu",
+    "ironie",
+    "fonction protectrice devenue vecteur de prédation",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2422,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre I",
+    "enquête",
+    "fonction",
+    "découverte de l’univers",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "enquête",
+    "parcours",
+    "Empire puis Runiques",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "enquête",
+    "présentation",
+    "notamment sorciers",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "amis",
+    "fuite",
+    "peu avant la chute",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "amis",
+    "statut",
+    "réfugiés parmi beaucoup d’autres",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "amis",
+    "étape clé",
+    "Citadelle",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "fille",
+    "prédisposition",
+    "Sorcellerie",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "fille",
+    "commence",
+    "études sorcières",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "garçon",
+    "prédisposition",
+    "moindre",
+    "auteur"
+   ],
+   [
+    "Livre I",
+    "garçon",
+    "autre affinité",
+    "Éloquence",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2424,
+  "classe": "roman",
+  "faits": [
+   [
+    "trilogie",
+    "fuite et arrivée à la Citadelle",
+    "placement",
+    "début du Livre II",
+    "rejet"
+   ],
+   [
+    "trilogie",
+    "fuite et arrivée à la Citadelle",
+    "placement",
+    "fin du Livre I",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Livre II",
+    "ouverture",
+    "réfugiés à la Citadelle",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Livre II",
+    "indice",
+    "mentions livresques de l’Éloquence",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Livre II",
+    "quête",
+    "retrouver cet Art perdu pour lutter",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Livre II",
+    "destination",
+    "forêt la plus ancestrale des Naturels",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Rêveur",
+    "mort",
+    "dans cette forêt",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "Rêveur",
+    "accès",
+    "très difficile",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "amis",
+    "relation",
+    "couple amoureux",
+    "rejet"
+   ],
+   [
+    "trilogie",
+    "amis",
+    "proximité",
+    "grandissante malgré la divergence",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "garçon",
+    "stratégie",
+    "unir les gens",
+    "auteur"
+   ],
+   [
+    "trilogie",
+    "fille",
+    "stratégie",
+    "attaquer immédiatement",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2426,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "affrontements nomades",
+    "fréquence",
+    "multiples",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "affrontements nomades",
+    "adversaires",
+    "praticiens du Sang déjà alliés aux Tisserrands",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "affrontements nomades",
+    "défaite",
+    "séparation des héros",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "garçon",
+    "retourne",
+    "une tribu en révélant au shaman sa manipulation",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "garçon",
+    "premier allié nomade",
+    "shaman",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "capture",
+    "conduite chez un lieutenant tisserrand majeur",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "contraste",
+    "persuasion victorieuse contre précipitation captive",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2428,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "révélation forestière",
+    "placement",
+    "avant la capture",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "révélation forestière",
+    "source",
+    "prophète naturel dans l’esprit de la forêt",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "révélation forestière",
+    "contenu",
+    "cosmogonie et farce divine",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "réaction",
+    "indignation semblable à celle d’Isandre",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Isandre",
+    "parle",
+    "à travers le lieutenant à son insu",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Isandre",
+    "dévoile",
+    "projet et réaction aux dieux",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Isandre",
+    "dit à la fille",
+    "partager sa vision",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Isandre",
+    "indice narratif",
+    "premier signe discret d’un maître unique",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Isandre",
+    "tentation",
+    "validation philosophique de sa colère",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2430,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "fille",
+    "adhésion",
+    "conviction libre",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "cause",
+    "manipulation magique",
+    "rejet"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "amour initial",
+    "vision plutôt que personne ou attirance physique",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "devient",
+    "bras droit d’Isandre",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "premiers engagements",
+    "combats mineurs de mise à l’épreuve",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "livre",
+    "chemin connu vers la plus grande forêt des Naturels",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "objectif",
+    "permettre à Isandre de la drainer",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "seuil moral",
+    "trahir le lieu de la révélation",
+    "piste"
+   ],
+   [
+    "Livre II",
+    "Isandre",
+    "autre désir",
+    "compagnie après des millénaires de solitude",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Isandre",
+    "tombe amoureux",
+    "de la fille qu’il voit comme sa reine",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "narration",
+    "voix",
+    "les deux amis y compris côté adverse",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "narration",
+    "interprétation exclusive",
+    "deux narrateurs seuls",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 2432,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2435,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "trajectoire de la fille",
+    "durée évoquée",
+    "environ deux tiers du livre",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "garçon",
+    "collabore",
+    "avec le shaman et la tribu libérée",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "garçon",
+    "quête parallèle",
+    "remède à l’emprise",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Empire",
+    "guerre civile",
+    "loyalistes tisserrands déclarés contre rebelles",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Empire",
+    "aggravation",
+    "villes et villages entiers mobilisés activement",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Empire",
+    "distinction",
+    "pas de simples zombies",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Empire",
+    "condition",
+    "présence proche d’un Tisserrand",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "Empire",
+    "cause",
+    "masse d’énergie noire accumulée",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2444,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "remède",
+    "principe",
+    "combiner autant d’Arts que possible",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "forme",
+    "potion du shaman",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "ingrédients",
+    "plantes cultivées par un Naturel dans la forêt des anciens",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "échéance",
+    "avant destruction",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "outils",
+    "runiques",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "concentration",
+    "shaman et sorcier ensemble",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "coordination",
+    "garçon lumineux sans grand pouvoir propre",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "leçon du garçon",
+    "efficacité de l’union des Arts",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "tension",
+    "course contre la destruction des ingrédients",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2446,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "remède",
+    "complément",
+    "Astrologie",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "source",
+    "artefact emporté de la Citadelle",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "remède",
+    "raison",
+    "sorcier ne se sentant pas capable seul",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "signalement",
+    "attaque d’une ville aux côtés des Tisserrands",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "chronologie",
+    "avant son arrivée pour incendier la forêt",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "interprétation des amis",
+    "possession",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "ironie dramatique",
+    "lecteur averti du choix libre avant les sauveteurs",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2450,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "chevalier servant lumineux",
+    "présence",
+    "depuis presque le début",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "chevalier servant lumineux",
+    "contamination",
+    "rapport avec une Tisserrande de la Séduction",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "chevalier servant lumineux",
+    "signe",
+    "affaiblissement par drain progressif",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "chevalier servant lumineux",
+    "essai du remède",
+    "réussi au moment de la bataille",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "ciseau",
+    "nature",
+    "objet unique",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "ciseau",
+    "geste",
+    "section physique du lien",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "ciseau",
+    "points possibles",
+    "au-dessus du cœur, de la bouche ou du sexe",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "bataille forestière",
+    "place",
+    "première grande confrontation et point culminant final",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "bataille forestière",
+    "assaillante",
+    "fille",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "bataille forestière",
+    "issue",
+    "défaite des défenseurs",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "bataille forestière",
+    "fonction du test",
+    "prouver que le geste marche avant de le tenter sur la fille",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2456,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "forêt",
+    "sort",
+    "incendiée",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "forêt",
+    "réfugiés",
+    "majoritairement convertis à la cause tisserrande",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "commando du garçon",
+    "capture",
+    "fille malgré sa résistance",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "commando du garçon",
+    "moyen",
+    "piège préparé",
+    "piste"
+   ],
+   [
+    "Livre II",
+    "commando du garçon",
+    "rituel",
+    "révèle l’absence de possession",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "secours de la fille",
+    "combat extérieur",
+    "laisse les deux amis seuls",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "secours de la fille",
+    "dialogue",
+    "longue confrontation de leurs visions",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "secours de la fille",
+    "sommet dramatique",
+    "parole intime au milieu de la bataille",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2458,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre II",
+    "amis",
+    "constat",
+    "visions irréconciliables, aucun ne convaincra l’autre",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "amis",
+    "duel",
+    "victoire écrasante de la fille",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "épargne",
+    "garçon faute de pouvoir se résoudre à le tuer",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "fille",
+    "puis",
+    "s’enfuit",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "compagnie",
+    "état",
+    "blessés, mourants ou morts",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "compagnie",
+    "perte irréversible",
+    "au moins un compagnon",
+    "piste"
+   ],
+   [
+    "Livre II",
+    "garçon",
+    "état",
+    "presque mourant devant la forêt en flammes",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "garçon",
+    "fuite",
+    "sud vers le royaume des Astrologues",
+    "auteur"
+   ],
+   [
+    "Livre II",
+    "garçon",
+    "structure",
+    "point le plus bas avant remontée",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2462,
+  "classe": "mixte",
+  "faits": [
+   [
+    "guerre",
+    "monde médiéval",
+    "politique",
+    "plusieurs royaumes humains indépendants",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "monde médiéval",
+    "villes",
+    "Art culturel souvent dominant",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "monde médiéval",
+    "diffusion",
+    "plusieurs Arts présents à des degrés variables",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "monde médiéval",
+    "tribus originelles",
+    "diversifiées en sous-cultures nationales",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "architectes astrologues",
+    "présence",
+    "chez les Lumineux",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "architectes astrologues",
+    "sociabilité",
+    "entre eux",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "architectes astrologues",
+    "rôle attribué en réponse",
+    "bloc antagoniste monochrome",
+    "rejet"
+   ],
+   [
+    "guerre",
+    "fronts",
+    "contexte",
+    "guerres civiles multiples",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "fronts",
+    "basculement",
+    "conversions croissantes",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "fronts",
+    "attaques",
+    "contre les Runiques",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "fronts",
+    "siège",
+    "sorciers",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "fronts",
+    "refuge intact",
+    "dernier royaume astrologue",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2464,
+  "classe": "mixte",
+  "faits": [
+   [
+    "guerre",
+    "Lumineux",
+    "contrôlés par",
+    "Tisserrands",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "Lumineux",
+    "efficacité dramatique",
+    "bloc impérial uni, contigu et monochrome",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "Lumineux",
+    "guerre civile",
+    "continue malgré les conquêtes extérieures",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "Lumineux",
+    "cibles",
+    "empires sans Art majeur identifié",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "Lumineux",
+    "pression forte",
+    "royaumes des clans runiques",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "Runiques",
+    "défense",
+    "golems toujours plus violents",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "Nomades",
+    "raids",
+    "généralisés par l’attrait du sang",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "Nomades",
+    "contrôle tisserrand",
+    "nombreux mais pas tous",
+    "auteur"
+   ],
+   [
+    "guerre",
+    "Naturels",
+    "situation",
+    "balayés",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2466,
+  "classe": "mixte",
+  "faits": [
+   [
+    "Livre III",
+    "Astrologues",
+    "organisation",
+    "empire unifié",
+    "rejet"
+   ],
+   [
+    "Livre III",
+    "Astrologues",
+    "organisation",
+    "plusieurs royaumes et mégacités-États",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Astrologues",
+    "inspiration",
+    "phénicienne",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "calife",
+    "initiative",
+    "unir les cités",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "calife",
+    "mutualisation",
+    "flotte",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "calife",
+    "accueil",
+    "réfugiés",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "calife",
+    "préparation",
+    "contre-attaque",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "garçon",
+    "mission",
+    "aider le calife à fédérer des cultures hostiles",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "garçon",
+    "miroir",
+    "unicité imposée contre fédération choisie",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2468,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre III",
+    "coalition",
+    "difficulté",
+    "extrême",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "shaman allié",
+    "mission",
+    "unir des tribus nomades",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "shaman allié",
+    "obstacle",
+    "faire accepter leurs soldats aux peuples pillés",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Naturels survivants",
+    "obstacle",
+    "collaborer traumatisés avec leurs persécuteurs",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Lumineux survivants",
+    "obstacle",
+    "chef jugé illégitime par la noblesse en exil et l’aristocratie en place",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Astrologues",
+    "obstacle",
+    "signes défavorables contraires à leurs convictions",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Runiques",
+    "obstacle",
+    "mettre des savoirs normalement secrets au service de tous",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Runiques",
+    "enjeu",
+    "partager les talents plutôt que simplement des troupes",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2470,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre III",
+    "coalition",
+    "construction",
+    "nombreuses intrigues et défaites continues",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "coalition",
+    "isolés",
+    "écrasés",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "coalition",
+    "missions",
+    "reprise d’objectifs par unités d’élite combinant les Arts",
+    "piste"
+   ],
+   [
+    "Livre III",
+    "fille",
+    "puissance",
+    "croissante",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "fille",
+    "tombe amoureuse",
+    "Isandre",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "fille",
+    "devient",
+    "reine",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Isandre",
+    "révélation",
+    "roi derrière les événements depuis le début",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Isandre",
+    "adhésions volontaires",
+    "rares après les atrocités",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Isandre",
+    "armée",
+    "partie de l’humanité zombifiée",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "Isandre",
+    "interventions",
+    "lieutenants surpuissants",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "volume",
+    "format",
+    "livre double très largement consacré aux affrontements",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2472,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre III",
+    "élites finales",
+    "préalable",
+    "union achevée après résolution des intrigues",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "base",
+    "sorciers",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "Sang",
+    "potions de renforcement shamaniques",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "montures",
+    "griffons ou autres créatures fantastiques",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "Art naturel",
+    "contrôle de la monture par la conscience d’un Naturel",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "interprétation de la réponse",
+    "esprit d’un ancêtre",
+    "piste"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "Runes",
+    "armes et armures",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "Lumière",
+    "liens de petite échelle entre soldats par les prêtres",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "Astrologie",
+    "artefacts amplificateurs",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "victoire",
+    "due à la combinaison des Arts",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "élites finales",
+    "image",
+    "coalition incarnée dans un seul combattant",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2476,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre III",
+    "batailles",
+    "travail",
+    "écrire et relier ensemble les renversements",
+    "projet"
+   ],
+   [
+    "Livre III",
+    "garçon",
+    "puissance",
+    "devenu fort",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "garçon",
+    "bataille finale",
+    "bat son amie d’enfance et doit la tuer",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "garçon",
+    "tue aussi",
+    "Isandre",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "garçon",
+    "coût",
+    "tout perdre",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "garçon",
+    "état final",
+    "amertume profonde",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "garçon",
+    "rencontre",
+    "dernier prophète encore vivant",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 2478,
+  "classe": "roman",
+  "faits": [
+   [
+    "Livre III",
+    "prophète sorcier",
+    "survie",
+    "énergie vitale et conscience transférées",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "prophète sorcier",
+    "support unique",
+    "un seul objet",
+    "dépassé"
+   ],
+   [
+    "Livre III",
+    "prophète sorcier",
+    "supports",
+    "panoplie d’artefacts contenant chacun une fraction",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "prophète sorcier",
+    "limite",
+    "mort sans retour à la vie possible",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "prophète sorcier",
+    "réunion",
+    "interaction et apprentissage possibles",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "course aux artefacts",
+    "place",
+    "grande partie du livre, motive les batailles",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "course aux artefacts",
+    "objectif d’Isandre",
+    "drainer le Sorcier",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "course aux artefacts",
+    "objectif du garçon",
+    "apprendre de lui",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "course aux artefacts",
+    "seuil",
+    "assez de fragments, pas nécessairement tous",
+    "auteur"
+   ],
+   [
+    "Livre III",
+    "course aux artefacts",
+    "résultat",
+    "apprentissage de l’Éloquence permettant la victoire",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2482,
+  "classe": "roman",
+  "faits": [
+   [
+    "dénouement",
+    "garçon",
+    "anticipe",
+    "nouvelle division des cultures",
+    "auteur"
+   ],
+   [
+    "dénouement",
+    "garçon",
+    "refonde",
+    "école de l’Éloquence",
+    "auteur"
+   ],
+   [
+    "dénouement",
+    "garçon",
+    "inspiration",
+    "refondation de l’ordre Jedi par Luke dans l’univers étendu",
+    "auteur"
+   ],
+   [
+    "dénouement",
+    "garçon",
+    "avenir",
+    "conseil de coalition mondiale",
+    "auteur"
+   ],
+   [
+    "dénouement",
+    "garçon",
+    "constat",
+    "problème cosmologique intact",
+    "auteur"
+   ],
+   [
+    "dénouement",
+    "garçon",
+    "dernière ligne du livre",
+    "ironie sur le divertissement divin",
+    "auteur"
+   ],
+   [
+    "dénouement",
+    "victoire",
+    "objective",
+    "peuples unis, mêlés, se comprenant",
+    "auteur"
+   ],
+   [
+    "dénouement",
+    "victoire",
+    "perspective",
+    "ère de prospérité",
+    "auteur"
+   ],
+   [
+    "dénouement",
+    "victoire",
+    "philosophique",
+    "creuse pour le héros",
+    "auteur"
+   ],
+   [
+    "dénouement",
+    "victoire",
+    "lecture",
+    "Isandre avait raison sur le diagnostic, tort sur le remède",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2486,
+  "classe": "mixte",
+  "faits": [
+   [
+    "création",
+    "trame générale",
+    "étape",
+    "clore la vue générale avant les détails",
+    "projet"
+   ],
+   [
+    "création",
+    "trame générale",
+    "évaluation",
+    "cohérence de l’ensemble",
+    "question"
+   ],
+   [
+    "création",
+    "trame générale",
+    "bilan de réponse",
+    "huit prophètes",
+    "dépassé"
+   ],
+   [
+    "création",
+    "trame générale",
+    "axes de développement",
+    "géographie, créatures, écoles, batailles, noms et économie",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2492,
+  "classe": "technique",
+  "faits": [
+   [
+    "organisation",
+    "Codex",
+    "continuité",
+    "changer de conversation ou poursuivre ici",
+    "question"
+   ],
+   [
+    "organisation",
+    "Codex",
+    "réponse",
+    "poursuivre ici, isoler les travaux lourds",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2494,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2496,
+  "classe": "monde",
+  "faits": [
+   [
+    "Lumière",
+    "spécialités",
+    "limite",
+    "ne distinguer des sous-Arts que si pertinent",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "spécialités",
+    "exemples",
+    "guérison et angélisation",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "spécialités",
+    "clergé",
+    "inspiration catholique avec noms spécifiques",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "spécialités",
+    "hiérarchie comparative",
+    "évêques, archevêques, cardinaux et chef religieux",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "prêtres",
+    "fonction",
+    "administration",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "prêtres",
+    "guérison exclusive",
+    "prêtres ou sœurs",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "prêtres",
+    "autre vocation",
+    "prêtres guerriers d’inspiration templière",
+    "auteur"
+   ],
+   [
+    "Lumière",
+    "prêtres",
+    "lecture",
+    "fonctions professionnelles plutôt qu’écoles autonomes",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2498,
+  "classe": "monde",
+  "faits": [
+   [
+    "Art naturel",
+    "Botanistes",
+    "spécialité",
+    "végétaux forestiers",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Botanistes",
+    "font pousser",
+    "maisons",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Botanistes",
+    "font pousser",
+    "outils",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Botanistes",
+    "usage guerrier",
+    "arbres à épines empoisonnées servant de flèches",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Animalistes",
+    "vie",
+    "parmi les groupes animaux",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Animalistes",
+    "pratique",
+    "transfert de conscience",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Animalistes",
+    "relations",
+    "liens très forts avec les bêtes",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Mycologues",
+    "rôle",
+    "oracles mystérieux",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Mycologues",
+    "apparence",
+    "folie ou intoxication",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Mycologues",
+    "puissance",
+    "très grande",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Mycologues",
+    "accès",
+    "savoirs insoupçonnés des réseaux fongiques",
+    "auteur"
+   ],
+   [
+    "Art naturel",
+    "Mycologues",
+    "usage",
+    "renseignement",
+    "piste"
+   ],
+   [
+    "Art naturel",
+    "Botanistes",
+    "nom entendu dans la dictée",
+    "Tisse-Branches",
+    "dépassé"
+   ],
+   [
+    "Art naturel",
+    "Botanistes",
+    "nom de réponse",
+    "Botanistes",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2502,
+  "classe": "monde",
+  "faits": [
+   [
+    "Runes",
+    "Animateurs",
+    "autre nom",
+    "Golemistes",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Animateurs",
+    "expertise",
+    "forge et assemblage complexe de golems",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "Animateurs",
+    "composants",
+    "pièces runiques",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "progression",
+    "un ou plusieurs mots au cours de la carrière",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "degrés",
+    "selon nombre de mots maîtrisés",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "sommet",
+    "maîtres des phrases",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "effet",
+    "sens émergent de plusieurs mots sur un objet",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "maîtres des runes",
+    "parenté",
+    "Éloquence",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "clans",
+    "mode de vie",
+    "dépend du mot recherché",
+    "auteur"
+   ],
+   [
+    "Runes",
+    "clans",
+    "exemples de mots",
+    "Fer, Vent, Sang",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2506,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sorcellerie",
+    "spécialisation",
+    "origine",
+    "affinité individuelle",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "spécialisation",
+    "répétition",
+    "sorts familiers moins coûteux",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "aventuriers",
+    "itinérance",
+    "mercenariat et quêtes propres",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "aventuriers",
+    "mandatent",
+    "autres aventuriers pour se renforcer",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "artefactiers",
+    "résidence",
+    "presque toujours Citadelle",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "artefactiers",
+    "production",
+    "objets, composants et parchemins facilitant les sorts de tous",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "méditatifs du corps",
+    "pratique",
+    "musculation intensive",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "méditatifs du corps",
+    "expertise",
+    "augmenter l’énergie personnelle",
+    "auteur"
+   ],
+   [
+    "Sorcellerie",
+    "méditatifs du corps",
+    "triptyque",
+    "expérience, science, capacité",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2511,
+  "classe": "monde",
+  "faits": [
+   [
+    "Astrologie",
+    "Architectes",
+    "fonction",
+    "conception monumentale",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Architectes",
+    "calcul",
+    "puissance astrale pour déplacer des blocs énormes",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Architectes",
+    "préparation",
+    "positionner blocs, cristaux, loupes et miroirs",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Architectes",
+    "durée réaliste",
+    "dix à cinquante ans",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Architectes",
+    "durée initialement évoquée",
+    "quatre cents ans",
+    "dépassé"
+   ],
+   [
+    "Astrologie",
+    "Architectes",
+    "assemblage",
+    "une nuit au moment astronomique précis",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Architectes",
+    "prestige",
+    "les plus révérés",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Architectes",
+    "rois",
+    "tous architectes",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Cristalliers",
+    "métier",
+    "fabriquer et tailler les cristaux",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Cristalliers",
+    "élevage",
+    "faire grandir les géants",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Cristalliers",
+    "importance",
+    "élevée",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Opérateurs",
+    "rôle",
+    "maintenir les machines en fonctionnement",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Opérateurs",
+    "ne font pas",
+    "conception",
+    "auteur"
+   ],
+   [
+    "Astrologie",
+    "Opérateurs",
+    "régime",
+    "technocratie de compétence",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2515,
+  "classe": "monde",
+  "faits": [
+   [
+    "Sang",
+    "shamans",
+    "structure",
+    "pas de véritables sous-catégories",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "variations claniques",
+    "herbes et méthodes de combat",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "rituel",
+    "douleur partagée",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "douleur infligée",
+    "avec une goutte du sang ennemi",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "onguents",
+    "soins ou ingrédients",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "fluides possibles",
+    "sang propre, urine, sperme",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "potions",
+    "immense majorité avec sang mais pas toutes",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "cataplasmes",
+    "plantes et autres fluides",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "action collective",
+    "hystérie de masse",
+    "auteur"
+   ],
+   [
+    "Sang",
+    "shamans",
+    "action sensorielle",
+    "amplifier ou infliger",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2519,
+  "classe": "monde",
+  "faits": [
+   [
+    "Tissage",
+    "Manipulation",
+    "statut",
+    "technique originelle commune à tous",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Manipulation",
+    "projection",
+    "fil d’énergie personnel dirigé comme un tentacule",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Manipulation",
+    "accroche",
+    "création du lien",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Manipulation",
+    "cumul",
+    "chaque fil ajoute un canal de drainage",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Manipulation",
+    "duel prolongé",
+    "avantage croissant au Tisserrand",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Manipulation",
+    "issue possible",
+    "zombification",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Séduction",
+    "vecteurs",
+    "baiser ou rapport sexuel",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "Séduction",
+    "lien",
+    "extrêmement fort mais subtil",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "parole",
+    "vecteur",
+    "discours empoisonnant l’esprit",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "parole",
+    "lien",
+    "faible",
+    "auteur"
+   ],
+   [
+    "Tissage",
+    "parole",
+    "parenté",
+    "version corrompue de l’Éloquence",
+    "piste"
+   ],
+   [
+    "Tissage",
+    "parole",
+    "ancrages proposés",
+    "manipulation au cœur, séduction au sexe, mots à la bouche",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2523,
+  "classe": "monde",
+  "faits": [
+   [
+    "Éloquence",
+    "Art majeur",
+    "nature",
+    "unique et universel",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Art majeur",
+    "sous-Arts",
+    "aucun",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Art majeur",
+    "formes",
+    "écrit, parole poétique déclamée, chant",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Art majeur",
+    "chant",
+    "de loin le plus puissant",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Art majeur",
+    "facteur",
+    "qualité de l’expression",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Art majeur",
+    "effet",
+    "reconfiguration visible du monde selon la description",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Art majeur",
+    "exemple",
+    "forêt dévastée régénérée en pommeraie luxuriante",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Art majeur",
+    "combat",
+    "possibilités extraordinaires",
+    "auteur"
+   ],
+   [
+    "Éloquence",
+    "Art majeur",
+    "lecture",
+    "justesse et beauté comme mesure du pouvoir",
+    "piste"
+   ],
+   [
+    "Éloquence",
+    "écrit",
+    "puissance",
+    "la plus faible",
+    "piste"
+   ],
+   [
+    "Éloquence",
+    "écrit",
+    "avantage",
+    "durabilité des parchemins et gravures",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2528,
+  "classe": "monde",
+  "faits": [
+   [
+    "bestiaire",
+    "direction",
+    "conception",
+    "imaginer ensemble les créatures",
+    "projet"
+   ],
+   [
+    "bestiaire",
+    "direction",
+    "dosage",
+    "entre Seigneur des anneaux jugé trop sobre et Warhammer trop chargé",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "direction",
+    "ton",
+    "surenchère de monstres",
+    "rejet"
+   ],
+   [
+    "bestiaire",
+    "direction",
+    "présence",
+    "licornes",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "direction",
+    "préférence",
+    "dragons",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "wyvernes",
+    "intelligence",
+    "limitée",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "wyvernes",
+    "domestication",
+    "ancienne par l’Empire lumineux",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "wyvernes",
+    "élevages",
+    "impériaux",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "wyvernes",
+    "cavaliers",
+    "élite impériale",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "wyvernes",
+    "héraldique",
+    "dragons et wyvernes",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "wyvernes",
+    "complémentarité",
+    "anges au sol et cavalerie aérienne",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2530,
+  "classe": "mixte",
+  "faits": [
+   [
+    "bestiaire",
+    "dragons",
+    "ancienneté",
+    "très grande",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "dragons",
+    "effectif mondial",
+    "cinquante à cent au maximum",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "dragons",
+    "parole",
+    "absente",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "dragons",
+    "intelligence",
+    "animale très supérieure au dauphin",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "dragons",
+    "compréhension",
+    "capables de consentir",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "dragons",
+    "limite",
+    "pas de conversation ordinaire même avec un mage",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "dragons",
+    "interlocuteurs",
+    "Naturels qui les jugent sages",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "dragons",
+    "guerre",
+    "convaincus de participer ponctuellement",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "dragons",
+    "effet",
+    "infléchissent la bataille du ciel sans la décider",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "griffons",
+    "habitat",
+    "pics montagneux",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "hippogriffes",
+    "habitat",
+    "très grandes forêts",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2532,
+  "classe": "monde",
+  "faits": [
+   [
+    "bestiaire",
+    "shamans",
+    "conversion animale",
+    "par le sang, provoque la frénésie",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "Nomades",
+    "bêtes rapides",
+    "chiens de guerre",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "Nomades",
+    "montures",
+    "équivalents étranges et épiques de chevaux",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "hommes-bêtes",
+    "présence",
+    "quelques tribus nomades",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "hommes-bêtes",
+    "origine",
+    "métissages et pratiques répétées de magie sanguine",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "hommes-bêtes",
+    "formes",
+    "centaures, satyres et hommes-boucs",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "hommes-bêtes",
+    "montures associées",
+    "chèvres de guerre dans les tribus à hommes-boucs",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "hommes-bêtes",
+    "lecture",
+    "frontière brouillée entre famille et troupeau",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2534,
+  "classe": "monde",
+  "faits": [
+   [
+    "bestiaire",
+    "hybrides du Sang",
+    "intelligence",
+    "humaine",
+    "rejet"
+   ],
+   [
+    "bestiaire",
+    "hybrides du Sang",
+    "nature",
+    "bêtes sauvages",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "hybrides du Sang",
+    "vocabulaire",
+    "environ trente mots comme un chien",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "hybrides du Sang",
+    "réponses",
+    "oui, non et guère plus",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "caravanes désertiques",
+    "rechercher",
+    "animaux originaux",
+    "projet"
+   ],
+   [
+    "bestiaire",
+    "caravanes désertiques",
+    "solution",
+    "simples chameaux déguisés",
+    "rejet"
+   ],
+   [
+    "bestiaire",
+    "Ratopieds",
+    "nature",
+    "taupes géantes de plusieurs types",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "Ratopieds",
+    "habitat",
+    "mines runiques",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "Ratopieds",
+    "usage",
+    "montures",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "Ratopieds",
+    "usage",
+    "bêtes de somme",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2538,
+  "classe": "monde",
+  "faits": [
+   [
+    "bestiaire",
+    "caravanes du désert",
+    "transport",
+    "traîneaux en attelage sur modèle des chiens de traîneau",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "caravanes du désert",
+    "traction",
+    "lézards géants semblables aux geckos",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "caravanes du désert",
+    "allure",
+    "très rapide",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "caravanes du désert",
+    "adaptation",
+    "alternance des pattes contre la chaleur",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "caravanes du désert",
+    "appât",
+    "carotte ou morceau de viande suspendu à une canne",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "caravanes du désert",
+    "départ",
+    "brusque",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "caravanes du désert",
+    "direction",
+    "orientation manuelle de l’appât",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "caravanes du désert",
+    "tradition",
+    "technique rustique conservée malgré la sophistication locale",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "convois lourds",
+    "traction",
+    "géants",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "convois lourds",
+    "cargaison",
+    "notamment autres géants",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "convois lourds",
+    "contraste comique",
+    "ingénieurs de précision pilotant à la carotte",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2542,
+  "classe": "monde",
+  "faits": [
+   [
+    "bestiaire",
+    "traîneaux",
+    "autre raison de la vitesse",
+    "éviter deux prédateurs",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "raies des dunes",
+    "taille",
+    "immense",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "raies des dunes",
+    "affût",
+    "cachées dans les dunes",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "raies des dunes",
+    "attaque",
+    "jaillissent d’une impulsion pour engloutir presque un traîneau entier",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "raies des dunes",
+    "mobilité",
+    "manœuvrent avant de retomber sans vraiment voler",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "raies des dunes",
+    "fréquence",
+    "rares",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "raies des dunes",
+    "réputation",
+    "redoutées, nombreuses légendes",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "raies des dunes",
+    "chasse",
+    "spécialistes dont des sorciers",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "raies des dunes",
+    "viande",
+    "très chère",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "poissons volants",
+    "origine",
+    "sortent du sable",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "poissons volants",
+    "déplacement",
+    "en bancs",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "poissons volants",
+    "tempérament",
+    "extrêmement agressif",
+    "auteur"
+   ]
+  ]
+ },
+ {
+  "message": 2546,
+  "classe": "monde",
+  "faits": [
+   [
+    "bestiaire",
+    "oiseaux géants",
+    "comportement",
+    "migrations",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "oiseaux géants",
+    "montures",
+    "certains oiseaux immenses",
+    "piste"
+   ],
+   [
+    "bestiaire",
+    "condors du désert",
+    "taille",
+    "gigantesque",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "condors du désert",
+    "rencontres",
+    "très rares",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "chevaucheurs de condors",
+    "implantation",
+    "peuple caché au fond du désert",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "chevaucheurs de condors",
+    "inspiration",
+    "Fremen",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "chevaucheurs de condors",
+    "Art magique",
+    "aucun en propre",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "chevaucheurs de condors",
+    "tempérament",
+    "pacifique",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "chevaucheurs de condors",
+    "service",
+    "repérage de cristaux pour les Astrologues",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "chevaucheurs de condors",
+    "contrepartie",
+    "nourriture et produits raffinés",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "chevaucheurs de condors",
+    "limite",
+    "coopération retenue car cristaux sacrés",
+    "auteur"
+   ],
+   [
+    "bestiaire",
+    "chevaucheurs de condors",
+    "tension",
+    "objet sacré pour les uns, matière première pour les autres",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2550,
+  "classe": "monde",
+  "faits": [
+   [
+    "cultures",
+    "maritimes",
+    "activité",
+    "grand commerce maritime",
+    "auteur"
+   ],
+   [
+    "cultures",
+    "maritimes",
+    "Art propre",
+    "aucun",
+    "auteur"
+   ],
+   [
+    "cultures",
+    "maritimes",
+    "cités",
+    "tous les Arts présents",
+    "auteur"
+   ],
+   [
+    "cultures",
+    "chevaucheurs de tritons",
+    "position",
+    "ports",
+    "auteur"
+   ],
+   [
+    "cultures",
+    "chevaucheurs de tritons",
+    "statut",
+    "en partie honorifique",
+    "auteur"
+   ],
+   [
+    "cultures",
+    "chevaucheurs de tritons",
+    "montures",
+    "créatures marines très puissantes",
+    "auteur"
+   ],
+   [
+    "cultures",
+    "chevaucheurs de tritons",
+    "emploi",
+    "missions spéciales mercenaires",
+    "auteur"
+   ],
+   [
+    "cultures",
+    "chevaucheurs de tritons",
+    "parallèle",
+    "comme les chevaucheurs de condors, maîtrise culturelle sans Art propre",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2554,
+  "classe": "mixte",
+  "faits": [
+   [
+    "simulation",
+    "carte",
+    "ordre",
+    "géographie puis peuplement puis histoire",
+    "projet"
+   ],
+   [
+    "simulation",
+    "carte",
+    "foyers initiaux",
+    "lieux d’arrivée des prophètes",
+    "projet"
+   ],
+   [
+    "simulation",
+    "carte",
+    "jalons",
+    "guerres déjà racontées",
+    "projet"
+   ],
+   [
+    "simulation",
+    "carte",
+    "résultats",
+    "relations et économie",
+    "projet"
+   ],
+   [
+    "simulation",
+    "carte",
+    "hypothèse de réponse",
+    "huit prophètes donc huit foyers",
+    "dépassé"
+   ],
+   [
+    "simulation",
+    "carte",
+    "contrainte",
+    "voisinage entre Empire et Naturels",
+    "piste"
+   ],
+   [
+    "simulation",
+    "carte",
+    "emplacement",
+    "forêt principale au nord",
+    "piste"
+   ],
+   [
+    "simulation",
+    "carte",
+    "méthode",
+    "relief procédural puis biomes",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2556,
+  "classe": "mixte",
+  "faits": [
+   [
+    "chronologie",
+    "Guerres de l’Éloquence",
+    "époque",
+    "âge mythique comparable à Troie",
+    "auteur"
+   ],
+   [
+    "chronologie",
+    "Guerres de l’Éloquence",
+    "datation",
+    "vers −5000, incertaine",
+    "auteur"
+   ],
+   [
+    "chronologie",
+    "premières Guerres Tisserrandes",
+    "époque",
+    "Antiquité de référence romaine",
+    "auteur"
+   ],
+   [
+    "chronologie",
+    "Secondes Guerres Tisserrandes",
+    "époque",
+    "fin du Moyen Âge fantastique",
+    "auteur"
+   ],
+   [
+    "chronologie",
+    "Secondes Guerres Tisserrandes",
+    "cadre",
+    "intrigue principale",
+    "auteur"
+   ],
+   [
+    "chronologie",
+    "carte",
+    "amélioration",
+    "moins concentrique avec foyers déplaçables",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2568,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2572,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2574,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2576,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2578,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2580,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2582,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2584,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2586,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2588,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2591,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2595,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2598,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2600,
+  "classe": "mixte",
+  "faits": [
+   [
+    "édition",
+    "wiki",
+    "livraison",
+    "Codex étendu hébergé et navigable",
+    "projet"
+   ],
+   [
+    "édition",
+    "wiki",
+    "navigation",
+    "entre pages et dans chaque chapitre",
+    "projet"
+   ],
+   [
+    "édition",
+    "wiki",
+    "contenu",
+    "cultures, chronologie et Arts",
+    "projet"
+   ],
+   [
+    "édition",
+    "wiki",
+    "style",
+    "Warhammer JDR première édition",
+    "projet"
+   ],
+   [
+    "édition",
+    "wiki",
+    "illustrations",
+    "fantasy noir et blanc au charbon ou crayon sur papier",
+    "projet"
+   ],
+   [
+    "édition",
+    "wiki",
+    "sujets",
+    "notamment artistes et archétypes culturels",
+    "projet"
+   ],
+   [
+    "édition",
+    "carte",
+    "version existante",
+    "trop simpliste",
+    "rejet"
+   ],
+   [
+    "édition",
+    "carte",
+    "exigence",
+    "réalisme et détail géographique",
+    "projet"
+   ],
+   [
+    "édition",
+    "carte",
+    "barre chronologique",
+    "mouvements de populations et richesse",
+    "projet"
+   ],
+   [
+    "édition",
+    "carte",
+    "lecture animée",
+    "jusqu’aux Secondes Guerres Tisserrandes",
+    "projet"
+   ],
+   [
+    "édition",
+    "JDR",
+    "personnages",
+    "artistes ou non",
+    "projet"
+   ],
+   [
+    "édition",
+    "JDR",
+    "création",
+    "importance des cultures",
+    "projet"
+   ],
+   [
+    "édition",
+    "moteur d’histoire",
+    "fonction",
+    "enrichir l’histoire du monde",
+    "projet"
+   ],
+   [
+    "édition",
+    "moteur d’histoire",
+    "exemple",
+    "chute d’une ville astrologue aux mains des Nomades",
+    "piste"
+   ],
+   [
+    "édition",
+    "moteur d’histoire",
+    "exemple",
+    "fondation de cité",
+    "piste"
+   ],
+   [
+    "édition",
+    "moteur d’histoire",
+    "exemple",
+    "édit de tolérance artistique dans une cité-État",
+    "piste"
+   ],
+   [
+    "édition",
+    "moteur d’histoire",
+    "organisation",
+    "carte et wiki en parallèle",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2602,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2630,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2667,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2671,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "wiki",
+    "présentation provisoire",
+    "serveur local",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 2681,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "wiki",
+    "blocage",
+    "aperçu inaccessible",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 2685,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "aperçu",
+    "contrôle",
+    "que montre la capture ?",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 2691,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "aperçu",
+    "problème",
+    "absence d’affichage, erreur à résoudre",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 2703,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2705,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "aperçu",
+    "constat",
+    "affichage toujours absent",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 2718,
+  "classe": "mixte",
+  "faits": [
+   [
+    "simulation",
+    "carte dynamique",
+    "état",
+    "avancement",
+    "question"
+   ],
+   [
+    "simulation",
+    "générateur d’histoires",
+    "présentation",
+    "moteur et meilleurs scénarios",
+    "question"
+   ],
+   [
+    "simulation",
+    "générateur d’histoires",
+    "critère",
+    "histoire riche et crédible",
+    "projet"
+   ],
+   [
+    "simulation",
+    "générateur d’histoires",
+    "ordre",
+    "montrer un premier résultat avant éventuelle délégation",
+    "projet"
+   ],
+   [
+    "simulation",
+    "générateur d’histoires",
+    "contraintes",
+    "géographie et proximité des frontières",
+    "piste"
+   ],
+   [
+    "simulation",
+    "générateur d’histoires",
+    "chaîne causale",
+    "famine, migration, conflit",
+    "piste"
+   ],
+   [
+    "simulation",
+    "générateur d’histoires",
+    "continuité",
+    "personnages nommés traversant les événements",
+    "piste"
+   ],
+   [
+    "simulation",
+    "générateur d’histoires",
+    "temporalité",
+    "évolution des Arts et des puissances",
+    "piste"
+   ],
+   [
+    "simulation",
+    "générateur d’histoires",
+    "ampleur",
+    "cinquante à cent événements reliés",
+    "piste"
+   ],
+   [
+    "atlas",
+    "Aethelar",
+    "réseau",
+    "routes commerciales en étoile",
+    "piste"
+   ],
+   [
+    "atlas",
+    "carte",
+    "surimpressions",
+    "routes maritimes et marqueurs de créatures",
+    "piste"
+   ],
+   [
+    "atlas",
+    "prototype de jeu",
+    "fiche",
+    "attributs et compétences par Art",
+    "piste"
+   ],
+   [
+    "atlas",
+    "prototype de jeu",
+    "choix",
+    "huit cultures jouables",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 2841,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 2851,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "wiki",
+    "rendu",
+    "absence de design",
+    "rejet"
+   ]
+  ]
+ },
+ {
+  "message": 2878,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2880,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2888,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2890,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2900,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2904,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2910,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2922,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2924,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2936,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 2990,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 3000,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 3013,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "wiki",
+    "rendu",
+    "trop brut, sous les attentes",
+    "rejet"
+   ],
+   [
+    "édition",
+    "wiki",
+    "pages",
+    "dédiées et soignées pour chaque élément",
+    "projet"
+   ],
+   [
+    "édition",
+    "wiki",
+    "enrichissement",
+    "inventer du texte d’ambiance fondé sur l’existant",
+    "projet"
+   ],
+   [
+    "édition",
+    "wiki",
+    "si besoin",
+    "demander des précisions à l’auteur",
+    "projet"
+   ],
+   [
+    "édition",
+    "carte",
+    "consigne",
+    "refaire la carte jugée mauvaise",
+    "projet"
+   ]
+  ]
+ },
+ {
+  "message": 3023,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "illustrations",
+    "inspirations",
+    "ancienne fantasy Warhammer JDR première édition et White Dwarf",
+    "projet"
+   ],
+   [
+    "édition",
+    "illustrations",
+    "ton",
+    "héroïque légèrement sombre",
+    "projet"
+   ],
+   [
+    "édition",
+    "illustrations",
+    "traitement",
+    "dessins vectoriels à la plume par Art",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 3081,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "wiki",
+    "relance",
+    "état d’avancement",
+    "question"
+   ]
+  ]
+ },
+ {
+  "message": 3097,
+  "classe": "mixte",
+  "faits": [
+   [
+    "projet",
+    "dossier de transmission",
+    "destinataire",
+    "autre modèle à tester",
+    "projet"
+   ],
+   [
+    "projet",
+    "dossier de transmission",
+    "contenu",
+    "ambitions initiales et existant",
+    "projet"
+   ],
+   [
+    "projet",
+    "prototype JDR",
+    "inclure",
+    "classes",
+    "projet"
+   ],
+   [
+    "projet",
+    "prototype JDR",
+    "inclure",
+    "statistiques",
+    "projet"
+   ],
+   [
+    "projet",
+    "prototype JDR",
+    "sorts",
+    "dérivés des Arts magiques",
+    "projet"
+   ],
+   [
+    "projet",
+    "cultures",
+    "enrichir",
+    "textes d’ambiance et illustrations",
+    "projet"
+   ],
+   [
+    "projet",
+    "cultures",
+    "générer",
+    "noms",
+    "projet"
+   ],
+   [
+    "projet",
+    "cultures",
+    "proposer",
+    "royaumes non magiques",
+    "projet"
+   ],
+   [
+    "projet",
+    "cultures",
+    "proposer",
+    "royaumes hybrides magiques sans Art propre",
+    "projet"
+   ],
+   [
+    "projet",
+    "histoire interactive",
+    "générer",
+    "événements structurants des inventions aux conquêtes",
+    "projet"
+   ],
+   [
+    "projet",
+    "histoire interactive",
+    "visualiser",
+    "âges et cultures sur carte avec barre temporelle jusqu’à la trilogie",
+    "projet"
+   ],
+   [
+    "projet",
+    "histoire interactive",
+    "essais",
+    "comparer trois scénarios historiques",
+    "projet"
+   ],
+   [
+    "projet",
+    "histoire interactive",
+    "suite",
+    "affiner et corriger le préféré",
+    "projet"
+   ],
+   [
+    "projet",
+    "La Marche des Cendres",
+    "scénario A",
+    "essor organique et domination lumineuse écrasant les autres cultures",
+    "piste"
+   ],
+   [
+    "projet",
+    "Le Concert des Astres",
+    "scénario B",
+    "hégémonie astrologue",
+    "piste"
+   ],
+   [
+    "projet",
+    "Le Concert des Astres",
+    "cristaux",
+    "détection des Tisserrands",
+    "piste"
+   ],
+   [
+    "projet",
+    "Le Sel et le Sang",
+    "scénario C",
+    "empire marchand nomade",
+    "piste"
+   ],
+   [
+    "projet",
+    "Le Sel et le Sang",
+    "infiltration tisserrande",
+    "par les potions du Sang",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 3117,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 3127,
+  "classe": "mixte",
+  "faits": [
+   [
+    "entre-deux-guerres",
+    "Tisserrands",
+    "graphie demandée dans ce tour",
+    "Tisserands, avec deux s",
+    "dépassé"
+   ],
+   [
+    "entre-deux-guerres",
+    "Tisserrands",
+    "graphie erronée de la réponse",
+    "Tiserand ou Tiseurs de Rangs",
+    "dépassé"
+   ],
+   [
+    "entre-deux-guerres",
+    "Isandre",
+    "période",
+    "entre les deux Guerres Tisserrandes",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "Isandre",
+    "infiltration",
+    "tous les peuples",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "Isandre",
+    "succès décisif",
+    "chez les Lumineux",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "aventuriers du JDR",
+    "rôle",
+    "déjouent souvent les stratagèmes chez les autres peuples",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "sorcier voyageur",
+    "rôle",
+    "personnage clé de la résistance aux complots",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "sorcier voyageur",
+    "parcours",
+    "itinérant à travers tous les peuples",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "sorcier voyageur",
+    "écrit",
+    "journal de ses voyages",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "sorcier voyageur",
+    "notoriété",
+    "mondiale à l’époque de la trilogie",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "sorcier voyageur",
+    "titre provisoire",
+    "Les Voyages de X",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "sorcier voyageur",
+    "nom",
+    "à trouver",
+    "question"
+   ],
+   [
+    "entre-deux-guerres",
+    "sorcier voyageur",
+    "nom proposé en réponse",
+    "Corben",
+    "piste"
+   ],
+   [
+    "entre-deux-guerres",
+    "scénarios",
+    "contrainte",
+    "intégrer cette infiltration et ses contrepoids",
+    "projet"
+   ],
+   [
+    "entre-deux-guerres",
+    "Tisserrands",
+    "correction explicite",
+    "double s dans le nom du peuple",
+    "auteur"
+   ],
+   [
+    "entre-deux-guerres",
+    "Tisserrands",
+    "nom du fondateur repris par la réponse",
+    "Tserand",
+    "dépassé"
+   ]
+  ]
+ },
+ {
+  "message": 3164,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 3192,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 3223,
+  "classe": "hors sujet",
+  "faits": []
+ },
+ {
+  "message": 3230,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "interface",
+    "rendu",
+    "présentation insatisfaisante",
+    "rejet"
+   ]
+  ]
+ },
+ {
+  "message": 3240,
+  "classe": "technique",
+  "faits": [
+   [
+    "édition",
+    "interface",
+    "rendu",
+    "interface toujours inadéquate",
+    "rejet"
+   ],
+   [
+    "édition",
+    "interface",
+    "constat",
+    "illustrations toujours absentes",
+    "projet"
+   ],
+   [
+    "édition",
+    "interface",
+    "dossier de transmission",
+    "où le récupérer ?",
+    "question"
+   ],
+   [
+    "édition",
+    "interface",
+    "solution",
+    "grandes illustrations à la plume plutôt que petits emblèmes décoratifs",
+    "piste"
+   ]
+  ]
+ },
+ {
+  "message": 3258,
+  "classe": "doublon",
+  "faits": []
+ },
+ {
+  "message": 3546,
+  "classe": "hors sujet",
+  "faits": []
+ }
+]

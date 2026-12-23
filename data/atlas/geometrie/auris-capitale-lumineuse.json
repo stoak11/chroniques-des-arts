@@ -1,0 +1,302 @@
+{
+  "id": "auris-capitale-lumineuse",
+  "titre": "AURIS, CAPITADE LUMIÈRE",
+  "sous_titre": "Plan de Auris, Capitale de la Lumière",
+  "figure": "Pl. 31",
+  "seed": 69861,
+  "echelle_denom": 11000,
+  "monde": {
+    "lon": 4.9385,
+    "lat": 44.67,
+    "systeme": "coordonnees-monde v1"
+  },
+  "rayon_m": 783,
+  "densite_ceintures": [
+    0.7,
+    0.53,
+    0.33
+  ],
+  "riviere": {
+    "azimut_deg": 121,
+    "largeur_m": 53,
+    "nom": "la Rivière de Auris"
+  },
+  "enceintes": [
+    {
+      "nom": "Noyau",
+      "r": 281,
+      "tours": 36,
+      "portes": [
+        18,
+        102,
+        192,
+        278
+      ],
+      "hachure_mm": 0.82
+    },
+    {
+      "nom": "Ville close",
+      "r": 540,
+      "tours": 49,
+      "portes": [
+        46,
+        134,
+        224,
+        314
+      ],
+      "hachure_mm": 1.08
+    },
+    {
+      "nom": "Faubourgs",
+      "r": 783,
+      "tours": 21,
+      "portes": [
+        8,
+        74,
+        152,
+        236,
+        310
+      ],
+      "hachure_mm": 1.42
+    }
+  ],
+  "toponymes": {
+    "quartiers": [
+      {
+        "nom": "Quartier du Port",
+        "angle": 357,
+        "r": 371,
+        "importance": 10,
+        "anchor": {
+          "x": 370.49,
+          "y": -19.42,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Grand Phare De La Lumière",
+        "angle": 32,
+        "r": 411,
+        "importance": 9,
+        "anchor": {
+          "x": 348.55,
+          "y": 217.8,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Haute-Cour",
+        "angle": 74,
+        "r": 451,
+        "importance": 8,
+        "anchor": {
+          "x": 124.31,
+          "y": 433.53,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Place De L'Angélisation",
+        "angle": 99,
+        "r": 491,
+        "importance": 7,
+        "anchor": {
+          "x": -76.81,
+          "y": 484.95,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Bastide des Forges",
+        "angle": 152,
+        "r": 532,
+        "importance": 6,
+        "anchor": {
+          "x": -469.73,
+          "y": 249.76,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Halles",
+        "angle": 171,
+        "r": 572,
+        "importance": 5,
+        "anchor": {
+          "x": -564.96,
+          "y": 89.48,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Rempart Neuf",
+        "angle": 206,
+        "r": 612,
+        "importance": 4,
+        "anchor": {
+          "x": -550.06,
+          "y": -268.28,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Faubourg des Veilleurs",
+        "angle": 259,
+        "r": 652,
+        "importance": 3,
+        "anchor": {
+          "x": -124.41,
+          "y": -640.02,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Archives Du Conclave",
+        "angle": 284,
+        "r": 692,
+        "importance": 3,
+        "anchor": {
+          "x": 167.41,
+          "y": -671.44,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Marches",
+        "angle": 333,
+        "r": 732,
+        "importance": 3,
+        "anchor": {
+          "x": 652.22,
+          "y": -332.32,
+          "angle": 0
+        }
+      }
+    ],
+    "remarquables": [
+      {
+        "nom": "Parvis des Pèlerins",
+        "angle": 63,
+        "r": 228,
+        "importance": 9,
+        "anchor": {
+          "x": 103.51,
+          "y": 203.15,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Grand Portique",
+        "angle": 84,
+        "r": 280,
+        "importance": 8,
+        "anchor": {
+          "x": 29.27,
+          "y": 278.47,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Temple Civil",
+        "angle": 105,
+        "r": 354,
+        "importance": 7,
+        "anchor": {
+          "x": -91.62,
+          "y": 341.94,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Tour de Guet",
+        "angle": 126,
+        "r": 354,
+        "importance": 6,
+        "anchor": {
+          "x": -208.08,
+          "y": 286.39,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Archives Du Conclave",
+        "angle": 147,
+        "r": 420,
+        "importance": 5,
+        "anchor": {
+          "x": -352.24,
+          "y": 228.75,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Place De L'Angélisation",
+        "angle": 168,
+        "r": 229,
+        "importance": 4,
+        "anchor": {
+          "x": -224.0,
+          "y": 47.61,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Grand Phare De La Lumière",
+        "angle": 189,
+        "r": 299,
+        "importance": 3,
+        "anchor": {
+          "x": -295.32,
+          "y": -46.77,
+          "angle": 0
+        }
+      }
+    ],
+    "portes": [
+      {
+        "nom": "Porte du Pont",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Étendards",
+        "importance": 5
+      },
+      {
+        "nom": "Porte de l'Aube",
+        "importance": 4
+      },
+      {
+        "nom": "Porte des Forges",
+        "importance": 6
+      },
+      {
+        "nom": "Porte Neuve",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Halles",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Couchant",
+        "importance": 6
+      },
+      {
+        "nom": "Porte de la Rivière",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Pèlerins",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Nord",
+        "importance": 6
+      }
+    ]
+  },
+  "geologie": {
+    "type": "plaine",
+    "accident": "colline fortifiee"
+  }
+}

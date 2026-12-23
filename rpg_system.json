@@ -1,0 +1,209 @@
+{
+  "rpg_system": {
+    "name": "Codex des Chroniques — Système de Jeu de Rôle",
+    "version": "0.1",
+    "description": "Système de RPG basé sur les 8 arts magiques du monde du Codex",
+    "inspiration": "Warhammer RPG 1ère édition — dark fantasy, grimdark, fataliste"
+  },
+  
+  "character_sheet": {
+    "identity": {
+      "nom": "",
+      "âge": 0,
+      "peuple": "",
+      "art_pratiqué": "",
+      "sous-école": "",
+      "rôle": ""
+    },
+    
+    "attributes": {
+      "description": "Les attributs de base, sur une échelle de 1 à 10",
+      "force": {
+        "description": "Puissance physique brute",
+        "min": 1,
+        "max": 10,
+        "default": 3
+      },
+      "agilité": {
+        "description": "Rapidité, précision, esquive",
+        "min": 1,
+        "max": 10,
+        "default": 3
+      },
+      "endurance": {
+        "description": "Résistance physique, énergie vitale",
+        "min": 1,
+        "max": 10,
+        "default": 3
+      },
+      "intellect": {
+        "description": "Intelligence, raisonnement, stratégie",
+        "min": 1,
+        "max": 10,
+        "default": 3
+      },
+      "volonté": {
+        "description": "Force mentale, résistance à la corruption Tisserrand",
+        "min": 1,
+        "max": 10,
+        "default": 3
+      },
+      "charisme": {
+        "description": "Leadership, persuasion, influence sociale",
+        "min": 1,
+        "max": 10,
+        "default": 3
+      }
+    },
+    
+    "energy": {
+      "réserve_énergétique": {
+        "description": "Énergie vitale personnelle — détermine la capacité de puisage",
+        "min": 1,
+        "max": 20,
+        "default": 5,
+        "note": "Plus élevé chez les Sorciers et les Shamans. Le garçon de la trilogie aurait 2-3. La fille aurait 15+."
+      },
+      "affinité_télurique": {
+        "description": "Connexion aux courants téluriques du dieu mort",
+        "min": 1,
+        "max": 10,
+        "default": 3,
+        "note": "Très élevée chez les Naturels et les Astrologues. Nulle chez les Tisserrands (ils drainent, ils ne se branchent pas)."
+      },
+      "sensibilité_énergétique": {
+        "description": "Capacité à percevoir et sentir l'énergie divine",
+        "min": 1,
+        "max": 10,
+        "default": 3,
+        "note": "Élevée chez les Mycologues et les Naturels. Les Astrologues l'ignorent (ils mesurent, ils ne ressentent pas)."
+      }
+    },
+    
+    "skills": {
+      "description": "Compétences spécifiques à chaque art",
+      "art_lumineux": {
+        "rituel": "Capacité à canaliser l'énergie des fidèles",
+        "guérison": "Efficacité des soins prodigués via le puits",
+        "angélisation": "Connaissance du rituel suprême (très rare)"
+      },
+      "sorcellerie": {
+        "manifestation": "Puissance de manifestation des sorts",
+        "optimisation": "Capacité d'optimiser un sort (réduire le coût)",
+        "duel": "Efficacité en duel officiel"
+      },
+      "art_naturel": {
+        "communion_végétale": "Communication avec les plantes et la forêt",
+        "transfert_conscience": "Capacité de transfert de conscience dans un animal",
+        "mémoire_terre": "Accès à la mémoire de la terre et des ancêtres"
+      },
+      "art_runique": {
+        "compréhension_mot": "Profondeur de compréhension d'un mot-concept",
+        "gravure": "Précision et puissance de la gravure de runes",
+        "fabrication_golem": "Capacité d'assemblage et d'animation de golems"
+      },
+      "art_du_sang": {
+        "herboristerie": "Connaissance des plantes et de leurs effets chimiques",
+        "alchemy_sanguine": "Préparation de potions et ongans",
+        "modulation_sensorielle": "Décuplement ou infligement de sensations"
+      },
+      "art_astrologie": {
+        "calculation_astrale": "Calcul des alignements et fenêtres d'énergie",
+        "fabrication_cristal": "Taille et calibrage des cristaux",
+        "architecture_énergétique": "Conception de temples et centrales"
+      },
+      "art_tisserrand": {
+        "tissage_lien": "Capacité à tisser un lien énergétique",
+        "drain_énergie": "Puissance de drain de l'énergie vitale",
+        "manipulation_mentale": "Influence subtile à travers le lien"
+      },
+      "art_eloquence": {
+        "poésie": "Qualité de l'expression poétique",
+        "chant": "Puissance du chant de résonance avec le réel",
+        "compréhension_réalité": "Capacité à percevoir la fabrique du monde"
+      }
+    },
+    
+    "combat": {
+      "description": "Règles de combat simplifiées",
+      "principe": "Le combat est mortel. Les sorts coûtent de l'énergie vitale. Les Tisserrands absorbent l'énergie des attaques. L'Éloquence réécrit le réel.",
+      "tiers": [
+        {"tier": "Novice", "puissance": 1, "description": "Apprenti, débutant"},
+        {"tier": "Compétent", "puissance": 2, "description": "Praticien confirmé"},
+        {"tier": "Expert", "puissance": 3, "description": "Maître de son art"},
+        {"tier": "Légendaire", "puissance": 4, "description": "Prophète, figure historique"}
+      ]
+    },
+    
+    "background": {
+      "description": "Origine et histoire du personnage",
+      "peuple_origine": "",
+      "événements_marquants": [],
+      "liens": [],
+      "objectifs": []
+    }
+  },
+  
+  "playable_cultures": [
+    {
+      "name": "Empire Lumineux",
+      "description": "Théocratie bicéphale, clergé intronisé, anges et wyvernes",
+      "arts_available": ["Art Lumineux"],
+      "starting_energy": 5,
+      "special": "Accès au puits collectif, aux soins, aux anges (très rare). Accès aux wyvernes."
+    },
+    {
+      "name": "Sorcellerie",
+      "description": "Mercenaires flamboyants, bodybuilders, collectionneurs d'artefacts",
+      "arts_available": ["Sorcellerie"],
+      "starting_energy": 10,
+      "special": "Grande réserve d'énergie vitale. Accès à la Citadelle, aux parchemins, aux duels."
+    },
+    {
+      "name": "Art Naturel",
+      "description": "Recluses des forêts, symbiose avec la nature, ancêtres fusionnés",
+      "arts_available": ["Art Naturel"],
+      "sub_schools": ["Botaniste", "Animaliste", "Mycologue"],
+      "starting_energy": 4,
+      "special": "Pas de coût énergétique (l'énergie est donnée par la forêt). Accès à la mémoire de la terre, au transfert de conscience."
+    },
+    {
+      "name": "Art Runique",
+      "description": "Clans montagnards, forgerons, maîtres des mots incarnés",
+      "arts_available": ["Art Runique"],
+      "sub_schools": ["Golemiste", "Maître Runique"],
+      "starting_energy": 4,
+      "special": "Pas de coût énergétique direct — la puissance vient de la compréhension des mots. Accès aux golems, aux armes runiques."
+    },
+    {
+      "name": "Art du Sang",
+      "description": "Nomades barbares, shamans, modulation sensorielle extrême",
+      "arts_available": ["Art du Sang"],
+      "starting_energy": 12,
+      "special": "Corps physique développé = grande réserve d'énergie. Accès aux potions, ongans, peintures de guerre."
+    },
+    {
+      "name": "Art de l'Astrologie",
+      "description": "Ingénieurs, cités-États, cristaux et géants",
+      "arts_available": ["Art de l'Astrologie"],
+      "sub_schools": ["Architecte", "Cristallier", "Opérateur"],
+      "starting_energy": 3,
+      "special": "Accès aux cristaux de géant, aux temples-centrales, à la dessalinisation. Pas de religion — de l'ingénierie."
+    },
+    {
+      "name": "Tiseurs de Rangs",
+      "description": "Vampires énergétiques, infiltrés, dispersés — les méchants",
+      "arts_available": ["Art Tisserrand"],
+      "sub_schools": ["Manipulation", "Séduction", "Éloquence (empoisonneur)"],
+      "starting_energy": "Variable (se nourrit des autres)",
+      "special": "Drain l'énergie des autres. Plus tu te bats contre un Tisserrand, plus il t'aspire. Art interdit après les Guerres Tisserrandes."
+    },
+    {
+      "name": "Culture Maritime",
+      "description": "Commerçants sans art magique, chevaucheurs de tritons",
+      "arts_available": [],
+      "starting_energy": 3,
+      "special": "Pas de magie, mais accès aux ports, au commerce, aux tritons, aux routes maritimes."
+    }
+  ]
+}

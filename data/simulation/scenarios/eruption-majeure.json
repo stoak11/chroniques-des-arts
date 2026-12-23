@@ -1,0 +1,44 @@
+{
+  "id": "eruption-majeure",
+  "nom": "Eruption majeure",
+  "description": "Une eruption cataclysmique detruit les recoltes insulaires et ensevelit un port, avec migration massive vers le continent et inflation du grain.",
+  "seed": 177701,
+  "delta": {
+    "regions": {
+      "archipel-brulant": {"population_initiale": 62000, "richesse_initiale": 980000, "stabilite": 0.47},
+      "thalmes-cendres": {"population_initiale": 52000, "richesse_initiale": 910000, "stabilite": 0.49},
+      "pentes-vermeilles": {"population_initiale": 47000, "richesse_initiale": 880000, "stabilite": 0.47},
+      "ports": {"population_initiale": 196000, "capacite": 510000, "stabilite": 0.61}
+    },
+    "chronologie_base": {
+      "ajouter": [
+        {
+          "id": "eruption-noire-majeure",
+          "year": -540,
+          "type": "eruption",
+          "titre": "Nuit de la Mer Noire",
+          "cause": "Une double rupture volcanique projette cendres et blocs jusque sur les bassins portuaires.",
+          "consequence": "Les terrasses vivrieres disparaissent, le Port de la Ponce Noire est comble, des milliers d'insulaires fuient vers les quais continentaux.",
+          "region": "archipel-brulant",
+          "regions": ["archipel-brulant", "thalmes-cendres", "pentes-vermeilles", "ports", "ligue-fluviale"],
+          "factions": ["veilleurs-volcans"],
+          "lieu": "port-ponce",
+          "macro": true,
+          "amplitude": 92
+        },
+        {
+          "id": "hausse-grain-crise",
+          "year": -538,
+          "type": "marche",
+          "titre": "Bourse du Grain en Feu",
+          "cause": "Les cargaisons de cereales sont detournees vers l'accueil des refugies insulaires.",
+          "consequence": "Le prix du grain triple sur les rivages, les peages fluviaux deviennent un levier geopolitique.",
+          "region": "ligue-fluviale",
+          "regions": ["ligue-fluviale", "royaume-riviere", "ports", "empire"],
+          "macro": true,
+          "amplitude": 57
+        }
+      ]
+    }
+  }
+}

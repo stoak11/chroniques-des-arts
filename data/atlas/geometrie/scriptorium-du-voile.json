@@ -1,0 +1,203 @@
+{
+  "id": "scriptorium-du-voile",
+  "titre": "SCRIPTORIUM DU VOILE",
+  "sous_titre": "Plan de Scriptorium du Voile",
+  "figure": "Pl. 55",
+  "seed": 49095,
+  "echelle_denom": 13000,
+  "monde": {
+    "lon": 4.488,
+    "lat": 47.14,
+    "systeme": "coordonnees-monde v1"
+  },
+  "rayon_m": 420,
+  "densite_ceintures": [
+    0.64,
+    0.47,
+    0.24
+  ],
+  "riviere": {
+    "azimut_deg": 155,
+    "largeur_m": 61,
+    "nom": "la Rivière de Scriptorium du Voile"
+  },
+  "enceintes": [
+    {
+      "nom": "Noyau",
+      "r": 151,
+      "tours": 16,
+      "portes": [
+        18,
+        102,
+        192,
+        278
+      ],
+      "hachure_mm": 0.82
+    },
+    {
+      "nom": "Ville close",
+      "r": 289,
+      "tours": 22,
+      "portes": [
+        46,
+        134,
+        224,
+        314
+      ],
+      "hachure_mm": 1.08
+    },
+    {
+      "nom": "Faubourgs",
+      "r": 420,
+      "tours": 10,
+      "portes": [
+        8,
+        74,
+        152,
+        236,
+        310
+      ],
+      "hachure_mm": 1.42
+    }
+  ],
+  "toponymes": {
+    "quartiers": [
+      {
+        "nom": "Ateliers",
+        "angle": 355,
+        "r": 199,
+        "importance": 10,
+        "anchor": {
+          "x": 198.24,
+          "y": -17.34,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Haute-Cour",
+        "angle": 99,
+        "r": 263,
+        "importance": 9,
+        "anchor": {
+          "x": -41.14,
+          "y": 259.76,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Faubourg des Veilleurs",
+        "angle": 174,
+        "r": 328,
+        "importance": 8,
+        "anchor": {
+          "x": -326.2,
+          "y": 34.29,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Halles",
+        "angle": 278,
+        "r": 393,
+        "importance": 7,
+        "anchor": {
+          "x": 54.7,
+          "y": -389.18,
+          "angle": 0
+        }
+      }
+    ],
+    "remarquables": [
+      {
+        "nom": "Atelier Des Codes",
+        "angle": 45,
+        "r": 192,
+        "importance": 9,
+        "anchor": {
+          "x": 135.76,
+          "y": 135.76,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Place Haute",
+        "angle": 180,
+        "r": 171,
+        "importance": 8,
+        "anchor": {
+          "x": -171.0,
+          "y": 0.0,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Cour des Plumes Brisées",
+        "angle": 315,
+        "r": 149,
+        "importance": 7,
+        "anchor": {
+          "x": 105.36,
+          "y": -105.36,
+          "angle": 0
+        }
+      },
+      {
+        "nom": "Tour de Guet",
+        "angle": 90,
+        "r": 220,
+        "importance": 6,
+        "anchor": {
+          "x": 0.0,
+          "y": 220.0,
+          "angle": 0
+        }
+      }
+    ],
+    "portes": [
+      {
+        "nom": "Porte de la Rivière",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Forges",
+        "importance": 5
+      },
+      {
+        "nom": "Porte de l'Aube",
+        "importance": 4
+      },
+      {
+        "nom": "Porte des Étendards",
+        "importance": 6
+      },
+      {
+        "nom": "Porte Neuve",
+        "importance": 5
+      },
+      {
+        "nom": "Porte des Halles",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Pont",
+        "importance": 6
+      },
+      {
+        "nom": "Porte des Pèlerins",
+        "importance": 5
+      },
+      {
+        "nom": "Porte du Couchant",
+        "importance": 4
+      },
+      {
+        "nom": "Porte du Nord",
+        "importance": 6
+      }
+    ]
+  },
+  "geologie": {
+    "type": "plaine",
+    "accident": "colline fortifiee"
+  }
+}

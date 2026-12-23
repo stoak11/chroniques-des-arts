@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ecran MJ - Premiere edition</title>
+  <link rel="stylesheet" href="print.css">
+  <style>
+    @font-face { font-family: "Cinzel"; src: url("../cinzel.woff2"); }
+    @font-face { font-family: "EB Garamond"; src: url("../eb.woff2"); }
+    :root {
+      --gold: #c59d57;
+      --red: #821d18;
+      --parchment: #f3e9d2;
+      --ink: #221712;
+      --muted: #5b4636;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      color: var(--ink);
+      background: var(--parchment);
+      font: 18px/1.5 "EB Garamond", serif;
+    }
+    main { max-width: 980px; margin: 0 auto; padding: 24px 30px 70px; }
+    h1, h2, h3, h4 { font-family: "Cinzel", serif; color: #2b1b12; }
+    h1 { font-size: 2.4rem; margin: 0 0 0.4em; }
+    h2 { font-size: 1.8rem; margin: 1.5em 0 0.5em; border-bottom: 1px solid #ac8958; padding-bottom: 0.25em; }
+    h3 { font-size: 1.35rem; margin: 1.2em 0 0.4em; }
+    h4 { font-size: 1.12rem; margin: 1em 0 0.35em; color: var(--red); }
+    a { color: var(--red); }
+    .cover {
+      border: 2px solid var(--gold);
+      padding: 26px;
+      margin: 8px 0 24px;
+      background: linear-gradient(180deg, #f8f1de 0%, #f0e3c5 100%);
+    }
+    .tag { letter-spacing: 0.08em; text-transform: uppercase; color: var(--red); font-family: "Cinzel", serif; }
+    .toc { border: 1px solid #b49361; padding: 12px 16px; background: #f7edda; }
+    .toc li { margin: 0.25em 0; }
+    .note-box { border-left: 4px solid var(--red); padding: 10px 14px; background: #f7ead0; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; }
+    th, td { border: 1px solid #8f7045; padding: 6px 8px; vertical-align: top; }
+    th { background: #ead8b4; font-family: "Cinzel", serif; }
+    .grid-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .card { border: 1px solid #b38f5f; background: #f8efdc; padding: 12px 14px; }
+    .class-sheet, .creature { break-inside: avoid; page-break-inside: avoid; border-top: 2px solid var(--gold); margin-top: 24px; padding-top: 14px; }
+    .quote { color: #4f3d32; font-style: italic; border-left: 3px solid #ad8a5e; padding-left: 10px; }
+    .panel { border: 1px solid #8e6d47; padding: 12px; margin-bottom: 16px; min-height: 240px; background: #f8efdc; }
+    .sheet-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .box { border: 1px solid #8f7048; min-height: 70px; padding: 7px; background: #fffefb; }
+    .small { font-size: 0.92rem; color: #3f3026; }
+    @media (max-width: 860px) {
+      main { padding: 16px; }
+      .grid-two, .sheet-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main>
+<section class="cover">
+  <p class="tag">Ecran MJ imprimable</p>
+  <h1>Quatre volets de reference</h1>
+  <p>Impression sans JS, lisible en noir et blanc, usage en table.</p>
+</section>
+<section class="panel">
+<h2>Volet I - Tests et difficultes</h2>
+<table>
+  <thead><tr><th>Action</th><th>Seuil</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Routine sous pression</td><td>10</td><td>Risque limite</td></tr>
+    <tr><td>Obstacle standard</td><td>12</td><td>Cible de base</td></tr>
+    <tr><td>Difficulte soutenue</td><td>14</td><td>Stress actif</td></tr>
+    <tr><td>Action dangereuse</td><td>16</td><td>Blessure probable</td></tr>
+    <tr><td>Exploit</td><td>18</td><td>Cout narratif eleve</td></tr>
+  </tbody>
+</table>
+<p class="small">Jet : d20 + attribut. Marge > 4 = avantage de position.</p>
+</section>
+<section class="panel">
+<h2>Volet II - Combat</h2>
+<table>
+  <thead><tr><th>Etape</th><th>Regle</th></tr></thead>
+  <tbody>
+    <tr><td>Initiative</td><td>Agilite opposee ou par camps</td></tr>
+    <tr><td>Attaque</td><td>Force (contact) / Agilite (distance)</td></tr>
+    <tr><td>Defense</td><td>Agilite, couverture, posture</td></tr>
+    <tr><td>Blessures</td><td>Etats a seuils : sonne, entrave, saignement</td></tr>
+    <tr><td>Panique</td><td>Volonte en scene d'horreur</td></tr>
+  </tbody>
+</table>
+<p class="small">A 0 PV : test d'Endurance pour eviter la mort.</p>
+</section>
+<section class="panel">
+<h2>Volet III - Magie et energie</h2>
+<table>
+  <thead><tr><th>Source</th><th>Mode</th><th>Risque</th></tr></thead>
+  <tbody>
+    <tr><td>Lumineux</td><td>Canalisation collective</td><td>Capture de rite</td></tr>
+    <tr><td>Sorcellerie</td><td>Depense vitale directe</td><td>Surcharge corporelle</td></tr>
+    <tr><td>Naturel</td><td>Don des lieux vivants</td><td>Rupture du pacte</td></tr>
+    <tr><td>Runique</td><td>Mots incarnes</td><td>Instabilite de gravure</td></tr>
+    <tr><td>Sang</td><td>Modulation sensorielle</td><td>Dependance</td></tr>
+    <tr><td>Astrologie</td><td>Cristaux et alignements</td><td>Panne de fenetre</td></tr>
+    <tr><td>Tisserrand</td><td>Drain des autres</td><td>Corruption majeure</td></tr>
+  </tbody>
+</table>
+</section>
+<section class="panel">
+<h2>Volet IV - Panique, corruption et prix</h2>
+<table>
+  <thead><tr><th>Jauge corruption</th><th>Etat</th></tr></thead>
+  <tbody>
+    <tr><td>0-2</td><td>Trace</td></tr>
+    <tr><td>3-5</td><td>Alteration</td></tr>
+    <tr><td>6-8</td><td>Emprise</td></tr>
+    <tr><td>9-11</td><td>Servitude</td></tr>
+    <tr><td>12</td><td>Rupture</td></tr>
+  </tbody>
+</table>
+<table>
+  <thead><tr><th>Service</th><th>Prix indicatif</th></tr></thead>
+  <tbody>
+    <tr><td>Nuit sure en ville</td><td>1 unite courante</td></tr>
+    <tr><td>Soin complet</td><td>1 unite precieuse</td></tr>
+    <tr><td>Cristal de reserve</td><td>1 unite rare</td></tr>
+    <tr><td>Monture specialisee</td><td>1 unite strategique</td></tr>
+    <tr><td>Artefact unique</td><td>Dette ou serment</td></tr>
+  </tbody>
+</table>
+</section>
+</main></body></html>
